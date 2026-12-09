@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cavvy 2027 route study</title>
+    <script src="https://api.mapbox.com/mapbox-gl-js/v2.9.1/mapbox-gl.js"></script>
+    <link href="https://api.mapbox.com/mapbox-gl-js/v2.9.1/mapbox-gl.css" rel="stylesheet" />
+    <style>
+        html, body { height: 100%; margin: 0; }
+        body {
+            display: flex;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            color: #1c1917;
+            background: #f6f3ee;
+        }
+        #panel {
+            width: 420px;
+            flex: none;
+            overflow: auto;
+            border-right: 1px solid #e4ddd2;
+            padding: 20px 20px 40px;
+            box-sizing: border-box;
+        }
+        #stage { flex: 1; min-width: 0; position: relative; }
+        #map { position: absolute; inset: 0; }
+        #token-gate {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(246, 243, 238, 0.96);
+            padding: 24px;
+            box-sizing: border-box;
+        }
+        #token-gate.hidden { display: none; }
+        #token-form {
+            width: min(420px, 100%);
+            background: white;
+            border: 1px solid #e7e0d6;
+            border-radius: 10px;
+            padding: 18px;
+            box-shadow: 0 8px 24px rgba(28, 25, 23, 0.08);
+        }
+        #token-form h2 { margin-top: 0; }
+        #token-input {
+            width: 100%;
+            box-sizing: border-box;
+            font: inherit;
+            padding: 8px 10px;
+            border: 1px solid #d6d3d1;
+            border-radius: 6px;
+        }
+        #token-form button {
+            margin-top: 10px;
+            background: #1c1917;
+            color: white;
+            border: 0;
+            border-radius: 6px;
+            padding: 8px 12px;
+            font: inherit;
+            cursor: pointer;
+        }
+        #token-error { color: #9f1239; min-height: 1.2em; }
+        #token-change {
+            position: absolute;
+            z-index: 3;
+            top: 12px;
+            left: 12px;
+            background: white;
+            border: 1px solid #d6d3d1;
+            border-radius: 6px;
+            padding: 6px 10px;
+            font: inherit;
+            cursor: pointer;
+        }
+        #token-change.hidden { display: none; }
+        h1 { font-size: 22px; line-height: 1.2; margin: 0 0 6px; }
+        .lede { margin: 0 0 16px; color: #57534e; font-size: 13px; line-height: 1.45; }
+        h2 { font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; margin: 22px 0 8px; color: #78716c; }
+        .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+        .stat {
+            background: white;
+            border: 1px solid #e7e0d6;
+            border-top: 4px solid #e7e0d6;
+            border-radius: 8px;
+            padding: 10px 12px;
+        }
+        .stat.wide { grid-column: 1 / -1; }
+        .stat b { display: block; font-size: 20px; }
+        .stat span { color: #78716c; font-size: 12px; line-height: 1.35; }
+        .stat .cost { display: block; margin-top: 4px; color: #1c1917; font-size: 14px; font-weight: 650; }
+        .delta { margin: 8px 0 0; font-size: 13px; }
+        .assumptions { width: 100%; border-collapse: collapse; background: white; font-size: 13px; }
+        .assumptions th { text-align: left; font-weight: 600; padding: 6px; background: #faf7f2; }
+        .assumptions td { padding: 4px 6px; border-bottom: 1px solid #eee; vertical-align: middle; }
+        .assumptions input {
+            width: 76px;
+            background: #fef08a;
+            border: 1px solid #eab308;
+            border-radius: 4px;
+            padding: 3px 6px;
+            font: inherit;
+        }
+        .assumptions .calc { color: #1c1917; font-variant-numeric: tabular-nums; }
+        button.reset {
+            margin-top: 8px;
+            background: white;
+            border: 1px solid #d6d3d1;
+            border-radius: 6px;
+            padding: 6px 10px;
+            font: inherit;
+            cursor: pointer;
+        }
+        label.toggle {
+            display: flex;
+            gap: 8px;
+            align-items: flex-start;
+            font-size: 14px;
+            margin: 6px 0;
+        }
+        .swatch {
+            width: 18px;
+            height: 4px;
+            margin-top: 6px;
+            flex: none;
+            border-radius: 2px;
+        }
+        .legend-row { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 4px 0; }
+        .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+        ul { margin: 0; padding-left: 18px; }
+        li { margin: 4px 0; font-size: 13px; line-height: 1.4; }
+        .group-block { margin: 0 0 12px; }
+        .group-block h3 { font-size: 14px; margin: 0 0 4px; }
+        .stop-line { font-size: 12px; margin: 2px 0 2px 8px; color: #44403c; }
+        .night {
+            font-size: 12px;
+            background: #fef3c7;
+            border-radius: 6px;
+            padding: 6px 8px;
+            margin: 8px 0;
+        }
+        .note { font-size: 12px; color: #57534e; line-height: 1.45; margin: 0 0 8px; }
+        .mapboxgl-popup-content { font-size: 13px; line-height: 1.4; max-width: 320px; }
+        .mapboxgl-popup-content h3 { margin: 0 0 6px; font-size: 15px; }
+        .facility { margin-top: 8px; padding-top: 8px; border-top: 1px solid #e7e5e4; }
+        #error { color: #9f1239; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <aside id="panel">
+        <h1>Cavvy 2027 route study</h1>
+        <div id="error"></div>
+        <div id="content"></div>
+    </aside>
+    <div id="stage">
+        <div id="map"></div>
+        <form id="token-gate">
+            <div id="token-form">
+                <h2>Mapbox token</h2>
+                <p class="note">Paste an access token to load the map. It is saved in this browser only, not in the file.</p>
+                <input id="token-input" type="text" spellcheck="false" autocomplete="off" placeholder="pk.ey..." />
+                <button type="submit">Load map</button>
+                <p id="token-error" class="note"></p>
+            </div>
+        </form>
+        <button type="button" id="token-change" class="hidden">Change token</button>
+    </div>
+    <script src="token.js"></script>
+    <script src="route_data.js"></script>
+    <script>
+        const content = document.getElementById('content');
+        const errorBox = document.getElementById('error');
+
+        function esc(value) {
+            return String(value ?? '').replace(/[&<>"']/g, function (ch) {
+                return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch];
+            });
+        }
+
+        if (!window.ROUTE_DATA) {
+            errorBox.textContent = 'Missing route_data.js. From flightpath/studies/cavvy_2027 run: python build_route_study.py';
+        } else {
+            const data = window.ROUTE_DATA;
+            const summary = data.summary;
+            const byId = Object.fromEntries(data.stops.map(function (stop) { return [stop.id, stop]; }));
+            const STORAGE_KEY = 'cavvy2027-cost-assumptions';
+            const COST_FIELDS = [
+                { key: 'speedKmh', label: 'Driving speed (km/h)', def: 72.4, step: '0.1', min: '1' },
+                { key: 'hoursPerDay', label: 'Work hours per day', def: 10, step: '0.5', min: '0.5' },
+                { key: 'crew', label: 'Crew', def: 2, step: '1', min: '0' },
+                { key: 'hourly', label: 'Crew hourly cost ($)', def: 60, step: '1', min: '0' },
+                { key: 'pricePerLitre', label: 'Gas price ($/litre)', def: 1.5, step: '0.01', min: '0' },
+                { key: 'litresPer100km', label: 'Fuel use (L/100 km)', def: 15, step: '0.1', min: '0' },
+                { key: 'perDiem', label: 'Per diem ($/person/day)', def: 50, step: '1', min: '0' },
+                { key: 'roomRate', label: 'Room rate ($/person/night)', def: 0, step: '1', min: '0' },
+                { key: 'minutesPerSite', label: 'Time on site (minutes)', def: 45, step: '1', min: '0' },
+                { key: 'extraKmPct', label: 'Extra kilometres (%)', def: 0, step: '1', min: '0' }
+            ];
+            const BREAKDOWN_ROWS = [
+                ['kmPerDay', 'Kilometres per day'],
+                ['adjustedKm', 'Adjusted kilometres'],
+                ['driveHours', 'Drive hours'],
+                ['onSiteHours', 'On-site hours'],
+                ['totalHours', 'Total hours'],
+                ['days', 'Days'],
+                ['nights', 'Nights'],
+                ['labor', 'Crew labor'],
+                ['fuelPerKm', 'Fuel cost per km'],
+                ['vehicle', 'Fuel'],
+                ['perDiem', 'Per diem'],
+                ['rooms', 'Rooms'],
+                ['total', 'Total']
+            ];
+            const stopsByGroup = {};
+            data.stops.forEach(function (stop) {
+                stopsByGroup[stop.group] = (stopsByGroup[stop.group] || 0) + 1;
+            });
+            const chainStops = data.routes.chain.stopIds.length;
+
+            function money(value) {
+                if (!isFinite(value)) return '—';
+                return value.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
+            }
+            function fixed(value, digits) {
+                if (!isFinite(value)) return '—';
+                return value.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+            }
+            function loadAssumptions() {
+                const values = {};
+                COST_FIELDS.forEach(function (field) { values[field.key] = field.def; });
+                try {
+                    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+                    if (saved.speedKmh == null && isFinite(parseFloat(saved.speedMph))) {
+                        saved.speedKmh = Math.round(parseFloat(saved.speedMph) * 1.609344 * 10) / 10;
+                    }
+                    if (saved.extraKmPct == null && isFinite(parseFloat(saved.extraMilesPct))) {
+                        saved.extraKmPct = parseFloat(saved.extraMilesPct);
+                    }
+                    COST_FIELDS.forEach(function (field) {
+                        const next = parseFloat(saved[field.key]);
+                        if (isFinite(next) && next >= parseFloat(field.min)) values[field.key] = next;
+                    });
+                } catch (err) { /* keep defaults */ }
+                return values;
+            }
+            function priceTrip(km, stops, includeStay, assumptions) {
+                const adjustedKm = km * (1 + assumptions.extraKmPct / 100);
+                const driveHours = adjustedKm / assumptions.speedKmh;
+                const onSiteHours = stops * assumptions.minutesPerSite / 60;
+                const totalHours = driveHours + onSiteHours;
+                const days = Math.ceil(totalHours / assumptions.hoursPerDay);
+                const nights = includeStay ? Math.max(0, days - 1) : 0;
+                const labor = totalHours * assumptions.crew * assumptions.hourly;
+                const fuelPerKm = (assumptions.litresPer100km / 100) * assumptions.pricePerLitre;
+                const vehicle = adjustedKm * fuelPerKm;
+                const perDiemCost = includeStay ? days * assumptions.crew * assumptions.perDiem : 0;
+                const rooms = nights * assumptions.crew * assumptions.roomRate;
+                return {
+                    kmPerDay: assumptions.speedKmh * assumptions.hoursPerDay,
+                    adjustedKm: adjustedKm,
+                    driveHours: driveHours,
+                    onSiteHours: onSiteHours,
+                    totalHours: totalHours,
+                    days: days,
+                    nights: nights,
+                    labor: labor,
+                    fuelPerKm: fuelPerKm,
+                    vehicle: vehicle,
+                    perDiem: perDiemCost,
+                    rooms: rooms,
+                    total: labor + vehicle + perDiemCost + rooms
+                };
+            }
+            function breakdownHtml(title, prefix) {
+                let rows = '<tr><th colspan="2">' + title + '</th></tr>';
+                BREAKDOWN_ROWS.forEach(function (row) {
+                    rows += '<tr><td>' + row[1] + '</td><td class="calc" id="' + prefix + row[0] + '"></td></tr>';
+                });
+                return rows;
+            }
+
+            let html = '';
+            html += '<div class="stats">';
+            html += '<div class="stat wide"><b>' + summary.annualKm + ' km</b><span>Recommended route, all six groups</span><span class="cost" id="cost-annual"></span></div>';
+            summary.groups.forEach(function (group) {
+                html += '<div class="stat" style="border-top-color:' + group.color + '"><b>' + group.km + ' km</b><span>' + esc(group.label) + '</span><span class="cost" id="cost-' + group.id + '"></span></div>';
+            });
+            html += '<div class="stat wide" style="border-top-color:#be123c"><b>' + summary.extras.chain.km + ' km</b><span>All 7 frequency-3 sites in one trip, one way</span><span class="cost" id="cost-chain"></span></div>';
+            html += '</div>';
+            html += '<p class="delta">Each group figure is the solid stretch of that color. Its dollar amount is drive time and time on site for that stretch only, so the six amounts do not add up to the full-route cost. Dashed highway hops, hotel nights, and per diem stay on the full-route total. The red seven-site line is a separate one-way trip. The old estimate for driving that round trip was 3,299 km.</p>';
+
+            html += '<h2>Cost assumptions</h2>';
+            html += '<p class="note">Hours come from the kilometres divided by the speed below. Time on site defaults to 45 minutes because this is a ground survey. Extra kilometres defaults to 0%. Type 80 to add 80% to the driving distance.</p>';
+            html += '<table class="assumptions"><tbody>';
+            COST_FIELDS.forEach(function (field) {
+                html += '<tr><td>' + esc(field.label) + '</td><td><input id="assume-' + field.key + '" type="number" step="' + field.step + '" min="' + field.min + '"></td></tr>';
+            });
+            html += breakdownHtml('Full recommended tour', 'calc-');
+            html += breakdownHtml('7 frequency-3 sites, one way', 'chain-calc-');
+            html += '</tbody></table>';
+            html += '<button type="button" class="reset" id="reset-assumptions">Reset assumptions</button>';
+
+            html += '<h2>Recommended route</h2>';
+            html += '<p class="note">One drive, colored by group. Uncheck a group to hide that stretch. A dashed line is the highway from that group to the next. A thick ring is a frequency-3 site, a larger dot is a large gas plant, and an amber ring is a suggested overnight.</p>';
+            summary.groups.forEach(function (group) {
+                html += '<label class="toggle"><input type="checkbox" data-group="' + group.id + '" data-layer="group-' + group.id + '" checked />';
+                html += '<span class="swatch" style="background:' + group.color + '"></span>';
+                html += '<span>' + esc(group.label) + ' · ' + group.km + ' km</span></label>';
+            });
+            html += '<label class="toggle"><input type="checkbox" data-layer="chain" />';
+            html += '<span class="swatch" style="background:#be123c;background-image:linear-gradient(90deg,#be123c 60%, transparent 60%)"></span>';
+            html += '<span>All 7 frequency-3 sites in one trip</span></label>';
+
+            html += '<h2>Between groups</h2><ul>';
+            summary.connectors.forEach(function (hop) {
+                html += '<li>' + esc(hop.from) + ' to ' + esc(hop.to) + ': ' + hop.km + ' km';
+                if (hop.overnight) html += ' · suggested overnight';
+                html += '</li>';
+            });
+            html += '</ul>';
+
+            html += '<h2>Draft legs</h2><ul>';
+            summary.draftLegs.forEach(function (leg, index) {
+                html += '<li>Leg ' + (index + 1) + '. ' + esc(leg.name) + ': ' + leg.km + ' km (' + leg.stops + ' stops)</li>';
+            });
+            html += '</ul>';
+
+            html += '<h2>Recommended order</h2>';
+            const ordered = data.stops.slice().sort(function (a, b) { return a.annualOrder - b.annualOrder; });
+            let lastGroup = null;
+            ordered.forEach(function (stop) {
+                if (stop.group !== lastGroup) {
+                    if (lastGroup) html += '</div>';
+                    const group = summary.groups.find(function (item) { return item.id === stop.group; });
+                    html += '<div class="group-block"><h3 style="color:' + stop.color + '">' + esc(stop.groupLabel) + (group ? ' · ' + group.km + ' km' : '') + '</h3>';
+                    lastGroup = stop.group;
+                }
+                const ids = stop.facilities.map(function (facility) { return facility.facilityId; }).join(', ');
+                const flags = [];
+                if (stop.frequency === 3) flags.push('3×/year');
+                if (stop.largeGasPlant) flags.push('large gas plant');
+                html += '<div class="stop-line">' + stop.annualOrder + '. ' + esc(stop.id) + ' · ' + esc(ids) + (flags.length ? ' · ' + flags.join(', ') : '') + '</div>';
+                if (stop.overnightAfter) {
+                    const hop = summary.connectors.find(function (item) { return item.fromId === stop.id; });
+                    html += '<div class="night">Suggested overnight. ' + (hop ? hop.km + ' km to the next group.' : '') + '</div>';
+                }
+            });
+            html += '</div>';
+
+            
+            content.innerHTML = html;
+
+            function currentAssumptions() {
+                const values = {};
+                COST_FIELDS.forEach(function (field) {
+                    const raw = parseFloat(document.getElementById('assume-' + field.key).value);
+                    values[field.key] = isFinite(raw) && raw >= parseFloat(field.min) ? raw : field.def;
+                });
+                return values;
+            }
+            function saveAssumptions(values) {
+                try { localStorage.setItem(STORAGE_KEY, JSON.stringify(values)); } catch (err) { /* private mode */ }
+            }
+            function fillAssumptions(values) {
+                COST_FIELDS.forEach(function (field) {
+                    document.getElementById('assume-' + field.key).value = values[field.key];
+                });
+            }
+            function refreshCosts() {
+                const assumptions = currentAssumptions();
+                saveAssumptions(assumptions);
+                const full = priceTrip(summary.annualKm, data.stops.length, true, assumptions);
+                document.getElementById('cost-annual').textContent = money(full.total);
+                summary.groups.forEach(function (group) {
+                    const portion = priceTrip(group.km, stopsByGroup[group.id] || 0, false, assumptions);
+                    document.getElementById('cost-' + group.id).textContent = money(portion.total) + ' drive and on site';
+                });
+                const chain = priceTrip(summary.extras.chain.km, chainStops, true, assumptions);
+                document.getElementById('cost-chain').textContent = money(chain.total);
+                fillBreakdown('calc-', full);
+                fillBreakdown('chain-calc-', chain);
+            }
+            function fillBreakdown(prefix, trip) {
+                const shown = {
+                    kmPerDay: fixed(trip.kmPerDay, 0),
+                    adjustedKm: fixed(trip.adjustedKm, 1),
+                    driveHours: fixed(trip.driveHours, 1),
+                    onSiteHours: fixed(trip.onSiteHours, 1),
+                    totalHours: fixed(trip.totalHours, 1),
+                    days: String(trip.days),
+                    nights: String(trip.nights),
+                    labor: money(trip.labor),
+                    fuelPerKm: trip.fuelPerKm.toLocaleString('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 3, maximumFractionDigits: 3 }),
+                    vehicle: money(trip.vehicle),
+                    perDiem: money(trip.perDiem),
+                    rooms: money(trip.rooms),
+                    total: money(trip.total)
+                };
+                Object.keys(shown).forEach(function (key) {
+                    const cell = document.getElementById(prefix + key);
+                    if (cell) cell.textContent = shown[key];
+                });
+            }
+            fillAssumptions(loadAssumptions());
+            refreshCosts();
+            COST_FIELDS.forEach(function (field) {
+                document.getElementById('assume-' + field.key).addEventListener('input', refreshCosts);
+            });
+            document.getElementById('reset-assumptions').addEventListener('click', function () {
+                try { localStorage.removeItem(STORAGE_KEY); } catch (err) { /* private mode */ }
+                const defaults = {};
+                COST_FIELDS.forEach(function (field) { defaults[field.key] = field.def; });
+                fillAssumptions(defaults);
+                refreshCosts();
+            });
+
+            let map = null;
+
+            function setLayerVisibility(id, on) {
+                if (!map || !map.isStyleLoaded() || !map.getLayer(id)) return;
+                const visibility = on ? 'visible' : 'none';
+                map.setLayoutProperty(id, 'visibility', visibility);
+                if (map.getLayer(id + '-link')) {
+                    map.setLayoutProperty(id + '-link', 'visibility', visibility);
+                }
+            }
+
+            function applyGroupStopFilter() {
+                if (!map || !map.isStyleLoaded()) return;
+                const ids = Array.from(content.querySelectorAll('input[data-group]'))
+                    .filter(function (input) { return input.checked; })
+                    .map(function (input) { return input.dataset.group; });
+                const inGroup = ['in', ['get', 'group'], ['literal', ids]];
+                if (map.getLayer('stop-circles')) map.setFilter('stop-circles', inGroup);
+                if (map.getLayer('stop-labels')) map.setFilter('stop-labels', inGroup);
+                if (map.getLayer('overnight')) {
+                    map.setFilter('overnight', ['all', ['==', ['get', 'overnightAfter'], true], inGroup]);
+                }
+            }
+
+            function startMap(token) {
+                if (map) {
+                    map.remove();
+                    map = null;
+                }
+                mapboxgl.accessToken = token;
+                map = new mapboxgl.Map({
+                    container: 'map',
+                    style: 'mapbox://styles/mapbox/outdoors-v12',
+                    center: [-115.5, 52.0],
+                    zoom: 5.4
+                });
+                map.addControl(new mapboxgl.NavigationControl(), 'top-right');
+                document.getElementById('token-gate').classList.add('hidden');
+                document.getElementById('token-change').classList.remove('hidden');
+                map.on('error', function (event) {
+                    const err = event && event.error;
+                    const status = err && err.status;
+                    const message = (err && err.message) || '';
+                    if (status === 401 || status === 403 || /unauthorized|forbidden|not authorized|invalid token/i.test(message)) {
+                        document.getElementById('token-gate').classList.remove('hidden');
+                        document.getElementById('token-change').classList.add('hidden');
+                        document.getElementById('token-error').textContent = 'Mapbox rejected that token. Paste a different one.';
+                    }
+                });
+
+            const stopFeatures = data.stops.map(function (stop) {
+                return {
+                    type: 'Feature',
+                    geometry: { type: 'Point', coordinates: [stop.lon, stop.lat] },
+                    properties: {
+                        id: stop.id,
+                        group: stop.group,
+                        annualOrder: stop.annualOrder,
+                        color: stop.color,
+                        frequency: stop.frequency,
+                        largeGasPlant: stop.largeGasPlant,
+                        overnightAfter: stop.overnightAfter
+                    }
+                };
+            });
+
+            function lineFeature(coordinates) {
+                return {
+                    type: 'Feature',
+                    properties: {},
+                    geometry: { type: 'LineString', coordinates: coordinates }
+                };
+            }
+
+            function closestForward(coords, lon, lat, fromIdx) {
+                let best = fromIdx;
+                let bestD = Infinity;
+                for (let i = fromIdx; i < coords.length; i++) {
+                    const dx = coords[i][0] - lon;
+                    const dy = coords[i][1] - lat;
+                    const dist = dx * dx + dy * dy;
+                    if (dist < bestD) {
+                        bestD = dist;
+                        best = i;
+                    }
+                }
+                return best;
+            }
+
+            function groupRouteParts(route) {
+                const coords = route.coordinates;
+                const stops = route.stopIds.map(function (id) { return byId[id]; });
+                const indexes = [0];
+                for (let i = 1; i < stops.length; i++) {
+                    const next = closestForward(coords, stops[i].lon, stops[i].lat, indexes[i - 1]);
+                    indexes.push(Math.max(next, indexes[i - 1]));
+                }
+                indexes[indexes.length - 1] = coords.length - 1;
+                const parts = {};
+                summary.groups.forEach(function (group) {
+                    parts[group.id] = { solid: [], link: [] };
+                });
+                for (let i = 0; i < stops.length - 1; i++) {
+                    const slice = coords.slice(indexes[i], indexes[i + 1] + 1);
+                    if (slice.length < 2) continue;
+                    const bucket = stops[i].group === stops[i + 1].group ? 'solid' : 'link';
+                    parts[stops[i].group][bucket] = parts[stops[i].group][bucket].concat(slice);
+                }
+                return parts;
+            }
+
+            map.on('load', function () {
+                const parts = groupRouteParts(data.routes.annual);
+                summary.groups.forEach(function (group) {
+                    const solidId = 'group-' + group.id;
+                    const linkId = solidId + '-link';
+                    map.addSource(solidId, { type: 'geojson', data: lineFeature(parts[group.id].solid) });
+                    map.addLayer({
+                        id: solidId,
+                        type: 'line',
+                        source: solidId,
+                        layout: { 'line-join': 'round', 'line-cap': 'round' },
+                        paint: { 'line-color': group.color, 'line-width': 4 }
+                    });
+                    if (parts[group.id].link.length > 1) {
+                        map.addSource(linkId, { type: 'geojson', data: lineFeature(parts[group.id].link) });
+                        map.addLayer({
+                            id: linkId,
+                            type: 'line',
+                            source: linkId,
+                            layout: { 'line-join': 'round', 'line-cap': 'round' },
+                            paint: {
+                                'line-color': group.color,
+                                'line-width': 3,
+                                'line-dasharray': [1.2, 1.1]
+                            }
+                        });
+                    }
+                });
+                map.addSource('chain', { type: 'geojson', data: lineFeature(data.routes.chain.coordinates) });
+                map.addLayer({
+                    id: 'chain',
+                    type: 'line',
+                    source: 'chain',
+                    layout: {
+                        visibility: 'none',
+                        'line-join': 'round',
+                        'line-cap': 'round'
+                    },
+                    paint: { 'line-color': '#be123c', 'line-width': 3, 'line-dasharray': [0.8, 1.4] }
+                });
+
+                map.addSource('stops', { type: 'geojson', data: { type: 'FeatureCollection', features: stopFeatures } });
+                map.addLayer({
+                    id: 'overnight',
+                    type: 'circle',
+                    source: 'stops',
+                    filter: ['==', ['get', 'overnightAfter'], true],
+                    paint: {
+                        'circle-radius': 12,
+                        'circle-color': 'transparent',
+                        'circle-stroke-width': 2,
+                        'circle-stroke-color': '#d97706'
+                    }
+                });
+                map.addLayer({
+                    id: 'stop-circles',
+                    type: 'circle',
+                    source: 'stops',
+                    paint: {
+                        'circle-radius': ['case', ['get', 'largeGasPlant'], 8, 5],
+                        'circle-color': ['get', 'color'],
+                        'circle-stroke-width': ['case', ['==', ['get', 'frequency'], 3], 2.5, 1],
+                        'circle-stroke-color': ['case', ['==', ['get', 'frequency'], 3], '#111111', '#ffffff']
+                    }
+                });
+                map.addLayer({
+                    id: 'stop-labels',
+                    type: 'symbol',
+                    source: 'stops',
+                    layout: {
+                        'text-field': ['to-string', ['get', 'annualOrder']],
+                        'text-font': ['DIN Pro Medium', 'Arial Unicode MS Regular'],
+                        'text-size': 11,
+                        'text-offset': [0, 1.05],
+                        'text-anchor': 'top'
+                    },
+                    paint: { 'text-halo-color': '#ffffff', 'text-halo-width': 1.2 }
+                });
+
+                const bounds = new mapboxgl.LngLatBounds();
+                data.stops.forEach(function (stop) { bounds.extend([stop.lon, stop.lat]); });
+                map.fitBounds(bounds, { padding: 48, duration: 0 });
+
+                map.on('click', 'stop-circles', function (event) {
+                    const stop = byId[event.features[0].properties.id];
+                    let body = '<h3>' + stop.annualOrder + '. ' + esc(stop.id) + '</h3>';
+                    body += '<div>' + esc(stop.groupLabel) + '</div>';
+                    body += '<div>Recommended stop ' + stop.annualOrder + ' of 58 · draft stop ' + stop.draftOrder + ' · leg ' + stop.draftLeg + ' ' + esc(stop.draftLegName) + '</div>';
+                    if (stop.overnightAfter) body += '<div>Suggested overnight after this stop.</div>';
+                    stop.facilities.forEach(function (facility) {
+                        body += '<div class="facility">';
+                        body += '<div><b>' + esc(facility.facilityId) + '</b> · ' + esc(facility.facilityType) + '</div>';
+                        body += '<div>' + esc(facility.area) + ' / ' + esc(facility.field) + '</div>';
+                        body += '<div>Frequency ' + facility.frequency + ' · controlled tank ' + (facility.controlledTank ? 'yes' : 'no') + '</div>';
+                        body += '<div>EC ' + esc(facility.ec) + ' · foreman ' + esc(facility.foreman) + '</div>';
+                        if (facility.comments) body += '<div>' + esc(facility.comments) + '</div>';
+                        body += '</div>';
+                    });
+                    new mapboxgl.Popup({ maxWidth: '340px' })
+                        .setLngLat(event.lngLat)
+                        .setHTML(body)
+                        .addTo(map);
+                });
+                map.on('mouseenter', 'stop-circles', function () { map.getCanvas().style.cursor = 'pointer'; });
+                map.on('mouseleave', 'stop-circles', function () { map.getCanvas().style.cursor = ''; });
+                content.querySelectorAll('input[data-layer]').forEach(function (input) {
+                    setLayerVisibility(input.dataset.layer, input.checked);
+                });
+                applyGroupStopFilter();
+            });
+
+            }
+
+            content.querySelectorAll('input[data-layer]').forEach(function (input) {
+                input.addEventListener('change', function () {
+                    setLayerVisibility(input.dataset.layer, input.checked);
+                    if (input.dataset.group) applyGroupStopFilter();
+                });
+            });
+
+            const TOKEN_KEY = 'cavvy2027-mapbox-token';
+            const tokenGate = document.getElementById('token-gate');
+            const tokenInput = document.getElementById('token-input');
+            const tokenError = document.getElementById('token-error');
+            function savedToken() {
+                try { return (localStorage.getItem(TOKEN_KEY) || '').trim(); } catch (err) { return ''; }
+            }
+            tokenGate.addEventListener('submit', function (event) {
+                event.preventDefault();
+                const token = tokenInput.value.trim();
+                if (!token) {
+                    try { localStorage.removeItem(TOKEN_KEY); } catch (err) { /* private mode */ }
+                    tokenError.textContent = 'Paste a Mapbox access token.';
+                    return;
+                }
+                try { localStorage.setItem(TOKEN_KEY, token); } catch (err) { /* private mode */ }
+                tokenError.textContent = '';
+                startMap(token);
+            });
+            document.getElementById('token-change').addEventListener('click', function () {
+                tokenGate.classList.remove('hidden');
+                document.getElementById('token-change').classList.add('hidden');
+                tokenInput.focus();
+            });
+            const initialToken = savedToken() || String(window.MAPBOX_TOKEN || '').trim();
+            if (initialToken) {
+                tokenInput.value = initialToken;
+                startMap(initialToken);
+            }
+        }
+    </script>
+</body>
+</html>

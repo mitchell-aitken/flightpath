@@ -1,0 +1,23 @@
+name: flight-path-optimizer
+services:
+- name: web
+  source_dir: /
+  github:
+    branch: main
+    deploy_on_push: true
+  dockerfile_path: Dockerfile
+  http_port: 5000
+  instance_count: 1
+  instance_size_slug: basic-xxs
+  health_check:
+    http_path: /api/config
+  envs:
+  - key: MAPBOX_ACCESS_TOKEN
+    scope: RUN_TIME
+    type: SECRET
+  - key: FLASK_ENV
+    value: production
+    scope: RUN_TIME
+  - key: FLASK_DEBUG
+    value: "False"
+    scope: RUN_TIME 

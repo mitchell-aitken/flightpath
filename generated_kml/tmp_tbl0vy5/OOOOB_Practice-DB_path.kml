@@ -1,0 +1,2816 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Shortest Path</name>
+  <Style id="normalLineStyle">
+    <LineStyle>
+      <color>ffff0000</color>
+      <width>3</width>
+    </LineStyle>
+  </Style>
+  <Style id="travelLineStyle">
+    <LineStyle>
+      <color>ff0000ff</color>
+      <width>4</width>
+    </LineStyle>
+  </Style>
+  <Style id="startPointStyle">
+    <IconStyle>
+      <color>ff00ff00</color>
+      <scale>1.2</scale>
+      <Icon>
+        <href>http://maps.google.com/mapfiles/kml/paddle/grn-stars.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Style id="endPointStyle">
+    <IconStyle>
+      <color>ff0000ff</color>
+      <scale>1.2</scale>
+      <Icon>
+        <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Style id="waypointStyle">
+    <IconStyle>
+      <scale>0.8</scale>
+      <Icon>
+        <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Folder>
+    <name>Points</name>
+    <Placemark>
+      <name>START (Custom User Start)</name>
+      <description>
+        Original Name: Custom User Start<br/>Visit Order: 1 of 107
+      </description>
+      <styleUrl>#startPointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.52448373513734,32.22134637383793,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#2 (Elgin C Glass)</name>
+      <description>
+        Original Name: Elgin C Glass<br/>Visit Order: 2 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.523,31.6641,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#3 (Wilde 48)</name>
+      <description>
+        Original Name: Wilde 48<br/>Visit Order: 3 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.516,31.64,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#4 (McDowell, Ellen 2)</name>
+      <description>
+        Original Name: McDowell, Ellen 2<br/>Visit Order: 4 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.524,31.6233,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#5 (Shell-McMasters 2)</name>
+      <description>
+        Original Name: Shell-McMasters 2<br/>Visit Order: 5 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.53,31.6071,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#6 (Merchant 14)</name>
+      <description>
+        Original Name: Merchant 14<br/>Visit Order: 6 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.538,31.6051,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#7 (Clark 15)</name>
+      <description>
+        Original Name: Clark 15<br/>Visit Order: 7 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.525,31.5954,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#8 (Merchant 16)</name>
+      <description>
+        Original Name: Merchant 16<br/>Visit Order: 8 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.532,31.5871,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#9 (Merchant 17)</name>
+      <description>
+        Original Name: Merchant 17<br/>Visit Order: 9 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.549,31.5837,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#10 (Cauble A-D)</name>
+      <description>
+        Original Name: Cauble A-D<br/>Visit Order: 10 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.547,31.5711,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#11 (Cauble 21-30)</name>
+      <description>
+        Original Name: Cauble 21-30<br/>Visit Order: 11 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.558,31.5735,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#12 (Merchant Estate)</name>
+      <description>
+        Original Name: Merchant Estate<br/>Visit Order: 12 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.566,31.5881,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#13 (Venable 12 ReaganCo 1)</name>
+      <description>
+        Original Name: Venable 12 ReaganCo 1<br/>Visit Order: 13 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.572,31.6013,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#14 (Merchant 13)</name>
+      <description>
+        Original Name: Merchant 13<br/>Visit Order: 14 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.553,31.5977,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#15 (Ricker 28A 2)</name>
+      <description>
+        Original Name: Ricker 28A 2<br/>Visit Order: 15 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.534,31.5651,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#16 (Ricker B 1)</name>
+      <description>
+        Original Name: Ricker B 1<br/>Visit Order: 16 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.521,31.564,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#17 (Ricker 28B 1)</name>
+      <description>
+        Original Name: Ricker 28B 1<br/>Visit Order: 17 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.519,31.5568,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#18 (Ricker E)</name>
+      <description>
+        Original Name: Ricker E<br/>Visit Order: 18 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.517,31.55,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#19 (Ricker J)</name>
+      <description>
+        Original Name: Ricker J<br/>Visit Order: 19 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.512,31.5468,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#20 (Ricker, Rupert BB)</name>
+      <description>
+        Original Name: Ricker, Rupert BB<br/>Visit Order: 20 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.502,31.5421,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#21 (Ricker Storage)</name>
+      <description>
+        Original Name: Ricker Storage<br/>Visit Order: 21 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.505,31.5298,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#22 (Ricker - MWJ)</name>
+      <description>
+        Original Name: Ricker - MWJ<br/>Visit Order: 22 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.508,31.523,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#23 (Ricker G)</name>
+      <description>
+        Original Name: Ricker G<br/>Visit Order: 23 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.516,31.5142,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#24 (Ricker 45)</name>
+      <description>
+        Original Name: Ricker 45<br/>Visit Order: 24 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.516,31.5139,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#25 (Ricker-Hughes 2-1 D)</name>
+      <description>
+        Original Name: Ricker-Hughes 2-1 D<br/>Visit Order: 25 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.51,31.5096,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#26 (Ricker, Rupert KO-B)</name>
+      <description>
+        Original Name: Ricker, Rupert KO-B<br/>Visit Order: 26 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.49,31.5138,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#27 (Ricker, Rupert KO 25)</name>
+      <description>
+        Original Name: Ricker, Rupert KO 25<br/>Visit Order: 27 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.486,31.523,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#28 (Childress Owens D)</name>
+      <description>
+        Original Name: Childress Owens D<br/>Visit Order: 28 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.474,31.5247,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#29 (Roda 1)</name>
+      <description>
+        Original Name: Roda 1<br/>Visit Order: 29 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.472,31.5165,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#30 (Ross)</name>
+      <description>
+        Original Name: Ross<br/>Visit Order: 30 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.473,31.5095,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#31 (Bingham)</name>
+      <description>
+        Original Name: Bingham<br/>Visit Order: 31 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.474,31.5018,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#32 (Fouch)</name>
+      <description>
+        Original Name: Fouch<br/>Visit Order: 32 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.473,31.5008,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#33 (Roach)</name>
+      <description>
+        Original Name: Roach<br/>Visit Order: 33 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.452,31.5161,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#34 (Sugg J)</name>
+      <description>
+        Original Name: Sugg J<br/>Visit Order: 34 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.458,31.5258,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#35 (Custom Stop 1)</name>
+      <description>
+        Original Name: Custom Stop 1<br/>Visit Order: 35 of 107
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.47040424762602,31.192426852680725,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#36 (Custom Stop 2)</name>
+      <description>
+        Original Name: Custom Stop 2<br/>Visit Order: 36 of 107
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.47040424762602,31.192426852680725,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#37 (Phillips Zulette 6)</name>
+      <description>
+        Original Name: Phillips Zulette 6<br/>Visit Order: 37 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.516,31.3927,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#38 (Hughes 22AA 4)</name>
+      <description>
+        Original Name: Hughes 22AA 4<br/>Visit Order: 38 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.5,31.404,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#39 (Zulette Hughes 22D)</name>
+      <description>
+        Original Name: Zulette Hughes 22D<br/>Visit Order: 39 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.5,31.4041,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#40 (Hughes 22 3)</name>
+      <description>
+        Original Name: Hughes 22 3<br/>Visit Order: 40 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.49,31.4052,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#41 (SRH B)</name>
+      <description>
+        Original Name: SRH B<br/>Visit Order: 41 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.474,31.4292,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#42 (SRH Taylor 17 1)</name>
+      <description>
+        Original Name: SRH Taylor 17 1<br/>Visit Order: 42 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.47,31.434,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#43 (Rocker BZ16 28)</name>
+      <description>
+        Original Name: Rocker BZ16 28<br/>Visit Order: 43 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.461,31.4429,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#44 (SRH 10A 1)</name>
+      <description>
+        Original Name: SRH 10A 1<br/>Visit Order: 44 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.433,31.434,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#45 (Rocker BZ 10)</name>
+      <description>
+        Original Name: Rocker BZ 10<br/>Visit Order: 45 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.422,31.4326,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#46 (SRH 8 1)</name>
+      <description>
+        Original Name: SRH 8 1<br/>Visit Order: 46 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.41,31.4407,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#47 (Rocker BZ 11-12)</name>
+      <description>
+        Original Name: Rocker BZ 11-12<br/>Visit Order: 47 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.406,31.4311,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#48 (SRH 12 1)</name>
+      <description>
+        Original Name: SRH 12 1<br/>Visit Order: 48 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.402,31.4298,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#49 (SRH 11-12A)</name>
+      <description>
+        Original Name: SRH 11-12A<br/>Visit Order: 49 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.407,31.4217,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#50 (SRH A)</name>
+      <description>
+        Original Name: SRH A<br/>Visit Order: 50 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.402,31.4172,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#51 (SRH 7 1)</name>
+      <description>
+        Original Name: SRH 7 1<br/>Visit Order: 51 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.388,31.441,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#52 (SRH Carlton 10/10B)</name>
+      <description>
+        Original Name: SRH Carlton 10/10B<br/>Visit Order: 52 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.403,31.4546,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#53 (SRH Carlton 10A/8BC)</name>
+      <description>
+        Original Name: SRH Carlton 10A/8BC<br/>Visit Order: 53 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.412,31.4518,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#54 (SRH 9/9A)</name>
+      <description>
+        Original Name: SRH 9/9A<br/>Visit Order: 54 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.427,31.4489,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#55 (SRH 10)</name>
+      <description>
+        Original Name: SRH 10<br/>Visit Order: 55 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.44,31.423,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#56 (SRH Swd 1D)</name>
+      <description>
+        Original Name: SRH Swd 1D<br/>Visit Order: 56 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.443,31.4224,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#57 (Sugg (TomBrown) 1)</name>
+      <description>
+        Original Name: Sugg (TomBrown) 1<br/>Visit Order: 57 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.423,31.4925,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#58 (Sugg,JD 137 1)</name>
+      <description>
+        Original Name: Sugg,JD 137 1<br/>Visit Order: 58 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.382,31.4998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#59 (Dorothy)</name>
+      <description>
+        Original Name: Dorothy<br/>Visit Order: 59 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.464,31.5233,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#60 (Nalley-Coy D-B)</name>
+      <description>
+        Original Name: Nalley-Coy D-B<br/>Visit Order: 60 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.468,31.5314,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#61 (Nalley)</name>
+      <description>
+        Original Name: Nalley<br/>Visit Order: 61 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.475,31.5336,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#62 (Ricker, Rupert KO 18)</name>
+      <description>
+        Original Name: Ricker, Rupert KO 18<br/>Visit Order: 62 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.487,31.5356,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#63 (Ricker, Rupert KO-C)</name>
+      <description>
+        Original Name: Ricker, Rupert KO-C<br/>Visit Order: 63 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.485,31.5428,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#64 (Sugg F-G)</name>
+      <description>
+        Original Name: Sugg F-G<br/>Visit Order: 64 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.466,31.5445,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#65 (Sugg H 1)</name>
+      <description>
+        Original Name: Sugg H 1<br/>Visit Order: 65 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.466,31.5445,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#66 (Sugg, C H - 195 3)</name>
+      <description>
+        Original Name: Sugg, C H - 195 3<br/>Visit Order: 66 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.453,31.5548,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#67 (Clarkson Estate)</name>
+      <description>
+        Original Name: Clarkson Estate<br/>Visit Order: 67 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.494,31.5683,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#68 (Ricker 27 (3-4))</name>
+      <description>
+        Original Name: Ricker 27 (3-4)<br/>Visit Order: 68 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.501,31.5628,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#69 (Ricker D)</name>
+      <description>
+        Original Name: Ricker D<br/>Visit Order: 69 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.511,31.5599,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#70 (Ricker 24 4)</name>
+      <description>
+        Original Name: Ricker 24 4<br/>Visit Order: 70 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.515,31.5723,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#71 (Ricker 24 A3)</name>
+      <description>
+        Original Name: Ricker 24 A3<br/>Visit Order: 71 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.515,31.5724,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#72 (Ricker 25A 4)</name>
+      <description>
+        Original Name: Ricker 25A 4<br/>Visit Order: 72 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.505,31.5833,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#73 (Ricker 25 3)</name>
+      <description>
+        Original Name: Ricker 25 3<br/>Visit Order: 73 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.502,31.5833,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#74 (Ricker 24A-25B-27A CTB)</name>
+      <description>
+        Original Name: Ricker 24A-25B-27A CTB<br/>Visit Order: 74 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.5,31.5781,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#75 (Ricker 35)</name>
+      <description>
+        Original Name: Ricker 35<br/>Visit Order: 75 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.525,31.5476,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#76 (Williams)</name>
+      <description>
+        Original Name: Williams<br/>Visit Order: 76 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.535,31.5442,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#77 (Williams (5-6))</name>
+      <description>
+        Original Name: Williams (5-6)<br/>Visit Order: 77 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.546,31.5433,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#78 (Williams 33)</name>
+      <description>
+        Original Name: Williams 33<br/>Visit Order: 78 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.558,31.5343,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#79 (Sikes 2)</name>
+      <description>
+        Original Name: Sikes 2<br/>Visit Order: 79 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.562,31.5256,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#80 (Chriesman)</name>
+      <description>
+        Original Name: Chriesman<br/>Visit Order: 80 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.567,31.5192,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#81 (Cauble 32 3R)</name>
+      <description>
+        Original Name: Cauble 32 3R<br/>Visit Order: 81 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.572,31.5357,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#82 (Greer 32 1)</name>
+      <description>
+        Original Name: Greer 32 1<br/>Visit Order: 82 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.579,31.539,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#83 (Wheeler Williams 39-34_1)</name>
+      <description>
+        Original Name: Wheeler Williams 39-34_1<br/>Visit Order: 83 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.535,31.524,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#84 (Ricker F2 - ENRON)</name>
+      <description>
+        Original Name: Ricker F2 - ENRON<br/>Visit Order: 84 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.525,31.5294,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#85 (Ricker F1 - ENRON)</name>
+      <description>
+        Original Name: Ricker F1 - ENRON<br/>Visit Order: 85 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.517,31.5331,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#86 (Ricker, Rupert HB)</name>
+      <description>
+        Original Name: Ricker, Rupert HB<br/>Visit Order: 86 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.517,31.5332,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#87 (Ricker 38-45 (1))</name>
+      <description>
+        Original Name: Ricker 38-45 (1)<br/>Visit Order: 87 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.518,31.5373,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#88 (Siler)</name>
+      <description>
+        Original Name: Siler<br/>Visit Order: 88 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.542,31.5126,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#89 (Gentry 2)</name>
+      <description>
+        Original Name: Gentry 2<br/>Visit Order: 89 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.546,31.4995,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#90 (Greer-Sikes 42-41 ABCD CTB)</name>
+      <description>
+        Original Name: Greer-Sikes 42-41 ABCD CTB<br/>Visit Order: 90 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.552,31.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#91 (Greer 5)</name>
+      <description>
+        Original Name: Greer 5<br/>Visit Order: 91 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.555,31.4896,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#92 (Bennett)</name>
+      <description>
+        Original Name: Bennett<br/>Visit Order: 92 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.551,31.4757,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#93 (Anguish A 1)</name>
+      <description>
+        Original Name: Anguish A 1<br/>Visit Order: 93 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.543,31.4757,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#94 (Hughes 13)</name>
+      <description>
+        Original Name: Hughes 13<br/>Visit Order: 94 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.539,31.4653,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#95 (Boren Pan-Am Hughes C)</name>
+      <description>
+        Original Name: Boren Pan-Am Hughes C<br/>Visit Order: 95 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.522,31.4805,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#96 (Boren Pan-Am Hughes B)</name>
+      <description>
+        Original Name: Boren Pan-Am Hughes B<br/>Visit Order: 96 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.521,31.4824,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#97 (Sam 1 1-8)</name>
+      <description>
+        Original Name: Sam 1 1-8<br/>Visit Order: 97 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.526,31.4837,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#98 (Boren, PanAm Hughes 2)</name>
+      <description>
+        Original Name: Boren, PanAm Hughes 2<br/>Visit Order: 98 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.523,31.4896,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#99 (20707 Haralson)</name>
+      <description>
+        Original Name: 20707 Haralson<br/>Visit Order: 99 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.526,31.4934,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#100 (Hughes)</name>
+      <description>
+        Original Name: Hughes<br/>Visit Order: 100 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.504,31.49,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#101 (Zulette 27-28 13)</name>
+      <description>
+        Original Name: Zulette 27-28 13<br/>Visit Order: 101 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.534,31.4266,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#102 (Pettit A)</name>
+      <description>
+        Original Name: Pettit A<br/>Visit Order: 102 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.561,31.4087,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#103 (Pettit C 9D)</name>
+      <description>
+        Original Name: Pettit C 9D<br/>Visit Order: 103 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.572,31.4034,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#104 (Hunt K)</name>
+      <description>
+        Original Name: Hunt K<br/>Visit Order: 104 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.575,31.3886,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#105 (Lottie Jalonick - A)</name>
+      <description>
+        Original Name: Lottie Jalonick - A<br/>Visit Order: 105 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.633,31.5065,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#106 (Pearce)</name>
+      <description>
+        Original Name: Pearce<br/>Visit Order: 106 of 107<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.653,31.6218,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>END (Custom User End)</name>
+      <description>
+        Original Name: Custom User End<br/>Visit Order: 107 of 107
+      </description>
+      <styleUrl>#endPointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.5249398006407,32.21118564396035,0</coordinates>
+      </Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>Path Segments</name>
+    <Placemark>
+      <name>Segment 1 (Custom User Start) to 2 (Elgin C Glass)</name>
+      <description>
+From: Custom User Start (Order #1)
+To: Elgin C Glass (Order #2)
+Distance: 38.48 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.52448373513734,32.22134637383793,0
+          -101.523,31.6641,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 2 (Elgin C Glass) to 3 (Wilde 48)</name>
+      <description>
+From: Elgin C Glass (Order #2)
+To: Wilde 48 (Order #3)
+Distance: 1.71 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.523,31.6641,0
+          -101.516,31.64,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 3 (Wilde 48) to 4 (McDowell, Ellen 2)</name>
+      <description>
+From: Wilde 48 (Order #3)
+To: McDowell, Ellen 2 (Order #4)
+Distance: 1.25 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.516,31.64,0
+          -101.524,31.6233,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 4 (McDowell, Ellen 2) to 5 (Shell-McMasters 2)</name>
+      <description>
+From: McDowell, Ellen 2 (Order #4)
+To: Shell-McMasters 2 (Order #5)
+Distance: 1.17 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.524,31.6233,0
+          -101.53,31.6071,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 5 (Shell-McMasters 2) to 6 (Merchant 14)</name>
+      <description>
+From: Shell-McMasters 2 (Order #5)
+To: Merchant 14 (Order #6)
+Distance: 0.49 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.53,31.6071,0
+          -101.538,31.6051,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 6 (Merchant 14) to 7 (Clark 15)</name>
+      <description>
+From: Merchant 14 (Order #6)
+To: Clark 15 (Order #7)
+Distance: 1.02 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.538,31.6051,0
+          -101.525,31.5954,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 7 (Clark 15) to 8 (Merchant 16)</name>
+      <description>
+From: Clark 15 (Order #7)
+To: Merchant 16 (Order #8)
+Distance: 0.71 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.525,31.5954,0
+          -101.532,31.5871,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 8 (Merchant 16) to 9 (Merchant 17)</name>
+      <description>
+From: Merchant 16 (Order #8)
+To: Merchant 17 (Order #9)
+Distance: 1.03 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.532,31.5871,0
+          -101.549,31.5837,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 9 (Merchant 17) to 10 (Cauble A-D)</name>
+      <description>
+From: Merchant 17 (Order #9)
+To: Cauble A-D (Order #10)
+Distance: 0.88 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.549,31.5837,0
+          -101.547,31.5711,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 10 (Cauble A-D) to 11 (Cauble 21-30)</name>
+      <description>
+From: Cauble A-D (Order #10)
+To: Cauble 21-30 (Order #11)
+Distance: 0.67 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.547,31.5711,0
+          -101.558,31.5735,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 11 (Cauble 21-30) to 12 (Merchant Estate)</name>
+      <description>
+From: Cauble 21-30 (Order #11)
+To: Merchant Estate (Order #12)
+Distance: 1.11 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.558,31.5735,0
+          -101.566,31.5881,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 12 (Merchant Estate) to 13 (Venable 12 ReaganCo 1)</name>
+      <description>
+From: Merchant Estate (Order #12)
+To: Venable 12 ReaganCo 1 (Order #13)
+Distance: 0.98 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.566,31.5881,0
+          -101.572,31.6013,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 13 (Venable 12 ReaganCo 1) to 14 (Merchant 13)</name>
+      <description>
+From: Venable 12 ReaganCo 1 (Order #13)
+To: Merchant 13 (Order #14)
+Distance: 1.14 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.572,31.6013,0
+          -101.553,31.5977,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 14 (Merchant 13) to 15 (Ricker 28A 2)</name>
+      <description>
+From: Merchant 13 (Order #14)
+To: Ricker 28A 2 (Order #15)
+Distance: 2.51 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.553,31.5977,0
+          -101.534,31.5651,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 15 (Ricker 28A 2) to 16 (Ricker B 1)</name>
+      <description>
+From: Ricker 28A 2 (Order #15)
+To: Ricker B 1 (Order #16)
+Distance: 0.77 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.534,31.5651,0
+          -101.521,31.564,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 16 (Ricker B 1) to 17 (Ricker 28B 1)</name>
+      <description>
+From: Ricker B 1 (Order #16)
+To: Ricker 28B 1 (Order #17)
+Distance: 0.51 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.521,31.564,0
+          -101.519,31.5568,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 17 (Ricker 28B 1) to 18 (Ricker E)</name>
+      <description>
+From: Ricker 28B 1 (Order #17)
+To: Ricker E (Order #18)
+Distance: 0.48 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.519,31.5568,0
+          -101.517,31.55,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 18 (Ricker E) to 19 (Ricker J)</name>
+      <description>
+From: Ricker E (Order #18)
+To: Ricker J (Order #19)
+Distance: 0.37 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.517,31.55,0
+          -101.512,31.5468,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 19 (Ricker J) to 20 (Ricker, Rupert BB)</name>
+      <description>
+From: Ricker J (Order #19)
+To: Ricker, Rupert BB (Order #20)
+Distance: 0.67 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.512,31.5468,0
+          -101.502,31.5421,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 20 (Ricker, Rupert BB) to 21 (Ricker Storage)</name>
+      <description>
+From: Ricker, Rupert BB (Order #20)
+To: Ricker Storage (Order #21)
+Distance: 0.87 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.502,31.5421,0
+          -101.505,31.5298,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 21 (Ricker Storage) to 22 (Ricker - MWJ)</name>
+      <description>
+From: Ricker Storage (Order #21)
+To: Ricker - MWJ (Order #22)
+Distance: 0.50 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.505,31.5298,0
+          -101.508,31.523,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 22 (Ricker - MWJ) to 23 (Ricker G)</name>
+      <description>
+From: Ricker - MWJ (Order #22)
+To: Ricker G (Order #23)
+Distance: 0.77 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.508,31.523,0
+          -101.516,31.5142,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 23 (Ricker G) to 24 (Ricker 45)</name>
+      <description>
+From: Ricker G (Order #23)
+To: Ricker 45 (Order #24)
+Distance: 0.02 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.516,31.5142,0
+          -101.516,31.5139,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 24 (Ricker 45) to 25 (Ricker-Hughes 2-1 D)</name>
+      <description>
+From: Ricker 45 (Order #24)
+To: Ricker-Hughes 2-1 D (Order #25)
+Distance: 0.46 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.516,31.5139,0
+          -101.51,31.5096,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 25 (Ricker-Hughes 2-1 D) to 26 (Ricker, Rupert KO-B)</name>
+      <description>
+From: Ricker-Hughes 2-1 D (Order #25)
+To: Ricker, Rupert KO-B (Order #26)
+Distance: 1.21 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.51,31.5096,0
+          -101.49,31.5138,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 26 (Ricker, Rupert KO-B) to 27 (Ricker, Rupert KO 25)</name>
+      <description>
+From: Ricker, Rupert KO-B (Order #26)
+To: Ricker, Rupert KO 25 (Order #27)
+Distance: 0.68 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.49,31.5138,0
+          -101.486,31.523,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 27 (Ricker, Rupert KO 25) to 28 (Childress Owens D)</name>
+      <description>
+From: Ricker, Rupert KO 25 (Order #27)
+To: Childress Owens D (Order #28)
+Distance: 0.72 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.486,31.523,0
+          -101.474,31.5247,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 28 (Childress Owens D) to 29 (Roda 1)</name>
+      <description>
+From: Childress Owens D (Order #28)
+To: Roda 1 (Order #29)
+Distance: 0.58 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.474,31.5247,0
+          -101.472,31.5165,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 29 (Roda 1) to 30 (Ross)</name>
+      <description>
+From: Roda 1 (Order #29)
+To: Ross (Order #30)
+Distance: 0.49 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.472,31.5165,0
+          -101.473,31.5095,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 30 (Ross) to 31 (Bingham)</name>
+      <description>
+From: Ross (Order #30)
+To: Bingham (Order #31)
+Distance: 0.53 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.473,31.5095,0
+          -101.474,31.5018,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 31 (Bingham) to 32 (Fouch)</name>
+      <description>
+From: Bingham (Order #31)
+To: Fouch (Order #32)
+Distance: 0.09 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.474,31.5018,0
+          -101.473,31.5008,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 32 (Fouch) to 33 (Roach)</name>
+      <description>
+From: Fouch (Order #32)
+To: Roach (Order #33)
+Distance: 1.63 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.473,31.5008,0
+          -101.452,31.5161,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 33 (Roach) to 34 (Sugg J)</name>
+      <description>
+From: Roach (Order #33)
+To: Sugg J (Order #34)
+Distance: 0.76 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.452,31.5161,0
+          -101.458,31.5258,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 34 (Sugg J) to 35 (Custom Stop 1)</name>
+      <description>
+From: Sugg J (Order #34)
+To: Custom Stop 1 (Order #35)
+Distance: 23.03 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.458,31.5258,0
+          -101.47040424762602,31.192426852680725,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 35 (Custom Stop 1) to 36 (Custom Stop 2)</name>
+      <description>
+From: Custom Stop 1 (Order #35)
+To: Custom Stop 2 (Order #36)
+Distance: 0.00 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.47040424762602,31.192426852680725,0
+          -101.47040424762602,31.192426852680725,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 36 (Custom Stop 2) to 37 (Phillips Zulette 6)</name>
+      <description>
+From: Custom Stop 2 (Order #36)
+To: Phillips Zulette 6 (Order #37)
+Distance: 14.09 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.47040424762602,31.192426852680725,0
+          -101.516,31.3927,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 37 (Phillips Zulette 6) to 38 (Hughes 22AA 4)</name>
+      <description>
+From: Phillips Zulette 6 (Order #37)
+To: Hughes 22AA 4 (Order #38)
+Distance: 1.22 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.516,31.3927,0
+          -101.5,31.404,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 38 (Hughes 22AA 4) to 39 (Zulette Hughes 22D)</name>
+      <description>
+From: Hughes 22AA 4 (Order #38)
+To: Zulette Hughes 22D (Order #39)
+Distance: 0.01 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.5,31.404,0
+          -101.5,31.4041,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 39 (Zulette Hughes 22D) to 40 (Hughes 22 3)</name>
+      <description>
+From: Zulette Hughes 22D (Order #39)
+To: Hughes 22 3 (Order #40)
+Distance: 0.59 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.5,31.4041,0
+          -101.49,31.4052,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 40 (Hughes 22 3) to 41 (SRH B)</name>
+      <description>
+From: Hughes 22 3 (Order #40)
+To: SRH B (Order #41)
+Distance: 1.91 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.49,31.4052,0
+          -101.474,31.4292,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 41 (SRH B) to 42 (SRH Taylor 17 1)</name>
+      <description>
+From: SRH B (Order #41)
+To: SRH Taylor 17 1 (Order #42)
+Distance: 0.41 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.474,31.4292,0
+          -101.47,31.434,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 42 (SRH Taylor 17 1) to 43 (Rocker BZ16 28)</name>
+      <description>
+From: SRH Taylor 17 1 (Order #42)
+To: Rocker BZ16 28 (Order #43)
+Distance: 0.81 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.47,31.434,0
+          -101.461,31.4429,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 43 (Rocker BZ16 28) to 44 (SRH 10A 1)</name>
+      <description>
+From: Rocker BZ16 28 (Order #43)
+To: SRH 10A 1 (Order #44)
+Distance: 1.76 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.461,31.4429,0
+          -101.433,31.434,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 44 (SRH 10A 1) to 45 (Rocker BZ 10)</name>
+      <description>
+From: SRH 10A 1 (Order #44)
+To: Rocker BZ 10 (Order #45)
+Distance: 0.66 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.433,31.434,0
+          -101.422,31.4326,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 45 (Rocker BZ 10) to 46 (SRH 8 1)</name>
+      <description>
+From: Rocker BZ 10 (Order #45)
+To: SRH 8 1 (Order #46)
+Distance: 0.90 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.422,31.4326,0
+          -101.41,31.4407,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 46 (SRH 8 1) to 47 (Rocker BZ 11-12)</name>
+      <description>
+From: SRH 8 1 (Order #46)
+To: Rocker BZ 11-12 (Order #47)
+Distance: 0.70 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.41,31.4407,0
+          -101.406,31.4311,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 47 (Rocker BZ 11-12) to 48 (SRH 12 1)</name>
+      <description>
+From: Rocker BZ 11-12 (Order #47)
+To: SRH 12 1 (Order #48)
+Distance: 0.25 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.406,31.4311,0
+          -101.402,31.4298,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 48 (SRH 12 1) to 49 (SRH 11-12A)</name>
+      <description>
+From: SRH 12 1 (Order #48)
+To: SRH 11-12A (Order #49)
+Distance: 0.63 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.402,31.4298,0
+          -101.407,31.4217,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 49 (SRH 11-12A) to 50 (SRH A)</name>
+      <description>
+From: SRH 11-12A (Order #49)
+To: SRH A (Order #50)
+Distance: 0.43 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.407,31.4217,0
+          -101.402,31.4172,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 50 (SRH A) to 51 (SRH 7 1)</name>
+      <description>
+From: SRH A (Order #50)
+To: SRH 7 1 (Order #51)
+Distance: 1.84 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.402,31.4172,0
+          -101.388,31.441,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 51 (SRH 7 1) to 52 (SRH Carlton 10/10B)</name>
+      <description>
+From: SRH 7 1 (Order #51)
+To: SRH Carlton 10/10B (Order #52)
+Distance: 1.29 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.388,31.441,0
+          -101.403,31.4546,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 52 (SRH Carlton 10/10B) to 53 (SRH Carlton 10A/8BC)</name>
+      <description>
+From: SRH Carlton 10/10B (Order #52)
+To: SRH Carlton 10A/8BC (Order #53)
+Distance: 0.56 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.403,31.4546,0
+          -101.412,31.4518,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 53 (SRH Carlton 10A/8BC) to 54 (SRH 9/9A)</name>
+      <description>
+From: SRH Carlton 10A/8BC (Order #53)
+To: SRH 9/9A (Order #54)
+Distance: 0.91 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.412,31.4518,0
+          -101.427,31.4489,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 54 (SRH 9/9A) to 55 (SRH 10)</name>
+      <description>
+From: SRH 9/9A (Order #54)
+To: SRH 10 (Order #55)
+Distance: 1.95 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.427,31.4489,0
+          -101.44,31.423,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 55 (SRH 10) to 56 (SRH Swd 1D)</name>
+      <description>
+From: SRH 10 (Order #55)
+To: SRH Swd 1D (Order #56)
+Distance: 0.18 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.44,31.423,0
+          -101.443,31.4224,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 56 (SRH Swd 1D) to 57 (Sugg (TomBrown) 1)</name>
+      <description>
+From: SRH Swd 1D (Order #56)
+To: Sugg (TomBrown) 1 (Order #57)
+Distance: 4.98 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.443,31.4224,0
+          -101.423,31.4925,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 57 (Sugg (TomBrown) 1) to 58 (Sugg,JD 137 1)</name>
+      <description>
+From: Sugg (TomBrown) 1 (Order #57)
+To: Sugg,JD 137 1 (Order #58)
+Distance: 2.47 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.423,31.4925,0
+          -101.382,31.4998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 58 (Sugg,JD 137 1) to 59 (Dorothy)</name>
+      <description>
+From: Sugg,JD 137 1 (Order #58)
+To: Dorothy (Order #59)
+Distance: 5.09 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.382,31.4998,0
+          -101.464,31.5233,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 59 (Dorothy) to 60 (Nalley-Coy D-B)</name>
+      <description>
+From: Dorothy (Order #59)
+To: Nalley-Coy D-B (Order #60)
+Distance: 0.61 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.464,31.5233,0
+          -101.468,31.5314,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 60 (Nalley-Coy D-B) to 61 (Nalley)</name>
+      <description>
+From: Nalley-Coy D-B (Order #60)
+To: Nalley (Order #61)
+Distance: 0.44 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.468,31.5314,0
+          -101.475,31.5336,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 61 (Nalley) to 62 (Ricker, Rupert KO 18)</name>
+      <description>
+From: Nalley (Order #61)
+To: Ricker, Rupert KO 18 (Order #62)
+Distance: 0.72 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.475,31.5336,0
+          -101.487,31.5356,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 62 (Ricker, Rupert KO 18) to 63 (Ricker, Rupert KO-C)</name>
+      <description>
+From: Ricker, Rupert KO 18 (Order #62)
+To: Ricker, Rupert KO-C (Order #63)
+Distance: 0.51 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.487,31.5356,0
+          -101.485,31.5428,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 63 (Ricker, Rupert KO-C) to 64 (Sugg F-G)</name>
+      <description>
+From: Ricker, Rupert KO-C (Order #63)
+To: Sugg F-G (Order #64)
+Distance: 1.12 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.485,31.5428,0
+          -101.466,31.5445,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 64 (Sugg F-G) to 65 (Sugg H 1)</name>
+      <description>
+From: Sugg F-G (Order #64)
+To: Sugg H 1 (Order #65)
+Distance: 0.00 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.466,31.5445,0
+          -101.466,31.5445,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 65 (Sugg H 1) to 66 (Sugg, C H - 195 3)</name>
+      <description>
+From: Sugg H 1 (Order #65)
+To: Sugg, C H - 195 3 (Order #66)
+Distance: 1.04 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.466,31.5445,0
+          -101.453,31.5548,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 66 (Sugg, C H - 195 3) to 67 (Clarkson Estate)</name>
+      <description>
+From: Sugg, C H - 195 3 (Order #66)
+To: Clarkson Estate (Order #67)
+Distance: 2.59 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.453,31.5548,0
+          -101.494,31.5683,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 67 (Clarkson Estate) to 68 (Ricker 27 (3-4))</name>
+      <description>
+From: Clarkson Estate (Order #67)
+To: Ricker 27 (3-4) (Order #68)
+Distance: 0.56 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.494,31.5683,0
+          -101.501,31.5628,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 68 (Ricker 27 (3-4)) to 69 (Ricker D)</name>
+      <description>
+From: Ricker 27 (3-4) (Order #68)
+To: Ricker D (Order #69)
+Distance: 0.62 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.501,31.5628,0
+          -101.511,31.5599,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 69 (Ricker D) to 70 (Ricker 24 4)</name>
+      <description>
+From: Ricker D (Order #69)
+To: Ricker 24 4 (Order #70)
+Distance: 0.89 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.511,31.5599,0
+          -101.515,31.5723,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 70 (Ricker 24 4) to 71 (Ricker 24 A3)</name>
+      <description>
+From: Ricker 24 4 (Order #70)
+To: Ricker 24 A3 (Order #71)
+Distance: 0.01 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.515,31.5723,0
+          -101.515,31.5724,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 71 (Ricker 24 A3) to 72 (Ricker 25A 4)</name>
+      <description>
+From: Ricker 24 A3 (Order #71)
+To: Ricker 25A 4 (Order #72)
+Distance: 0.96 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.515,31.5724,0
+          -101.505,31.5833,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 72 (Ricker 25A 4) to 73 (Ricker 25 3)</name>
+      <description>
+From: Ricker 25A 4 (Order #72)
+To: Ricker 25 3 (Order #73)
+Distance: 0.18 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.505,31.5833,0
+          -101.502,31.5833,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 73 (Ricker 25 3) to 74 (Ricker 24A-25B-27A CTB)</name>
+      <description>
+From: Ricker 25 3 (Order #73)
+To: Ricker 24A-25B-27A CTB (Order #74)
+Distance: 0.38 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.502,31.5833,0
+          -101.5,31.5781,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 74 (Ricker 24A-25B-27A CTB) to 75 (Ricker 35)</name>
+      <description>
+From: Ricker 24A-25B-27A CTB (Order #74)
+To: Ricker 35 (Order #75)
+Distance: 2.57 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.5,31.5781,0
+          -101.525,31.5476,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 75 (Ricker 35) to 76 (Williams)</name>
+      <description>
+From: Ricker 35 (Order #75)
+To: Williams (Order #76)
+Distance: 0.63 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.525,31.5476,0
+          -101.535,31.5442,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 76 (Williams) to 77 (Williams (5-6))</name>
+      <description>
+From: Williams (Order #76)
+To: Williams (5-6) (Order #77)
+Distance: 0.65 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.535,31.5442,0
+          -101.546,31.5433,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 77 (Williams (5-6)) to 78 (Williams 33)</name>
+      <description>
+From: Williams (5-6) (Order #77)
+To: Williams 33 (Order #78)
+Distance: 0.94 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.546,31.5433,0
+          -101.558,31.5343,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 78 (Williams 33) to 79 (Sikes 2)</name>
+      <description>
+From: Williams 33 (Order #78)
+To: Sikes 2 (Order #79)
+Distance: 0.65 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.558,31.5343,0
+          -101.562,31.5256,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 79 (Sikes 2) to 80 (Chriesman)</name>
+      <description>
+From: Sikes 2 (Order #79)
+To: Chriesman (Order #80)
+Distance: 0.53 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.562,31.5256,0
+          -101.567,31.5192,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 80 (Chriesman) to 81 (Cauble 32 3R)</name>
+      <description>
+From: Chriesman (Order #80)
+To: Cauble 32 3R (Order #81)
+Distance: 1.18 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.567,31.5192,0
+          -101.572,31.5357,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 81 (Cauble 32 3R) to 82 (Greer 32 1)</name>
+      <description>
+From: Cauble 32 3R (Order #81)
+To: Greer 32 1 (Order #82)
+Distance: 0.47 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.572,31.5357,0
+          -101.579,31.539,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 82 (Greer 32 1) to 83 (Wheeler Williams 39-34_1)</name>
+      <description>
+From: Greer 32 1 (Order #82)
+To: Wheeler Williams 39-34_1 (Order #83)
+Distance: 2.79 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.579,31.539,0
+          -101.535,31.524,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 83 (Wheeler Williams 39-34_1) to 84 (Ricker F2 - ENRON)</name>
+      <description>
+From: Wheeler Williams 39-34_1 (Order #83)
+To: Ricker F2 - ENRON (Order #84)
+Distance: 0.70 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.535,31.524,0
+          -101.525,31.5294,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 84 (Ricker F2 - ENRON) to 85 (Ricker F1 - ENRON)</name>
+      <description>
+From: Ricker F2 - ENRON (Order #84)
+To: Ricker F1 - ENRON (Order #85)
+Distance: 0.54 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.525,31.5294,0
+          -101.517,31.5331,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 85 (Ricker F1 - ENRON) to 86 (Ricker, Rupert HB)</name>
+      <description>
+From: Ricker F1 - ENRON (Order #85)
+To: Ricker, Rupert HB (Order #86)
+Distance: 0.01 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.517,31.5331,0
+          -101.517,31.5332,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 86 (Ricker, Rupert HB) to 87 (Ricker 38-45 (1))</name>
+      <description>
+From: Ricker, Rupert HB (Order #86)
+To: Ricker 38-45 (1) (Order #87)
+Distance: 0.29 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.517,31.5332,0
+          -101.518,31.5373,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 87 (Ricker 38-45 (1)) to 88 (Siler)</name>
+      <description>
+From: Ricker 38-45 (1) (Order #87)
+To: Siler (Order #88)
+Distance: 2.21 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.518,31.5373,0
+          -101.542,31.5126,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 88 (Siler) to 89 (Gentry 2)</name>
+      <description>
+From: Siler (Order #88)
+To: Gentry 2 (Order #89)
+Distance: 0.93 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.542,31.5126,0
+          -101.546,31.4995,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 89 (Gentry 2) to 90 (Greer-Sikes 42-41 ABCD CTB)</name>
+      <description>
+From: Gentry 2 (Order #89)
+To: Greer-Sikes 42-41 ABCD CTB (Order #90)
+Distance: 0.35 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.546,31.4995,0
+          -101.552,31.5,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 90 (Greer-Sikes 42-41 ABCD CTB) to 91 (Greer 5)</name>
+      <description>
+From: Greer-Sikes 42-41 ABCD CTB (Order #90)
+To: Greer 5 (Order #91)
+Distance: 0.74 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.552,31.5,0
+          -101.555,31.4896,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 91 (Greer 5) to 92 (Bennett)</name>
+      <description>
+From: Greer 5 (Order #91)
+To: Bennett (Order #92)
+Distance: 0.99 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.555,31.4896,0
+          -101.551,31.4757,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 92 (Bennett) to 93 (Anguish A 1)</name>
+      <description>
+From: Bennett (Order #92)
+To: Anguish A 1 (Order #93)
+Distance: 0.47 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.551,31.4757,0
+          -101.543,31.4757,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 93 (Anguish A 1) to 94 (Hughes 13)</name>
+      <description>
+From: Anguish A 1 (Order #93)
+To: Hughes 13 (Order #94)
+Distance: 0.76 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.543,31.4757,0
+          -101.539,31.4653,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 94 (Hughes 13) to 95 (Boren Pan-Am Hughes C)</name>
+      <description>
+From: Hughes 13 (Order #94)
+To: Boren Pan-Am Hughes C (Order #95)
+Distance: 1.45 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.539,31.4653,0
+          -101.522,31.4805,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 95 (Boren Pan-Am Hughes C) to 96 (Boren Pan-Am Hughes B)</name>
+      <description>
+From: Boren Pan-Am Hughes C (Order #95)
+To: Boren Pan-Am Hughes B (Order #96)
+Distance: 0.14 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.522,31.4805,0
+          -101.521,31.4824,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 96 (Boren Pan-Am Hughes B) to 97 (Sam 1 1-8)</name>
+      <description>
+From: Boren Pan-Am Hughes B (Order #96)
+To: Sam 1 1-8 (Order #97)
+Distance: 0.31 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.521,31.4824,0
+          -101.526,31.4837,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 97 (Sam 1 1-8) to 98 (Boren, PanAm Hughes 2)</name>
+      <description>
+From: Sam 1 1-8 (Order #97)
+To: Boren, PanAm Hughes 2 (Order #98)
+Distance: 0.44 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.526,31.4837,0
+          -101.523,31.4896,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 98 (Boren, PanAm Hughes 2) to 99 (20707 Haralson)</name>
+      <description>
+From: Boren, PanAm Hughes 2 (Order #98)
+To: 20707 Haralson (Order #99)
+Distance: 0.32 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.523,31.4896,0
+          -101.526,31.4934,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 99 (20707 Haralson) to 100 (Hughes)</name>
+      <description>
+From: 20707 Haralson (Order #99)
+To: Hughes (Order #100)
+Distance: 1.32 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.526,31.4934,0
+          -101.504,31.49,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 100 (Hughes) to 101 (Zulette 27-28 13)</name>
+      <description>
+From: Hughes (Order #100)
+To: Zulette 27-28 13 (Order #101)
+Distance: 4.72 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.504,31.49,0
+          -101.534,31.4266,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 101 (Zulette 27-28 13) to 102 (Pettit A)</name>
+      <description>
+From: Zulette 27-28 13 (Order #101)
+To: Pettit A (Order #102)
+Distance: 2.01 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.534,31.4266,0
+          -101.561,31.4087,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 102 (Pettit A) to 103 (Pettit C 9D)</name>
+      <description>
+From: Pettit A (Order #102)
+To: Pettit C 9D (Order #103)
+Distance: 0.74 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.561,31.4087,0
+          -101.572,31.4034,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 103 (Pettit C 9D) to 104 (Hunt K)</name>
+      <description>
+From: Pettit C 9D (Order #103)
+To: Hunt K (Order #104)
+Distance: 1.04 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.572,31.4034,0
+          -101.575,31.3886,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 104 (Hunt K) to 105 (Lottie Jalonick - A)</name>
+      <description>
+From: Hunt K (Order #104)
+To: Lottie Jalonick - A (Order #105)
+Distance: 8.83 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.575,31.3886,0
+          -101.633,31.5065,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 105 (Lottie Jalonick - A) to 106 (Pearce)</name>
+      <description>
+From: Lottie Jalonick - A (Order #105)
+To: Pearce (Order #106)
+Distance: 8.05 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.633,31.5065,0
+          -101.653,31.6218,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 106 (Pearce) to 107 (Custom User End)</name>
+      <description>
+From: Pearce (Order #106)
+To: Custom User End (Order #107)
+Distance: 41.38 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.653,31.6218,0
+          -101.5249398006407,32.21118564396035,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Folder>
+</Document>
+</kml>

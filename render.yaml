@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: flight-path-optimizer
+    env: docker
+    plan: starter
+    healthCheckPath: /api/config
+    envVars:
+      - key: MAPBOX_ACCESS_TOKEN
+        sync: false  # Set this in Render dashboard
+      - key: FLASK_ENV
+        value: production
+      - key: FLASK_DEBUG
+        value: "False" 

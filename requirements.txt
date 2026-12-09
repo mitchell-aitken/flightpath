@@ -1,0 +1,6 @@
+Flask
+lxml
+numpy
+requests
+python-dotenv
+gunicorn 

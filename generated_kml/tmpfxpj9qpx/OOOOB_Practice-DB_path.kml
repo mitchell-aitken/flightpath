@@ -1,0 +1,2764 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Shortest Path</name>
+  <Style id="normalLineStyle">
+    <LineStyle>
+      <color>ffff0000</color>
+      <width>3</width>
+    </LineStyle>
+  </Style>
+  <Style id="travelLineStyle">
+    <LineStyle>
+      <color>ff0000ff</color>
+      <width>4</width>
+    </LineStyle>
+  </Style>
+  <Style id="startPointStyle">
+    <IconStyle>
+      <color>ff00ff00</color>
+      <scale>1.2</scale>
+      <Icon>
+        <href>http://maps.google.com/mapfiles/kml/paddle/grn-stars.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Style id="endPointStyle">
+    <IconStyle>
+      <color>ff0000ff</color>
+      <scale>1.2</scale>
+      <Icon>
+        <href>http://maps.google.com/mapfiles/kml/paddle/red-stars.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Style id="waypointStyle">
+    <IconStyle>
+      <scale>0.8</scale>
+      <Icon>
+        <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Folder>
+    <name>Points</name>
+    <Placemark>
+      <name>START (Custom User Start)</name>
+      <description>
+        Original Name: Custom User Start<br/>Visit Order: 1 of 105
+      </description>
+      <styleUrl>#startPointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.5219069121945,32.218087252587566,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#2 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 2 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.52298,31.66406299999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#3 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 3 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.516252,31.63997999999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#4 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 4 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.524122,31.62334599999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#5 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 5 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.530179,31.607061,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#6 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 6 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.538458,31.60507000000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#7 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 7 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.55303,31.597655,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#8 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 8 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.549025,31.58366400000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#9 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 9 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.54729,31.571131,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#10 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 10 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.557797,31.573467,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#11 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 11 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.565765,31.58809700000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#12 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 12 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.572043,31.60126300000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#13 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 13 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.532039,31.58708999999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#14 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 14 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.525026,31.59536600000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#15 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 15 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.505384,31.58333400000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#16 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 16 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.501824,31.583287,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#17 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 17 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.49951,31.57812000000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#18 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 18 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.493945,31.568265,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#19 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 19 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.501322,31.562766,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#20 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 20 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.511316,31.55988300000003,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#21 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 21 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.519026,31.55682700000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#22 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 22 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.516612,31.55002899999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#23 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 23 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.511648,31.54680700000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#24 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 24 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.501812,31.54207299999997,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#25 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 25 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.504818,31.52982900000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#26 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 26 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.507813,31.52295399999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#27 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 27 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.516096,31.51415600000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#28 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 28 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.516094,31.51394199999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#29 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 29 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.510135,31.50955699999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#30 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 30 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.489695,31.51383800000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#31 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 31 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.485647,31.52299500000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#32 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 32 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.474116,31.524682,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#33 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 33 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.468382,31.531409,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#34 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 34 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.474876,31.533617,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#35 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 35 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.486762,31.53563,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#36 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 36 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.484748,31.54276200000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#37 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 37 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.465979,31.54445899999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#38 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 38 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.465979,31.544508,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#39 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 39 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.45262,31.55481700000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#40 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 40 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.457806,31.52581499999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#41 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 41 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.463932,31.523255,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#42 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 42 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.471933,31.51653699999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#43 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 43 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.473068,31.50947800000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#44 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 44 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.473719,31.50182300000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#45 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 45 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.472838,31.500782,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#46 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 46 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.451844,31.51611199999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#47 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 47 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.422821,31.49245399999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#48 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 48 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.381559,31.49980899999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#49 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 49 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.402504,31.454561,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#50 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 50 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.411616,31.45176000000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#51 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 51 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.410153,31.440708,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#52 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 52 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.405528,31.43109499999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#53 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 53 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.401593,31.42981100000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#54 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 54 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.40727,31.42170699999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#55 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 55 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.401764,31.41718399999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#56 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 56 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.422042,31.43256599999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#57 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 57 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.43325,31.433982,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#58 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 58 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.440318,31.423006,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#59 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 59 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.442765,31.42242999999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#60 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 60 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.461238,31.44292499999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#61 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 61 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.470294,31.43399700000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#62 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 62 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.473801,31.429176,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#63 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 63 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.48951,31.40519,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#64 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 64 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.499648,31.40410500000003,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#65 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 65 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.499647,31.40401399999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#66 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 66 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.516115,31.39271500000003,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#67 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 67 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.533746,31.426555,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#68 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 68 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.561175,31.40867499999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#69 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 69 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.571956,31.40338300000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#70 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 70 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.575152,31.38857500000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#71 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 71 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.539308,31.46534600000003,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#72 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 72 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.542843,31.475698,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#73 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 73 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.551337,31.47572800000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#74 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 74 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.555065,31.48958500000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#75 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 75 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.552498,31.50004600000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#76 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 76 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.546473,31.499469,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#77 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 77 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.542068,31.51258999999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#78 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 78 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.535,31.524,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#79 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 79 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.524613,31.529399,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#80 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 80 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.517218,31.53309500000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#81 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 81 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.516888,31.53315399999997,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#82 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 82 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.517569,31.53725800000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#83 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 83 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.524903,31.54760600000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#84 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 84 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.535342,31.544221,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#85 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 85 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.54606,31.54333199999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#86 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 86 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.558082,31.53428599999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#87 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 87 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.562174,31.52564899999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#88 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 88 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.566639,31.51923299999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#89 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 89 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.571763,31.53567500000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#90 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 90 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.579274,31.53902999999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#91 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 91 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.534416,31.56506799999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#92 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 92 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.520793,31.564017,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#93 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 93 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.515355,31.572341,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#94 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 94 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.515363,31.57241600000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#95 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 95 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.525818,31.49335900000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#96 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 96 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.5229,31.48962499999997,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#97 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 97 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.526482,31.48374599999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#98 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 98 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.521415,31.48237299999998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#99 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 99 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.52151,31.480484,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#100 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 100 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.504305,31.48995500000002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#101 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 101 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.427084,31.448903,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#102 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 102 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.388111,31.44099700000001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#103 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 103 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.632735,31.50650599999999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#104 (Unnamed Placemark)</name>
+      <description>
+        Original Name: Unnamed Placemark<br/>Visit Order: 104 of 105<br/>KML Path: Root
+      </description>
+      <styleUrl>#waypointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.65257,31.621841,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>END (Custom User End)</name>
+      <description>
+        Original Name: Custom User End<br/>Visit Order: 105 of 105
+      </description>
+      <styleUrl>#endPointStyle</styleUrl>
+      <Point>
+        <coordinates>-101.5231921021374,32.208067982901795,0</coordinates>
+      </Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>Path Segments</name>
+    <Placemark>
+      <name>Segment 1 (Custom User Start) to 2 (Unnamed Placemark)</name>
+      <description>
+From: Custom User Start (Order #1)
+To: Unnamed Placemark (Order #2)
+Distance: 38.25 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.5219069121945,32.218087252587566,0
+          -101.52298,31.66406299999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 2 (Unnamed Placemark) to 3 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #2)
+To: Unnamed Placemark (Order #3)
+Distance: 1.71 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.52298,31.66406299999998,0
+          -101.516252,31.63997999999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 3 (Unnamed Placemark) to 4 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #3)
+To: Unnamed Placemark (Order #4)
+Distance: 1.24 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.516252,31.63997999999999,0
+          -101.524122,31.62334599999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 4 (Unnamed Placemark) to 5 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #4)
+To: Unnamed Placemark (Order #5)
+Distance: 1.18 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.524122,31.62334599999998,0
+          -101.530179,31.607061,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 5 (Unnamed Placemark) to 6 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #5)
+To: Unnamed Placemark (Order #6)
+Distance: 0.51 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.530179,31.607061,0
+          -101.538458,31.60507000000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 6 (Unnamed Placemark) to 7 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #6)
+To: Unnamed Placemark (Order #7)
+Distance: 1.00 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.538458,31.60507000000001,0
+          -101.55303,31.597655,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 7 (Unnamed Placemark) to 8 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #7)
+To: Unnamed Placemark (Order #8)
+Distance: 0.99 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.55303,31.597655,0
+          -101.549025,31.58366400000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 8 (Unnamed Placemark) to 9 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #8)
+To: Unnamed Placemark (Order #9)
+Distance: 0.87 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.549025,31.58366400000002,0
+          -101.54729,31.571131,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 9 (Unnamed Placemark) to 10 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #9)
+To: Unnamed Placemark (Order #10)
+Distance: 0.64 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.54729,31.571131,0
+          -101.557797,31.573467,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 10 (Unnamed Placemark) to 11 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #10)
+To: Unnamed Placemark (Order #11)
+Distance: 1.11 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.557797,31.573467,0
+          -101.565765,31.58809700000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 11 (Unnamed Placemark) to 12 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #11)
+To: Unnamed Placemark (Order #12)
+Distance: 0.98 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.565765,31.58809700000002,0
+          -101.572043,31.60126300000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 12 (Unnamed Placemark) to 13 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #12)
+To: Unnamed Placemark (Order #13)
+Distance: 2.55 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.572043,31.60126300000001,0
+          -101.532039,31.58708999999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 13 (Unnamed Placemark) to 14 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #13)
+To: Unnamed Placemark (Order #14)
+Distance: 0.70 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.532039,31.58708999999999,0
+          -101.525026,31.59536600000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 14 (Unnamed Placemark) to 15 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #14)
+To: Unnamed Placemark (Order #15)
+Distance: 1.42 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.525026,31.59536600000002,0
+          -101.505384,31.58333400000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 15 (Unnamed Placemark) to 16 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #15)
+To: Unnamed Placemark (Order #16)
+Distance: 0.21 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.505384,31.58333400000001,0
+          -101.501824,31.583287,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 16 (Unnamed Placemark) to 17 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #16)
+To: Unnamed Placemark (Order #17)
+Distance: 0.38 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.501824,31.583287,0
+          -101.49951,31.57812000000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 17 (Unnamed Placemark) to 18 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #17)
+To: Unnamed Placemark (Order #18)
+Distance: 0.76 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.49951,31.57812000000002,0
+          -101.493945,31.568265,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 18 (Unnamed Placemark) to 19 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #18)
+To: Unnamed Placemark (Order #19)
+Distance: 0.58 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.493945,31.568265,0
+          -101.501322,31.562766,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 19 (Unnamed Placemark) to 20 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #19)
+To: Unnamed Placemark (Order #20)
+Distance: 0.62 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.501322,31.562766,0
+          -101.511316,31.55988300000003,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 20 (Unnamed Placemark) to 21 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #20)
+To: Unnamed Placemark (Order #21)
+Distance: 0.50 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.511316,31.55988300000003,0
+          -101.519026,31.55682700000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 21 (Unnamed Placemark) to 22 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #21)
+To: Unnamed Placemark (Order #22)
+Distance: 0.49 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.519026,31.55682700000002,0
+          -101.516612,31.55002899999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 22 (Unnamed Placemark) to 23 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #22)
+To: Unnamed Placemark (Order #23)
+Distance: 0.37 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.516612,31.55002899999998,0
+          -101.511648,31.54680700000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 23 (Unnamed Placemark) to 24 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #23)
+To: Unnamed Placemark (Order #24)
+Distance: 0.66 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.511648,31.54680700000002,0
+          -101.501812,31.54207299999997,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 24 (Unnamed Placemark) to 25 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #24)
+To: Unnamed Placemark (Order #25)
+Distance: 0.86 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.501812,31.54207299999997,0
+          -101.504818,31.52982900000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 25 (Unnamed Placemark) to 26 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #25)
+To: Unnamed Placemark (Order #26)
+Distance: 0.51 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.504818,31.52982900000001,0
+          -101.507813,31.52295399999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 26 (Unnamed Placemark) to 27 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #26)
+To: Unnamed Placemark (Order #27)
+Distance: 0.78 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.507813,31.52295399999999,0
+          -101.516096,31.51415600000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 27 (Unnamed Placemark) to 28 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #27)
+To: Unnamed Placemark (Order #28)
+Distance: 0.01 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.516096,31.51415600000002,0
+          -101.516094,31.51394199999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 28 (Unnamed Placemark) to 29 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #28)
+To: Unnamed Placemark (Order #29)
+Distance: 0.46 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.516094,31.51394199999998,0
+          -101.510135,31.50955699999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 29 (Unnamed Placemark) to 30 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #29)
+To: Unnamed Placemark (Order #30)
+Distance: 1.24 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.510135,31.50955699999999,0
+          -101.489695,31.51383800000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 30 (Unnamed Placemark) to 31 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #30)
+To: Unnamed Placemark (Order #31)
+Distance: 0.68 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.489695,31.51383800000001,0
+          -101.485647,31.52299500000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 31 (Unnamed Placemark) to 32 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #31)
+To: Unnamed Placemark (Order #32)
+Distance: 0.69 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.485647,31.52299500000002,0
+          -101.474116,31.524682,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 32 (Unnamed Placemark) to 33 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #32)
+To: Unnamed Placemark (Order #33)
+Distance: 0.57 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.474116,31.524682,0
+          -101.468382,31.531409,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 33 (Unnamed Placemark) to 34 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #33)
+To: Unnamed Placemark (Order #34)
+Distance: 0.41 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.468382,31.531409,0
+          -101.474876,31.533617,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 34 (Unnamed Placemark) to 35 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #34)
+To: Unnamed Placemark (Order #35)
+Distance: 0.71 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.474876,31.533617,0
+          -101.486762,31.53563,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 35 (Unnamed Placemark) to 36 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #35)
+To: Unnamed Placemark (Order #36)
+Distance: 0.51 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.486762,31.53563,0
+          -101.484748,31.54276200000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 36 (Unnamed Placemark) to 37 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #36)
+To: Unnamed Placemark (Order #37)
+Distance: 1.11 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.484748,31.54276200000002,0
+          -101.465979,31.54445899999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 37 (Unnamed Placemark) to 38 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #37)
+To: Unnamed Placemark (Order #38)
+Distance: 0.00 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.465979,31.54445899999999,0
+          -101.465979,31.544508,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 38 (Unnamed Placemark) to 39 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #38)
+To: Unnamed Placemark (Order #39)
+Distance: 1.06 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.465979,31.544508,0
+          -101.45262,31.55481700000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 39 (Unnamed Placemark) to 40 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #39)
+To: Unnamed Placemark (Order #40)
+Distance: 2.03 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.45262,31.55481700000001,0
+          -101.457806,31.52581499999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 40 (Unnamed Placemark) to 41 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #40)
+To: Unnamed Placemark (Order #41)
+Distance: 0.40 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.457806,31.52581499999998,0
+          -101.463932,31.523255,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 41 (Unnamed Placemark) to 42 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #41)
+To: Unnamed Placemark (Order #42)
+Distance: 0.66 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.463932,31.523255,0
+          -101.471933,31.51653699999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 42 (Unnamed Placemark) to 43 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #42)
+To: Unnamed Placemark (Order #43)
+Distance: 0.49 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.471933,31.51653699999998,0
+          -101.473068,31.50947800000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 43 (Unnamed Placemark) to 44 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #43)
+To: Unnamed Placemark (Order #44)
+Distance: 0.53 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.473068,31.50947800000001,0
+          -101.473719,31.50182300000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 44 (Unnamed Placemark) to 45 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #44)
+To: Unnamed Placemark (Order #45)
+Distance: 0.09 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.473719,31.50182300000001,0
+          -101.472838,31.500782,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 45 (Unnamed Placemark) to 46 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #45)
+To: Unnamed Placemark (Order #46)
+Distance: 1.63 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.472838,31.500782,0
+          -101.451844,31.51611199999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 46 (Unnamed Placemark) to 47 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #46)
+To: Unnamed Placemark (Order #47)
+Distance: 2.36 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.451844,31.51611199999999,0
+          -101.422821,31.49245399999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 47 (Unnamed Placemark) to 48 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #47)
+To: Unnamed Placemark (Order #48)
+Distance: 2.48 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.422821,31.49245399999999,0
+          -101.381559,31.49980899999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 48 (Unnamed Placemark) to 49 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #48)
+To: Unnamed Placemark (Order #49)
+Distance: 3.36 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.381559,31.49980899999999,0
+          -101.402504,31.454561,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 49 (Unnamed Placemark) to 50 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #49)
+To: Unnamed Placemark (Order #50)
+Distance: 0.57 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.402504,31.454561,0
+          -101.411616,31.45176000000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 50 (Unnamed Placemark) to 51 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #50)
+To: Unnamed Placemark (Order #51)
+Distance: 0.77 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.411616,31.45176000000002,0
+          -101.410153,31.440708,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 51 (Unnamed Placemark) to 52 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #51)
+To: Unnamed Placemark (Order #52)
+Distance: 0.72 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.410153,31.440708,0
+          -101.405528,31.43109499999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 52 (Unnamed Placemark) to 53 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #52)
+To: Unnamed Placemark (Order #53)
+Distance: 0.25 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.405528,31.43109499999998,0
+          -101.401593,31.42981100000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 53 (Unnamed Placemark) to 54 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #53)
+To: Unnamed Placemark (Order #54)
+Distance: 0.65 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.401593,31.42981100000002,0
+          -101.40727,31.42170699999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 54 (Unnamed Placemark) to 55 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #54)
+To: Unnamed Placemark (Order #55)
+Distance: 0.45 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.40727,31.42170699999999,0
+          -101.401764,31.41718399999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 55 (Unnamed Placemark) to 56 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #55)
+To: Unnamed Placemark (Order #56)
+Distance: 1.60 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.401764,31.41718399999998,0
+          -101.422042,31.43256599999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 56 (Unnamed Placemark) to 57 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #56)
+To: Unnamed Placemark (Order #57)
+Distance: 0.67 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.422042,31.43256599999999,0
+          -101.43325,31.433982,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 57 (Unnamed Placemark) to 58 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #57)
+To: Unnamed Placemark (Order #58)
+Distance: 0.86 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.43325,31.433982,0
+          -101.440318,31.423006,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 58 (Unnamed Placemark) to 59 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #58)
+To: Unnamed Placemark (Order #59)
+Distance: 0.15 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.440318,31.423006,0
+          -101.442765,31.42242999999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 59 (Unnamed Placemark) to 60 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #59)
+To: Unnamed Placemark (Order #60)
+Distance: 1.79 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.442765,31.42242999999998,0
+          -101.461238,31.44292499999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 60 (Unnamed Placemark) to 61 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #60)
+To: Unnamed Placemark (Order #61)
+Distance: 0.82 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.461238,31.44292499999998,0
+          -101.470294,31.43399700000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 61 (Unnamed Placemark) to 62 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #61)
+To: Unnamed Placemark (Order #62)
+Distance: 0.39 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.470294,31.43399700000001,0
+          -101.473801,31.429176,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 62 (Unnamed Placemark) to 63 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #62)
+To: Unnamed Placemark (Order #63)
+Distance: 1.90 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.473801,31.429176,0
+          -101.48951,31.40519,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 63 (Unnamed Placemark) to 64 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #63)
+To: Unnamed Placemark (Order #64)
+Distance: 0.60 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.48951,31.40519,0
+          -101.499648,31.40410500000003,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 64 (Unnamed Placemark) to 65 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #64)
+To: Unnamed Placemark (Order #65)
+Distance: 0.01 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.499648,31.40410500000003,0
+          -101.499647,31.40401399999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 65 (Unnamed Placemark) to 66 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #65)
+To: Unnamed Placemark (Order #66)
+Distance: 1.25 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.499647,31.40401399999998,0
+          -101.516115,31.39271500000003,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 66 (Unnamed Placemark) to 67 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #66)
+To: Unnamed Placemark (Order #67)
+Distance: 2.56 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.516115,31.39271500000003,0
+          -101.533746,31.426555,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 67 (Unnamed Placemark) to 68 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #67)
+To: Unnamed Placemark (Order #68)
+Distance: 2.03 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.533746,31.426555,0
+          -101.561175,31.40867499999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 68 (Unnamed Placemark) to 69 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #68)
+To: Unnamed Placemark (Order #69)
+Distance: 0.73 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.561175,31.40867499999998,0
+          -101.571956,31.40338300000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 69 (Unnamed Placemark) to 70 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #69)
+To: Unnamed Placemark (Order #70)
+Distance: 1.04 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.571956,31.40338300000001,0
+          -101.575152,31.38857500000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 70 (Unnamed Placemark) to 71 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #70)
+To: Unnamed Placemark (Order #71)
+Distance: 5.71 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.575152,31.38857500000001,0
+          -101.539308,31.46534600000003,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 71 (Unnamed Placemark) to 72 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #71)
+To: Unnamed Placemark (Order #72)
+Distance: 0.74 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.539308,31.46534600000003,0
+          -101.542843,31.475698,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 72 (Unnamed Placemark) to 73 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #72)
+To: Unnamed Placemark (Order #73)
+Distance: 0.50 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.542843,31.475698,0
+          -101.551337,31.47572800000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 73 (Unnamed Placemark) to 74 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #73)
+To: Unnamed Placemark (Order #74)
+Distance: 0.98 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.551337,31.47572800000001,0
+          -101.555065,31.48958500000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 74 (Unnamed Placemark) to 75 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #74)
+To: Unnamed Placemark (Order #75)
+Distance: 0.74 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.555065,31.48958500000002,0
+          -101.552498,31.50004600000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 75 (Unnamed Placemark) to 76 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #75)
+To: Unnamed Placemark (Order #76)
+Distance: 0.36 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.552498,31.50004600000002,0
+          -101.546473,31.499469,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 76 (Unnamed Placemark) to 77 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #76)
+To: Unnamed Placemark (Order #77)
+Distance: 0.94 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.546473,31.499469,0
+          -101.542068,31.51258999999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 77 (Unnamed Placemark) to 78 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #77)
+To: Unnamed Placemark (Order #78)
+Distance: 0.89 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.542068,31.51258999999998,0
+          -101.535,31.524,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 78 (Unnamed Placemark) to 79 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #78)
+To: Unnamed Placemark (Order #79)
+Distance: 0.72 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.535,31.524,0
+          -101.524613,31.529399,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 79 (Unnamed Placemark) to 80 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #79)
+To: Unnamed Placemark (Order #80)
+Distance: 0.50 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.524613,31.529399,0
+          -101.517218,31.53309500000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 80 (Unnamed Placemark) to 81 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #80)
+To: Unnamed Placemark (Order #81)
+Distance: 0.02 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.517218,31.53309500000001,0
+          -101.516888,31.53315399999997,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 81 (Unnamed Placemark) to 82 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #81)
+To: Unnamed Placemark (Order #82)
+Distance: 0.29 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.516888,31.53315399999997,0
+          -101.517569,31.53725800000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 82 (Unnamed Placemark) to 83 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #82)
+To: Unnamed Placemark (Order #83)
+Distance: 0.83 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.517569,31.53725800000002,0
+          -101.524903,31.54760600000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 83 (Unnamed Placemark) to 84 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #83)
+To: Unnamed Placemark (Order #84)
+Distance: 0.66 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.524903,31.54760600000002,0
+          -101.535342,31.544221,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 84 (Unnamed Placemark) to 85 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #84)
+To: Unnamed Placemark (Order #85)
+Distance: 0.63 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.535342,31.544221,0
+          -101.54606,31.54333199999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 85 (Unnamed Placemark) to 86 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #85)
+To: Unnamed Placemark (Order #86)
+Distance: 0.94 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.54606,31.54333199999998,0
+          -101.558082,31.53428599999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 86 (Unnamed Placemark) to 87 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #86)
+To: Unnamed Placemark (Order #87)
+Distance: 0.64 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.558082,31.53428599999999,0
+          -101.562174,31.52564899999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 87 (Unnamed Placemark) to 88 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #87)
+To: Unnamed Placemark (Order #88)
+Distance: 0.52 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.562174,31.52564899999999,0
+          -101.566639,31.51923299999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 88 (Unnamed Placemark) to 89 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #88)
+To: Unnamed Placemark (Order #89)
+Distance: 1.17 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.566639,31.51923299999999,0
+          -101.571763,31.53567500000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 89 (Unnamed Placemark) to 90 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #89)
+To: Unnamed Placemark (Order #90)
+Distance: 0.50 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.571763,31.53567500000001,0
+          -101.579274,31.53902999999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 90 (Unnamed Placemark) to 91 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #90)
+To: Unnamed Placemark (Order #91)
+Distance: 3.19 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.579274,31.53902999999999,0
+          -101.534416,31.56506799999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 91 (Unnamed Placemark) to 92 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #91)
+To: Unnamed Placemark (Order #92)
+Distance: 0.80 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.534416,31.56506799999999,0
+          -101.520793,31.564017,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 92 (Unnamed Placemark) to 93 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #92)
+To: Unnamed Placemark (Order #93)
+Distance: 0.66 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.520793,31.564017,0
+          -101.515355,31.572341,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 93 (Unnamed Placemark) to 94 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #93)
+To: Unnamed Placemark (Order #94)
+Distance: 0.01 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.515355,31.572341,0
+          -101.515363,31.57241600000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 94 (Unnamed Placemark) to 95 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #94)
+To: Unnamed Placemark (Order #95)
+Distance: 5.49 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.515363,31.57241600000001,0
+          -101.525818,31.49335900000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 95 (Unnamed Placemark) to 96 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #95)
+To: Unnamed Placemark (Order #96)
+Distance: 0.31 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.525818,31.49335900000001,0
+          -101.5229,31.48962499999997,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 96 (Unnamed Placemark) to 97 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #96)
+To: Unnamed Placemark (Order #97)
+Distance: 0.46 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.5229,31.48962499999997,0
+          -101.526482,31.48374599999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 97 (Unnamed Placemark) to 98 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #97)
+To: Unnamed Placemark (Order #98)
+Distance: 0.31 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.526482,31.48374599999999,0
+          -101.521415,31.48237299999998,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 98 (Unnamed Placemark) to 99 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #98)
+To: Unnamed Placemark (Order #99)
+Distance: 0.13 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.521415,31.48237299999998,0
+          -101.52151,31.480484,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 99 (Unnamed Placemark) to 100 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #99)
+To: Unnamed Placemark (Order #100)
+Distance: 1.21 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.52151,31.480484,0
+          -101.504305,31.48995500000002,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 100 (Unnamed Placemark) to 101 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #100)
+To: Unnamed Placemark (Order #101)
+Distance: 5.36 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.504305,31.48995500000002,0
+          -101.427084,31.448903,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 101 (Unnamed Placemark) to 102 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #101)
+To: Unnamed Placemark (Order #102)
+Distance: 2.36 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.427084,31.448903,0
+          -101.388111,31.44099700000001,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 102 (Unnamed Placemark) to 103 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #102)
+To: Unnamed Placemark (Order #103)
+Distance: 15.10 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.388111,31.44099700000001,0
+          -101.632735,31.50650599999999,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 103 (Unnamed Placemark) to 104 (Unnamed Placemark)</name>
+      <description>
+From: Unnamed Placemark (Order #103)
+To: Unnamed Placemark (Order #104)
+Distance: 8.05 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.632735,31.50650599999999,0
+          -101.65257,31.621841,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Segment 104 (Unnamed Placemark) to 105 (Custom User End)</name>
+      <description>
+From: Unnamed Placemark (Order #104)
+To: Custom User End (Order #105)
+Distance: 41.18 miles
+      </description>
+      <styleUrl>#normalLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -101.65257,31.621841,0
+          -101.5231921021374,32.208067982901795,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Folder>
+</Document>
+</kml>

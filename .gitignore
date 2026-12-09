@@ -1,0 +1,63 @@
+# Environment variables
+.env
+mapbox_token.txt
+
+# Desktop package build
+desktop-build/
+desktop-dist/
+.env.local
+.env.production
+.env.*.local
+
+# Production secrets
+secrets/
+*.pem
+*.key
+*.crt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Flask
+instance/
+.webassets-cache
+
+# Temporary files
+uploads/
+generated_kml/
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker
+.dockerignore.bak
+
+# Platform-specific
+.railway/
+.render/
+
+# Cavvy 2027 study: local Mapbox token and API cache (route data is kept)
+studies/cavvy_2027/token.js
+studies/cavvy_2027/cache.json
+studies/cavvy_2027/windows-ca.pem 

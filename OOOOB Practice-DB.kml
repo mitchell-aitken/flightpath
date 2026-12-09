@@ -1,0 +1,3679 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>OOOOB Practice-DB.kmz</name>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10201"></atom:link>
+	<Schema name="OOOOB Practice-DB" id="S_OOOOB_Practice_DB_ISSSSDD">
+		<SimpleField type="int" name="FID"><displayName>&lt;b&gt;FID&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="NAME"><displayName>&lt;b&gt;NAME&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="FIELD"><displayName>&lt;b&gt;FIELD&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="COUNTY"><displayName>&lt;b&gt;COUNTY&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="AREA"><displayName>&lt;b&gt;AREA&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="double" name="LATITUDE"><displayName>&lt;b&gt;LATITUDE&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="double" name="LONGITUDE"><displayName>&lt;b&gt;LONGITUDE&lt;/b&gt;</displayName>
+</SimpleField>
+	</Schema>
+	<Style id="hlightPointStyle">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle_highlight.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>FID</b></td><td>$[OOOOB Practice-DB/FID]</td></tr>
+  <tr><td><b>NAME</b></td><td>$[OOOOB Practice-DB/NAME]</td></tr>
+  <tr><td><b>FIELD</b></td><td>$[OOOOB Practice-DB/FIELD]</td></tr>
+  <tr><td><b>COUNTY</b></td><td>$[OOOOB Practice-DB/COUNTY]</td></tr>
+  <tr><td><b>AREA</b></td><td>$[OOOOB Practice-DB/AREA]</td></tr>
+  <tr><td><b>LATITUDE</b></td><td>$[OOOOB Practice-DB/LATITUDE]</td></tr>
+  <tr><td><b>LONGITUDE</b></td><td>$[OOOOB Practice-DB/LONGITUDE]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>FID</b></td><td>$[OOOOB Practice-DB/FID]</td></tr>
+  <tr><td><b>NAME</b></td><td>$[OOOOB Practice-DB/NAME]</td></tr>
+  <tr><td><b>FIELD</b></td><td>$[OOOOB Practice-DB/FIELD]</td></tr>
+  <tr><td><b>COUNTY</b></td><td>$[OOOOB Practice-DB/COUNTY]</td></tr>
+  <tr><td><b>AREA</b></td><td>$[OOOOB Practice-DB/AREA]</td></tr>
+  <tr><td><b>LATITUDE</b></td><td>$[OOOOB Practice-DB/LATITUDE]</td></tr>
+  <tr><td><b>LONGITUDE</b></td><td>$[OOOOB Practice-DB/LONGITUDE]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="pointStyleMap">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="layer 0">
+		<name>OOOOB Practice-DB</name>
+		<open>1</open>
+		<Placemark>
+			<name>1</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">1</SimpleData>
+					<SimpleData name="NAME">20707 Haralson</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4934</SimpleData>
+					<SimpleData name="LONGITUDE">-101.526</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<gx:balloonVisibility>1</gx:balloonVisibility>
+			<Point>
+				<coordinates>-101.525818,31.49335900000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>14</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">14</SimpleData>
+					<SimpleData name="NAME">Anguish A 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4757</SimpleData>
+					<SimpleData name="LONGITUDE">-101.543</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.542843,31.475698,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>35</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">35</SimpleData>
+					<SimpleData name="NAME">Bennett</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4757</SimpleData>
+					<SimpleData name="LONGITUDE">-101.551</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.551337,31.47572800000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>39</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">39</SimpleData>
+					<SimpleData name="NAME">Bingham</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5018</SimpleData>
+					<SimpleData name="LONGITUDE">-101.474</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.473719,31.50182300000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>59</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">59</SimpleData>
+					<SimpleData name="NAME">Boren Pan-Am Hughes B</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4824</SimpleData>
+					<SimpleData name="LONGITUDE">-101.521</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.521415,31.48237299999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>60</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">60</SimpleData>
+					<SimpleData name="NAME">Boren Pan-Am Hughes C</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4805</SimpleData>
+					<SimpleData name="LONGITUDE">-101.522</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.52151,31.480484,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>61</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">61</SimpleData>
+					<SimpleData name="NAME">Boren, PanAm Hughes 2</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4896</SimpleData>
+					<SimpleData name="LONGITUDE">-101.523</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.5229,31.48962499999997,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>115</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">115</SimpleData>
+					<SimpleData name="NAME">Cauble 21-30</SimpleData>
+					<SimpleData name="FIELD">Horizontal</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5735</SimpleData>
+					<SimpleData name="LONGITUDE">-101.558</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.557797,31.573467,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>116</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">116</SimpleData>
+					<SimpleData name="NAME">Cauble 32 3R</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5357</SimpleData>
+					<SimpleData name="LONGITUDE">-101.572</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.571763,31.53567500000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>117</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">117</SimpleData>
+					<SimpleData name="NAME">Cauble A-D</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5711</SimpleData>
+					<SimpleData name="LONGITUDE">-101.547</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.54729,31.571131,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>124</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">124</SimpleData>
+					<SimpleData name="NAME">Childress Owens D</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5247</SimpleData>
+					<SimpleData name="LONGITUDE">-101.474</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.474116,31.524682,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>126</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">126</SimpleData>
+					<SimpleData name="NAME">Chriesman</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5192</SimpleData>
+					<SimpleData name="LONGITUDE">-101.567</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.566639,31.51923299999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>128</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">128</SimpleData>
+					<SimpleData name="NAME">Clark 15</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5954</SimpleData>
+					<SimpleData name="LONGITUDE">-101.525</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.525026,31.59536600000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>131</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">131</SimpleData>
+					<SimpleData name="NAME">Clarkson Estate</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5683</SimpleData>
+					<SimpleData name="LONGITUDE">-101.494</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.493945,31.568265,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>185</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">185</SimpleData>
+					<SimpleData name="NAME">Dorothy</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5233</SimpleData>
+					<SimpleData name="LONGITUDE">-101.464</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.463932,31.523255,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>198</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">198</SimpleData>
+					<SimpleData name="NAME">Elgin C Glass</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Glasscock</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.6641</SimpleData>
+					<SimpleData name="LONGITUDE">-101.523</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.52298,31.66406299999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>235</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">235</SimpleData>
+					<SimpleData name="NAME">Fouch</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5008</SimpleData>
+					<SimpleData name="LONGITUDE">-101.473</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.472838,31.500782,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>254</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">254</SimpleData>
+					<SimpleData name="NAME">Gentry 2</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4995</SimpleData>
+					<SimpleData name="LONGITUDE">-101.546</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.546473,31.499469,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>285</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">285</SimpleData>
+					<SimpleData name="NAME">Greer 32 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.539</SimpleData>
+					<SimpleData name="LONGITUDE">-101.579</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.579274,31.53902999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>286</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">286</SimpleData>
+					<SimpleData name="NAME">Greer 5</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4896</SimpleData>
+					<SimpleData name="LONGITUDE">-101.555</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.555065,31.48958500000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>287</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">287</SimpleData>
+					<SimpleData name="NAME">Greer-Sikes 42-41 ABCD CTB</SimpleData>
+					<SimpleData name="FIELD">Horizontal</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5</SimpleData>
+					<SimpleData name="LONGITUDE">-101.552</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.552498,31.50004600000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>364</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">364</SimpleData>
+					<SimpleData name="NAME">Hughes</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.49</SimpleData>
+					<SimpleData name="LONGITUDE">-101.504</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.504305,31.48995500000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>365</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">365</SimpleData>
+					<SimpleData name="NAME">Hughes 13</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4653</SimpleData>
+					<SimpleData name="LONGITUDE">-101.539</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.539308,31.46534600000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>367</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">367</SimpleData>
+					<SimpleData name="NAME">Hughes 22 3</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4052</SimpleData>
+					<SimpleData name="LONGITUDE">-101.49</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.48951,31.40519,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>368</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">368</SimpleData>
+					<SimpleData name="NAME">Hughes 22AA 4</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.404</SimpleData>
+					<SimpleData name="LONGITUDE">-101.5</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.499647,31.40401399999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>380</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">380</SimpleData>
+					<SimpleData name="NAME">Hunt K</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.3886</SimpleData>
+					<SimpleData name="LONGITUDE">-101.575</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.575152,31.38857500000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>456</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">456</SimpleData>
+					<SimpleData name="NAME">Lottie Jalonick - A</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5065</SimpleData>
+					<SimpleData name="LONGITUDE">-101.633</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.632735,31.50650599999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>494</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">494</SimpleData>
+					<SimpleData name="NAME">McDowell, Ellen 2</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.6233</SimpleData>
+					<SimpleData name="LONGITUDE">-101.524</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.524122,31.62334599999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>512</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">512</SimpleData>
+					<SimpleData name="NAME">Merchant 13</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5977</SimpleData>
+					<SimpleData name="LONGITUDE">-101.553</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.55303,31.597655,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>513</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">513</SimpleData>
+					<SimpleData name="NAME">Merchant 14</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.6051</SimpleData>
+					<SimpleData name="LONGITUDE">-101.538</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.538458,31.60507000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>514</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">514</SimpleData>
+					<SimpleData name="NAME">Merchant 16</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5871</SimpleData>
+					<SimpleData name="LONGITUDE">-101.532</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.532039,31.58708999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>515</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">515</SimpleData>
+					<SimpleData name="NAME">Merchant 17</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5837</SimpleData>
+					<SimpleData name="LONGITUDE">-101.549</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.549025,31.58366400000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>516</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">516</SimpleData>
+					<SimpleData name="NAME">Merchant Estate</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5881</SimpleData>
+					<SimpleData name="LONGITUDE">-101.566</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.565765,31.58809700000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>548</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">548</SimpleData>
+					<SimpleData name="NAME">Nalley</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5336</SimpleData>
+					<SimpleData name="LONGITUDE">-101.475</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.474876,31.533617,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>549</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">549</SimpleData>
+					<SimpleData name="NAME">Nalley-Coy D-B</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5314</SimpleData>
+					<SimpleData name="LONGITUDE">-101.468</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.468382,31.531409,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>599</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">599</SimpleData>
+					<SimpleData name="NAME">Pearce</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.6218</SimpleData>
+					<SimpleData name="LONGITUDE">-101.653</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.65257,31.621841,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>617</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">617</SimpleData>
+					<SimpleData name="NAME">Pettit A</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4087</SimpleData>
+					<SimpleData name="LONGITUDE">-101.561</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.561175,31.40867499999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>618</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">618</SimpleData>
+					<SimpleData name="NAME">Pettit C 9D</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4034</SimpleData>
+					<SimpleData name="LONGITUDE">-101.572</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.571956,31.40338300000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>628</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">628</SimpleData>
+					<SimpleData name="NAME">Phillips Zulette 6</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.3927</SimpleData>
+					<SimpleData name="LONGITUDE">-101.516</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.516115,31.39271500000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>663</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">663</SimpleData>
+					<SimpleData name="NAME">Ricker - MWJ</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.523</SimpleData>
+					<SimpleData name="LONGITUDE">-101.508</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.507813,31.52295399999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>664</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">664</SimpleData>
+					<SimpleData name="NAME">Ricker 24 4</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5723</SimpleData>
+					<SimpleData name="LONGITUDE">-101.515</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.515355,31.572341,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>665</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">665</SimpleData>
+					<SimpleData name="NAME">Ricker 24 A3</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5724</SimpleData>
+					<SimpleData name="LONGITUDE">-101.515</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.515363,31.57241600000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>666</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">666</SimpleData>
+					<SimpleData name="NAME">Ricker 24A-25B-27A CTB</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5781</SimpleData>
+					<SimpleData name="LONGITUDE">-101.5</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.49951,31.57812000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>667</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">667</SimpleData>
+					<SimpleData name="NAME">Ricker 25 3</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5833</SimpleData>
+					<SimpleData name="LONGITUDE">-101.502</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.501824,31.583287,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>668</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">668</SimpleData>
+					<SimpleData name="NAME">Ricker 25A 4</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5833</SimpleData>
+					<SimpleData name="LONGITUDE">-101.505</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.505384,31.58333400000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>669</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">669</SimpleData>
+					<SimpleData name="NAME">Ricker 27 (3-4)</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5628</SimpleData>
+					<SimpleData name="LONGITUDE">-101.501</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.501322,31.562766,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>670</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">670</SimpleData>
+					<SimpleData name="NAME">Ricker 28A 2</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5651</SimpleData>
+					<SimpleData name="LONGITUDE">-101.534</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.534416,31.56506799999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>671</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">671</SimpleData>
+					<SimpleData name="NAME">Ricker 28B 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5568</SimpleData>
+					<SimpleData name="LONGITUDE">-101.519</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.519026,31.55682700000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>673</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">673</SimpleData>
+					<SimpleData name="NAME">Ricker 35</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5476</SimpleData>
+					<SimpleData name="LONGITUDE">-101.525</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.524903,31.54760600000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>674</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">674</SimpleData>
+					<SimpleData name="NAME">Ricker 38-45 (1)</SimpleData>
+					<SimpleData name="FIELD">Horizontal</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5373</SimpleData>
+					<SimpleData name="LONGITUDE">-101.518</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.517569,31.53725800000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>675</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">675</SimpleData>
+					<SimpleData name="NAME">Ricker 45</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5139</SimpleData>
+					<SimpleData name="LONGITUDE">-101.516</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.516094,31.51394199999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>676</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">676</SimpleData>
+					<SimpleData name="NAME">Ricker B 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.564</SimpleData>
+					<SimpleData name="LONGITUDE">-101.521</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.520793,31.564017,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>677</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">677</SimpleData>
+					<SimpleData name="NAME">Ricker D</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5599</SimpleData>
+					<SimpleData name="LONGITUDE">-101.511</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.511316,31.55988300000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>678</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">678</SimpleData>
+					<SimpleData name="NAME">Ricker E</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.55</SimpleData>
+					<SimpleData name="LONGITUDE">-101.517</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.516612,31.55002899999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>679</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">679</SimpleData>
+					<SimpleData name="NAME">Ricker F1 - ENRON</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5331</SimpleData>
+					<SimpleData name="LONGITUDE">-101.517</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.517218,31.53309500000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>680</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">680</SimpleData>
+					<SimpleData name="NAME">Ricker F2 - ENRON</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5294</SimpleData>
+					<SimpleData name="LONGITUDE">-101.525</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.524613,31.529399,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>681</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">681</SimpleData>
+					<SimpleData name="NAME">Ricker G</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5142</SimpleData>
+					<SimpleData name="LONGITUDE">-101.516</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.516096,31.51415600000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>682</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">682</SimpleData>
+					<SimpleData name="NAME">Ricker J</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5468</SimpleData>
+					<SimpleData name="LONGITUDE">-101.512</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.511648,31.54680700000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>683</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">683</SimpleData>
+					<SimpleData name="NAME">Ricker Storage</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5298</SimpleData>
+					<SimpleData name="LONGITUDE">-101.505</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.504818,31.52982900000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>684</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">684</SimpleData>
+					<SimpleData name="NAME">Ricker, Rupert BB</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5421</SimpleData>
+					<SimpleData name="LONGITUDE">-101.502</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.501812,31.54207299999997,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>685</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">685</SimpleData>
+					<SimpleData name="NAME">Ricker, Rupert HB</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5332</SimpleData>
+					<SimpleData name="LONGITUDE">-101.517</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.516888,31.53315399999997,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>686</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">686</SimpleData>
+					<SimpleData name="NAME">Ricker, Rupert KO 18</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5356</SimpleData>
+					<SimpleData name="LONGITUDE">-101.487</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.486762,31.53563,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>687</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">687</SimpleData>
+					<SimpleData name="NAME">Ricker, Rupert KO 25</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.523</SimpleData>
+					<SimpleData name="LONGITUDE">-101.486</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.485647,31.52299500000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>688</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">688</SimpleData>
+					<SimpleData name="NAME">Ricker, Rupert KO-B</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5138</SimpleData>
+					<SimpleData name="LONGITUDE">-101.49</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.489695,31.51383800000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>689</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">689</SimpleData>
+					<SimpleData name="NAME">Ricker, Rupert KO-C</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5428</SimpleData>
+					<SimpleData name="LONGITUDE">-101.485</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.484748,31.54276200000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>691</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">691</SimpleData>
+					<SimpleData name="NAME">Ricker-Hughes 2-1 D</SimpleData>
+					<SimpleData name="FIELD">Horizontal</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5096</SimpleData>
+					<SimpleData name="LONGITUDE">-101.51</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.510135,31.50955699999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>719</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">719</SimpleData>
+					<SimpleData name="NAME">Roach</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5161</SimpleData>
+					<SimpleData name="LONGITUDE">-101.452</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.451844,31.51611199999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>727</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">727</SimpleData>
+					<SimpleData name="NAME">Rocker BZ 10</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4326</SimpleData>
+					<SimpleData name="LONGITUDE">-101.422</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.422042,31.43256599999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>728</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">728</SimpleData>
+					<SimpleData name="NAME">Rocker BZ 11-12</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4311</SimpleData>
+					<SimpleData name="LONGITUDE">-101.406</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.405528,31.43109499999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>729</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">729</SimpleData>
+					<SimpleData name="NAME">Rocker BZ16 28</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4429</SimpleData>
+					<SimpleData name="LONGITUDE">-101.461</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.461238,31.44292499999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>730</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">730</SimpleData>
+					<SimpleData name="NAME">Roda 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5165</SimpleData>
+					<SimpleData name="LONGITUDE">-101.472</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.471933,31.51653699999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>739</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">739</SimpleData>
+					<SimpleData name="NAME">Ross</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5095</SimpleData>
+					<SimpleData name="LONGITUDE">-101.473</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.473068,31.50947800000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>747</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">747</SimpleData>
+					<SimpleData name="NAME">Sam 1 1-8</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4837</SimpleData>
+					<SimpleData name="LONGITUDE">-101.526</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.526482,31.48374599999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>757</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">757</SimpleData>
+					<SimpleData name="NAME">Shell-McMasters 2</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.6071</SimpleData>
+					<SimpleData name="LONGITUDE">-101.53</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.530179,31.607061,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>768</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">768</SimpleData>
+					<SimpleData name="NAME">Sikes 2</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5256</SimpleData>
+					<SimpleData name="LONGITUDE">-101.562</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.562174,31.52564899999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>769</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">769</SimpleData>
+					<SimpleData name="NAME">Siler</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5126</SimpleData>
+					<SimpleData name="LONGITUDE">-101.542</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.542068,31.51258999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>786</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">786</SimpleData>
+					<SimpleData name="NAME">SRH 10</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.423</SimpleData>
+					<SimpleData name="LONGITUDE">-101.44</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.440318,31.423006,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>787</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">787</SimpleData>
+					<SimpleData name="NAME">SRH 10A 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.434</SimpleData>
+					<SimpleData name="LONGITUDE">-101.433</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.43325,31.433982,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>788</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">788</SimpleData>
+					<SimpleData name="NAME">SRH 11-12A</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4217</SimpleData>
+					<SimpleData name="LONGITUDE">-101.407</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.40727,31.42170699999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>789</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">789</SimpleData>
+					<SimpleData name="NAME">SRH 12 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4298</SimpleData>
+					<SimpleData name="LONGITUDE">-101.402</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.401593,31.42981100000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>790</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">790</SimpleData>
+					<SimpleData name="NAME">SRH 7 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.441</SimpleData>
+					<SimpleData name="LONGITUDE">-101.388</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.388111,31.44099700000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>791</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">791</SimpleData>
+					<SimpleData name="NAME">SRH 8 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4407</SimpleData>
+					<SimpleData name="LONGITUDE">-101.41</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.410153,31.440708,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>792</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">792</SimpleData>
+					<SimpleData name="NAME">SRH 9/9A</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4489</SimpleData>
+					<SimpleData name="LONGITUDE">-101.427</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.427084,31.448903,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>793</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">793</SimpleData>
+					<SimpleData name="NAME">SRH A</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4172</SimpleData>
+					<SimpleData name="LONGITUDE">-101.402</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.401764,31.41718399999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>794</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">794</SimpleData>
+					<SimpleData name="NAME">SRH B</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4292</SimpleData>
+					<SimpleData name="LONGITUDE">-101.474</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.473801,31.429176,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>796</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">796</SimpleData>
+					<SimpleData name="NAME">SRH Carlton 10/10B</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4546</SimpleData>
+					<SimpleData name="LONGITUDE">-101.403</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.402504,31.454561,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>797</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">797</SimpleData>
+					<SimpleData name="NAME">SRH Carlton 10A/8BC</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4518</SimpleData>
+					<SimpleData name="LONGITUDE">-101.412</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.411616,31.45176000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>799</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">799</SimpleData>
+					<SimpleData name="NAME">SRH Swd 1D</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4224</SimpleData>
+					<SimpleData name="LONGITUDE">-101.443</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.442765,31.42242999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>800</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">800</SimpleData>
+					<SimpleData name="NAME">SRH Taylor 17 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.434</SimpleData>
+					<SimpleData name="LONGITUDE">-101.47</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.470294,31.43399700000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>818</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">818</SimpleData>
+					<SimpleData name="NAME">Sugg (TomBrown) 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4925</SimpleData>
+					<SimpleData name="LONGITUDE">-101.423</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.422821,31.49245399999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>819</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">819</SimpleData>
+					<SimpleData name="NAME">Sugg F-G</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5445</SimpleData>
+					<SimpleData name="LONGITUDE">-101.466</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.465979,31.54445899999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>820</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">820</SimpleData>
+					<SimpleData name="NAME">Sugg H 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5445</SimpleData>
+					<SimpleData name="LONGITUDE">-101.466</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.465979,31.544508,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>821</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">821</SimpleData>
+					<SimpleData name="NAME">Sugg J</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5258</SimpleData>
+					<SimpleData name="LONGITUDE">-101.458</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.457806,31.52581499999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>822</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">822</SimpleData>
+					<SimpleData name="NAME">Sugg, C H - 195 3</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5548</SimpleData>
+					<SimpleData name="LONGITUDE">-101.453</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.45262,31.55481700000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>823</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">823</SimpleData>
+					<SimpleData name="NAME">Sugg,JD 137 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4998</SimpleData>
+					<SimpleData name="LONGITUDE">-101.382</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.381559,31.49980899999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>879</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">879</SimpleData>
+					<SimpleData name="NAME">Venable 12 ReaganCo 1</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.6013</SimpleData>
+					<SimpleData name="LONGITUDE">-101.572</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.572043,31.60126300000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>893</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">893</SimpleData>
+					<SimpleData name="NAME">Wheeler Williams 39-34_1</SimpleData>
+					<SimpleData name="FIELD">Horizontal</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.524</SimpleData>
+					<SimpleData name="LONGITUDE">-101.535</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.535,31.524,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>897</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">897</SimpleData>
+					<SimpleData name="NAME">Wilde 48</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.64</SimpleData>
+					<SimpleData name="LONGITUDE">-101.516</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.516252,31.63997999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>899</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">899</SimpleData>
+					<SimpleData name="NAME">Williams</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5442</SimpleData>
+					<SimpleData name="LONGITUDE">-101.535</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.535342,31.544221,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>900</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">900</SimpleData>
+					<SimpleData name="NAME">Williams (5-6)</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5433</SimpleData>
+					<SimpleData name="LONGITUDE">-101.546</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.54606,31.54333199999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>901</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">901</SimpleData>
+					<SimpleData name="NAME">Williams 33</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.5343</SimpleData>
+					<SimpleData name="LONGITUDE">-101.558</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.558082,31.53428599999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>933</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">933</SimpleData>
+					<SimpleData name="NAME">Zulette 27-28 13</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4266</SimpleData>
+					<SimpleData name="LONGITUDE">-101.534</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.533746,31.426555,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>934</name>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_OOOOB_Practice_DB_ISSSSDD">
+					<SimpleData name="FID">934</SimpleData>
+					<SimpleData name="NAME">Zulette Hughes 22D</SimpleData>
+					<SimpleData name="FIELD">Vertical</SimpleData>
+					<SimpleData name="COUNTY">Reagan</SimpleData>
+					<SimpleData name="AREA">Core South</SimpleData>
+					<SimpleData name="LATITUDE">31.4041</SimpleData>
+					<SimpleData name="LONGITUDE">-101.5</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>-101.499648,31.40410500000003,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

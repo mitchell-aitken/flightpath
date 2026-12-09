@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8' />
+    <title>KML Shortest Path Viewer</title>
+    <meta name='viewport' content='initial-scale=1,maximum-scale=1,user-scalable=no' />
+    <script src='https://api.mapbox.com/mapbox-gl-js/v2.9.1/mapbox-gl.js'></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js'></script>
+    <script src='https://unpkg.com/@mapbox/togeojson@0.16.0/togeojson.js'></script>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v2.9.1/mapbox-gl.css' rel='stylesheet' />
+    <style>
+        body { 
+            margin: 0; 
+            padding: 0; 
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif; 
+            display: flex; 
+            height: 100vh;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        #map { 
+            flex-grow: 1; 
+            height: 100%;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .panel {
+            background: #fff;
+            padding: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            overflow-y: auto;
+            height: 100%;
+            box-sizing: border-box;
+            position: relative;
+            z-index: 10;
+            transition: all 0.3s ease;
+        }
+
+        #control-panel {
+            width: 380px;
+            border-right: 1px solid #e0e0e0;
+            background: linear-gradient(to bottom, #f8f9fa, #fff);
+        }
+
+        #results-panel {
+            width: 320px;
+            border-left: 1px solid #e0e0e0;
+            position: relative;
+            background: linear-gradient(to bottom, #f8f9fa, #fff);
+        }
+        
+        .panel-collapsed {
+            width: 0 !important;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .panel-toggle-btn {
+            position: absolute;
+            background: #3498db;
+            color: white;
+            border: none;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 15;
+            font-size: 16px;
+            transition: all 0.2s ease;
+        }
+        
+        .panel-toggle-btn:hover {
+            background: #2980b9;
+        }
+        
+        #close-results-btn {
+            top: 15px;
+            right: 15px;
+        }
+        
+        #show-results-btn {
+            top: 15px;
+            right: 15px;
+            display: none;
+        }
+
+        .panel h3 {
+            margin-top: 0;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .panel h4 {
+            color: #3498db;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .step-container {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            position: relative;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .step-header {
+            background: #3498db;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 4px rgba(52, 152, 219, 0.3);
+        }
+
+        .step-optional {
+            background: #f39c12;
+        }
+
+        .step-content {
+            margin-left: 0;
+        }
+
+        .process-section {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .process-section button {
+            background: #27ae60;
+            color: white;
+            font-weight: 600;
+            font-size: 16px;
+            padding: 12px 24px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .process-section button:hover:not(:disabled) {
+            background: #2ecc71;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+
+        .process-section button:disabled {
+            background: #bdc3c7;
+            color: #7f8c8d;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #444;
+        }
+
+        .input-group input[type="file"],
+        .input-group input[type="text"],
+        .input-group input[type="number"] {
+            width: calc(100% - 10px);
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: border 0.2s;
+        }
+        
+        .input-group input:focus {
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+        }
+        
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 15px;
+            transition: background-color 0.2s, transform 0.1s;
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+            transform: translateY(-1px);
+        }
+        
+        button:active {
+            transform: translateY(1px);
+        }
+        
+        button:disabled {
+            background-color: #bdc3c7;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        #file-info, #results-summary {
+            margin-top: 15px;
+            font-size: 14px;
+            line-height: 1.6;
+            padding: 10px;
+            background: #f0f7fb;
+            border-left: 3px solid #3498db;
+            border-radius: 3px;
+        }
+        
+        #results-points-list {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+        
+        #results-points-list li {
+            margin-bottom: 10px;
+            padding: 8px;
+            background: #f9f9f9;
+            border-radius: 4px;
+            transition: background-color 0.2s;
+        }
+        
+        #results-points-list li:hover {
+            background: #ecf0f1;
+        }
+        
+        /* For stop points */
+        #stops-container .input-group {
+            background: #fffdf0;
+            border-left: 3px solid #f1c40f;
+        }
+        
+        #stops-container h5 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #d35400;
+        }
+
+        /* Travel Mode Toggle Switch */
+        .mode-switch {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 24px;
+        }
+
+        .mode-switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .mode-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #3498db;
+            transition: 0.3s;
+            border-radius: 24px;
+        }
+
+        .mode-slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: 0.3s;
+            border-radius: 50%;
+        }
+
+        input:checked + .mode-slider {
+            background-color: #27ae60;
+        }
+
+        input:checked + .mode-slider:before {
+            transform: translateX(26px);
+        }
+
+        .cost-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        .cost-table td { padding: 4px 0; vertical-align: middle; }
+        .cost-table input {
+            width: 88px;
+            background: #fef08a;
+            border: 1px solid #eab308;
+            border-radius: 4px;
+            padding: 4px 6px;
+            font: inherit;
+            float: right;
+        }
+        .cost-note { font-size: 12px; color: #666; line-height: 1.45; margin: 8px 0 0; }
+        .cost-breakdown { margin-top: 12px; font-size: 13px; }
+        .cost-breakdown table { width: 100%; border-collapse: collapse; }
+        .cost-breakdown td { padding: 4px 0; border-bottom: 1px solid #eee; }
+        .cost-breakdown td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+        .cost-breakdown tr.total td { font-weight: 700; border-bottom: 0; padding-top: 8px; }
+        .cost-reset {
+            margin-top: 8px;
+            background: white;
+            border: 1px solid #d6d3d1;
+            border-radius: 6px;
+            padding: 6px 10px;
+            font: inherit;
+            cursor: pointer;
+        }
+
+        #setup-token {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 40;
+            background: rgba(245, 245, 245, 0.97);
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+        #setup-token.visible { display: flex; }
+        #setup-token form {
+            width: min(460px, 100%);
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 22px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+        #setup-token input {
+            width: 100%;
+            box-sizing: border-box;
+            font: inherit;
+            padding: 8px 10px;
+            border: 1px solid #d6d3d1;
+            border-radius: 6px;
+        }
+        #setup-token button {
+            margin-top: 12px;
+            background: #1c1917;
+            color: white;
+            border: 0;
+            border-radius: 6px;
+            padding: 8px 12px;
+            font: inherit;
+            cursor: pointer;
+        }
+        #setup-token-error { color: #9f1239; min-height: 1.2em; }
+
+        .mode-slider:hover {
+            box-shadow: 0 0 5px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+<div id="setup-token">
+    <form id="setup-token-form">
+        <h3>Mapbox token</h3>
+        <p class="cost-note">Paste an access token to use the map. It is saved on this computer only, next to the program, and is not included when you send the app to someone else.</p>
+        <input id="setup-token-input" type="text" spellcheck="false" autocomplete="off" placeholder="pk.ey..." />
+        <button type="submit">Save token</button>
+        <p id="setup-token-error" class="cost-note"></p>
+    </form>
+</div>
+
+<div id="control-panel" class="panel">
+    <h3>Flight Path Optimizer</h3>
+    
+    <!-- Step 1: Upload File -->
+    <div class="step-container">
+        <div class="step-header">Step 1: Upload KML/KMZ File</div>
+        <div class="step-content">
+            <div class="input-group">
+                <label for="kml-file">Select your KML or KMZ file</label>
+                <input type='file' id='kml-file' accept='.kml,.kmz'>
+            </div>
+            <div id="file-info"></div>
+        </div>
+    </div>
+
+    <!-- Step 2: Travel Mode -->
+    <div class="step-container">
+        <div class="step-header">Step 2: Select Travel Mode</div>
+        <div class="step-content">
+            <div class="input-group">
+                <label for="travel-mode">Route Optimization Mode</label>
+                <div style="display: flex; align-items: center; gap: 10px; margin-top: 8px;">
+                    <span style="font-size: 14px; color: #2c3e50;">✈️ Flying</span>
+                    <label class="mode-switch">
+                        <input type="checkbox" id="travel-mode" onchange="updateTravelMode()">
+                        <span class="mode-slider"></span>
+                    </label>
+                    <span style="font-size: 14px; color: #2c3e50;">🚗 Driving</span>
+                </div>
+                <div id="mode-description" style="margin-top: 8px; font-size: 12px; color: #666; font-style: italic;">
+                    Flying mode: Optimized using great-circle distances, shown as straight lines
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Step 3: Define Start/End Points -->
+    <div class="step-container">
+        <div class="step-header">Step 3: Define Start & End Points</div>
+        <div class="step-content">
+            <div class="input-group">
+                <label for="start-point">Start Point (lat,lon or click map)</label>
+                <input type="text" id="start-point" placeholder="e.g., 40.712,-74.005">
+                <button onclick="setMapInteraction('start')">Select on Map</button>
+            </div>
+            <div class="input-group">
+                <label for="end-point">End Point (lat,lon or click map)</label>
+                <input type="text" id="end-point" placeholder="e.g., 34.052,-118.243">
+                <button onclick="setMapInteraction('end')">Select on Map</button>
+            </div>
+            <button onclick="clearCustomPoints()">Clear Start/End</button>
+        </div>
+    </div>
+
+    <!-- Step 4: Cost assumptions -->
+    <div class="step-container">
+        <div class="step-header">Step 4: Cost Assumptions</div>
+        <div class="step-content">
+            <p class="cost-note">The boxes are the same for both modes. Flying starts from the AOGI sheet. Driving starts from the route-study defaults, in miles. Switching mode loads that mode's saved values.</p>
+            <table class="cost-table"><tbody>
+                <tr><td>Speed (mph)</td><td><input id="cost-speed" type="number" min="0" step="1"></td></tr>
+                <tr><td>Hours per day</td><td><input id="cost-hours" type="number" min="0" step="0.5"></td></tr>
+                <tr><td>Hourly vehicle cost ($)</td><td><input id="cost-hourly" type="number" min="0" step="1"></td></tr>
+                <tr><td>Per diem ($/person/day)</td><td><input id="cost-perdiem" type="number" min="0" step="1"></td></tr>
+                <tr><td>Crew</td><td><input id="cost-crew" type="number" min="0" step="1"></td></tr>
+                <tr><td>Fuel burns per day</td><td><input id="cost-burns" type="number" min="0" step="1"></td></tr>
+                <tr><td>Miles to complete a site</td><td><input id="cost-miles-site" type="number" min="0" step="0.1"></td></tr>
+                <tr><td>Fuel cost ($/mile)</td><td><input id="cost-fuel-mile" type="number" min="0" step="0.01"></td></tr>
+                <tr><td>Tech hourly cost ($)</td><td><input id="cost-tech" type="number" min="0" step="1"></td></tr>
+                <tr><td>Time per site (minutes)</td><td><input id="cost-minutes" type="number" min="0" step="0.5"></td></tr>
+                <tr><td>Leak rate (0.30 = 30%)</td><td><input id="cost-leak" type="number" min="0" step="0.01"></td></tr>
+                <tr><td>Cost per leak ($)</td><td><input id="cost-leak-cost" type="number" min="0" step="1"></td></tr>
+                <tr><td>Room rate ($/person/night)</td><td><input id="cost-room" type="number" min="0" step="1"></td></tr>
+                <tr><td>Mileage inefficiency (0.80 = 80%)</td><td><input id="cost-inefficiency" type="number" min="0" step="0.01"></td></tr>
+                <tr><td>Bad weather ($)</td><td><input id="cost-weather" type="number" min="0" step="1"></td></tr>
+                <tr><td>Hangar fee ($)</td><td><input id="cost-hangar" type="number" min="0" step="1"></td></tr>
+            </tbody></table>
+            <p id="cost-live" class="cost-note">Process a route to calculate the cost.</p>
+            <button type="button" class="cost-reset" id="cost-reset">Reset assumptions</button>
+        </div>
+    </div>
+
+    <!-- Process Section -->
+    <div class="process-section">
+        <button id="process-file-button" onclick='uploadAndProcess()'>Process & Optimize Route</button>
+    </div>
+
+    <!-- Optional: Add Stop Points -->
+    <div class="step-container">
+        <div class="step-header step-optional">Optional: Add Stop Points</div>
+        <div class="step-content">
+            <div class="input-group">
+                <label for="num-stops">Number of Stops (0-5)</label>
+                <input type="number" id="num-stops" min="0" max="5" value="0" onchange="generateStopInputs()">
+            </div>
+            <div id="stops-container">
+                <!-- Stop inputs will be generated here dynamically -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id='map'></div>
+
+<div id="results-panel" class="panel panel-collapsed">
+    <button id="close-results-btn" class="panel-toggle-btn" onclick="toggleResultsPanel(false)">×</button>
+    <h3>Results</h3>
+    <div id="results-summary"></div>
+    <div id="cost-breakdown"></div>
+    <h4>Path Order:</h4>
+    <ul id="results-points-list"></ul>
+</div>
+
+<button id="show-results-btn" class="panel-toggle-btn" onclick="toggleResultsPanel(true)">Results</button>
+
+<script>
+    let map; // Declare map variable globally
+    
+    // Initialize the application
+    async function initializeApp() {
+        try {
+            // Fetch configuration from backend
+            const configResponse = await fetch('/api/config');
+            if (!configResponse.ok) {
+                throw new Error('Failed to load configuration');
+            }
+            const config = await configResponse.json();
+            if (!config.mapboxToken) {
+                document.getElementById('setup-token').classList.add('visible');
+                return;
+            }
+            document.getElementById('setup-token').classList.remove('visible');
+            
+            // Set Mapbox access token
+            mapboxgl.accessToken = config.mapboxToken;
+            
+            // Initialize map
+            map = new mapboxgl.Map({
+                container: 'map',
+                style: 'mapbox://styles/mapbox/satellite-streets-v11',
+                center: [-100, 31],
+                zoom: 5
+            });
+            
+            // Add map event listeners after map is created
+            setupMapEventListeners();
+            
+        } catch (error) {
+            console.error('Error initializing app:', error);
+            alert('Failed to initialize the application. Please check your configuration.');
+        }
+    }
+    
+    // Setup map event listeners
+    function setupMapEventListeners() {
+        map.on('click', function(e) {
+            if (mapInteractionMode) {
+                const coords = [e.lngLat.lng, e.lngLat.lat];
+                if (mapInteractionMode === 'start') {
+                    userStartPoint = coords;
+                    document.getElementById('start-point').value = `${coords[1].toFixed(5)},${coords[0].toFixed(5)}`;
+                    if (startMarker) startMarker.remove();
+                    startMarker = new mapboxgl.Marker({ color: 'green' }).setLngLat(coords).addTo(map);
+                    console.log("User start point set:", userStartPoint);
+                } else if (mapInteractionMode === 'end') {
+                    userEndPoint = coords;
+                    document.getElementById('end-point').value = `${coords[1].toFixed(5)},${coords[0].toFixed(5)}`;
+                    if (endMarker) endMarker.remove();
+                    endMarker = new mapboxgl.Marker({ color: 'red' }).setLngLat(coords).addTo(map);
+                    console.log("User end point set:", userEndPoint);
+                } else if (mapInteractionMode.startsWith('stop-')) {
+                    // Extract stop index from mode (e.g., 'stop-0' -> 0)
+                    const stopIndex = parseInt(mapInteractionMode.split('-')[1]);
+                    
+                    // Update stop point
+                    if (stopIndex >= 0 && stopIndex < userStopPoints.length) {
+                        userStopPoints[stopIndex].coord = coords;
+                        
+                        // Update input field
+                        document.getElementById(`stop-point-${stopIndex}`).value = 
+                            `${coords[1].toFixed(5)},${coords[0].toFixed(5)}`;
+                        
+                        // Update or create marker
+                        if (stopMarkers[stopIndex]) stopMarkers[stopIndex].remove();
+                        stopMarkers[stopIndex] = new mapboxgl.Marker({ color: 'yellow' })
+                            .setLngLat(coords)
+                            .addTo(map);
+                        
+                        console.log(`User stop point ${stopIndex + 1} set:`, coords);
+                    }
+                }
+                mapInteractionMode = null; // Reset mode after selection
+                map.getCanvas().style.cursor = ''; // Reset cursor
+                updateProcessButtonState(); // Update button state after selection
+            }
+        });
+    }
+    
+    // Initialize app when page loads
+    document.addEventListener('DOMContentLoaded', initializeApp);
+    document.getElementById('setup-token-form').addEventListener('submit', async function (event) {
+        event.preventDefault();
+        const token = document.getElementById('setup-token-input').value.trim();
+        const error = document.getElementById('setup-token-error');
+        const response = await fetch('/api/token', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ token: token })
+        });
+        const body = await response.json().catch(function () { return {}; });
+        if (!response.ok) {
+            error.textContent = body.error || 'Could not save that token.';
+            return;
+        }
+        error.textContent = '';
+        initializeApp();
+    });
+
+    let currentPathSourceId = null;
+    let currentPointsSourceId = null;
+    let orderedPathPointsSourceId = null; // For numbered points on the path
+    let previewPointsSourceId = 'preview-points-source'; // For client-side preview
+    let kmlPointsData = null; // To store all KML points for interaction
+    let userStartPoint = null;
+    let userEndPoint = null;
+    let startMarker = null;
+    let endMarker = null;
+    let mapInteractionMode = null; // 'start', 'end', or null
+
+    let stopMarkers = []; // Array to store stop markers
+    let userStopPoints = []; // Array to store stop coordinates and visit order
+    
+    let currentTravelMode = 'flying'; // Default to flying mode
+    
+    function updateTravelMode() {
+        const travelModeToggle = document.getElementById('travel-mode');
+        const modeDescription = document.getElementById('mode-description');
+        const previousMode = currentTravelMode;
+        
+        if (travelModeToggle.checked) {
+            currentTravelMode = 'driving';
+            modeDescription.textContent = 'Driving mode: Path order uses estimates; reported miles come from Mapbox Directions (road network)';
+        } else {
+            currentTravelMode = 'flying';
+            modeDescription.textContent = 'Flying mode: Optimized using great-circle distances, shown as straight lines';
+        }
+        
+        console.log(`Travel mode switched to: ${currentTravelMode}`);
+        updateProcessButtonState();
+        if (typeof applyCostMode === 'function') applyCostMode(previousMode);
+    }
+
+    function updateProcessButtonState() {
+        const kmlFile = document.getElementById('kml-file').files.length > 0;
+        // For start/end, consider valid if either userStartPoint (map click) or input field has some text
+        // A more robust check would validate the text input format here too
+        const startPointSet = userStartPoint || document.getElementById('start-point').value.trim() !== '';
+        const endPointSet = userEndPoint || document.getElementById('end-point').value.trim() !== '';
+        
+        // Check if all defined stops have coordinates
+        const allStopsValid = userStopPoints.every(stop => stop.coord !== null);
+        
+        const processButton = document.getElementById('process-file-button');
+
+        if (kmlFile && startPointSet && endPointSet && allStopsValid) {
+            processButton.disabled = false;
+            processButton.style.backgroundColor = '#28a745'; // Green
+            processButton.style.cursor = 'pointer';
+        } else {
+            processButton.disabled = true;
+            processButton.style.backgroundColor = '#6c757d'; // Grey
+            processButton.style.cursor = 'not-allowed';
+        }
+    }
+
+    function toggleResultsPanel(show) {
+        const resultsPanel = document.getElementById('results-panel');
+        const showButton = document.getElementById('show-results-btn');
+        
+        if (show === true) {
+            // Show the panel
+            resultsPanel.classList.remove('panel-collapsed');
+            showButton.style.display = 'none';
+        } else if (show === false) {
+            // Hide the panel
+            resultsPanel.classList.add('panel-collapsed');
+            showButton.style.display = 'flex';
+        } else {
+            // Toggle based on current state
+            if (resultsPanel.classList.contains('panel-collapsed')) {
+                resultsPanel.classList.remove('panel-collapsed');
+                showButton.style.display = 'none';
+            } else {
+                resultsPanel.classList.add('panel-collapsed');
+                showButton.style.display = 'flex';
+            }
+        }
+    }
+    
+    // Initialize results panel toggle button based on its initial state
+    document.addEventListener('DOMContentLoaded', () => {
+        const resultsPanel = document.getElementById('results-panel');
+        const showButton = document.getElementById('show-results-btn');
+        
+        if (resultsPanel.classList.contains('panel-collapsed')) {
+            showButton.style.display = 'flex';
+        } else {
+            showButton.style.display = 'none';
+        }
+        
+        updateProcessButtonState(); // Initial state check
+    });
+
+    // --- Client-side KML/KMZ Preview --- 
+    document.getElementById('kml-file').addEventListener('change', async function(event) {
+        const file = event.target.files[0];
+        const fileInfoDiv = document.getElementById('file-info');
+        if (!file) {
+            return;
+        }
+
+        fileInfoDiv.textContent = `Loading preview for ${file.name}...`;
+        map.getCanvas().style.cursor = 'wait';
+
+        // Clear previous preview if any
+        if (map.getSource(previewPointsSourceId)) {
+            map.removeLayer(previewPointsSourceId + '-layer');
+            map.removeSource(previewPointsSourceId);
+        }
+        // Also clear markers from previous processing if a new file is selected for preview
+        // Note: This might be too aggressive if user wants to keep start/end markers across previews.
+        // For now, let's assume a new file selection might imply a new scenario.
+        clearCustomPoints();
+        // Clear processed path as well, as a new file implies new processing needed
+        if (currentPathSourceId && map.getSource(currentPathSourceId)) {
+            map.removeLayer(currentPathSourceId + '-layer');
+            map.removeSource(currentPathSourceId);
+        }
+        if (currentPointsSourceId && map.getSource(currentPointsSourceId)) {
+            map.removeLayer(currentPointsSourceId + '-points-layer');
+            map.removeSource(currentPointsSourceId);
+        }
+        if (orderedPathPointsSourceId && map.getSource(orderedPathPointsSourceId)) {
+            map.removeLayer(orderedPathPointsSourceId + '-order-labels');
+            map.removeLayer(orderedPathPointsSourceId + '-path-start-marker');
+            map.removeLayer(orderedPathPointsSourceId + '-path-end-marker');
+            map.removeLayer(orderedPathPointsSourceId + '-path-waypoint-markers');
+            map.removeSource(orderedPathPointsSourceId);
+        }
+        document.getElementById('results-summary').textContent = '';
+        document.getElementById('results-points-list').innerHTML = '';
+
+
+        try {
+            let kmlString;
+            if (file.name.toLowerCase().endsWith('.kmz')) {
+                const jszip = new JSZip();
+                const zip = await jszip.loadAsync(file);
+                let kmlFileEntry = null;
+                zip.forEach((relativePath, zipEntry) => {
+                    if (relativePath.toLowerCase().endsWith('.kml') && !zipEntry.dir) {
+                        if (!kmlFileEntry) kmlFileEntry = zipEntry; // Take the first KML found
+                    }
+                });
+                if (kmlFileEntry) {
+                    kmlString = await kmlFileEntry.async('string');
+                } else {
+                    throw new Error('No .kml file found within the .kmz archive.');
+                }
+            } else if (file.name.toLowerCase().endsWith('.kml')) {
+                kmlString = await file.text();
+            } else {
+                throw new Error('Unsupported file type. Please upload .kml or .kmz');
+            }
+
+            const parser = new DOMParser();
+            const kmlDom = parser.parseFromString(kmlString, 'text/xml');
+            
+            // Check for parsing errors
+            const parserError = kmlDom.getElementsByTagName("parsererror");
+            if (parserError.length > 0) {
+                console.error("KML parsing error:", parserError[0].textContent);
+                throw new Error("Error parsing KML data. The KML file might be malformed.");
+            }
+            
+            const geojson = toGeoJSON.kml(kmlDom);
+
+            if (geojson && geojson.features && geojson.features.length > 0) {
+                map.addSource(previewPointsSourceId, {
+                    type: 'geojson',
+                    data: geojson
+                });
+
+                map.addLayer({
+                    id: previewPointsSourceId + '-layer',
+                    type: 'circle',
+                    source: previewPointsSourceId,
+                    paint: {
+                        'circle-radius': 5,
+                        'circle-color': '#add8e6', // Light blue for preview
+                        'circle-stroke-width': 1,
+                        'circle-stroke-color': '#000080' // Navy stroke
+                    }
+                });
+
+                const bounds = new mapboxgl.LngLatBounds();
+                geojson.features.forEach(feature => {
+                    if (feature.geometry && feature.geometry.type === 'Point') {
+                        bounds.extend(feature.geometry.coordinates);
+                    } else if (feature.geometry && feature.geometry.type === 'LineString') {
+                        feature.geometry.coordinates.forEach(coord => bounds.extend(coord));
+                    } // Add more types if needed (Polygon, etc.)
+                });
+                if (!bounds.isEmpty()){
+                    map.fitBounds(bounds, { padding: {top: 50, bottom:50, left: 350, right: 350} });
+                }
+                fileInfoDiv.textContent = `Preview loaded for ${file.name}. Define start/end points and process.`;
+            } else {
+                fileInfoDiv.textContent = `No features found in ${file.name} to preview.`;
+            }
+
+        } catch (error) {
+            console.error('Error loading preview:', error);
+            fileInfoDiv.textContent = `Error loading preview: ${error.message}`;
+        }
+        map.getCanvas().style.cursor = '';
+        updateProcessButtonState(); // Update button state after attempting preview
+    });
+    // --- End Client-side KML/KMZ Preview ---
+
+
+
+    function setMapInteraction(mode) {
+        mapInteractionMode = mode;
+        map.getCanvas().style.cursor = 'crosshair';
+        alert(`Click on the map to set the ${mode} point.`);
+    }
+    
+    function parseCoords(inputString) {
+        if (!inputString) return null;
+        // Try splitting by comma, allow for space
+        let parts = inputString.split(',').map(s => s.trim());
+        if (parts.length !== 2) {
+             parts = inputString.split(' ').map(s => s.trim()); // Try space if comma fails
+             if (parts.length !== 2) return null;
+        }
+        
+        const val1 = parseFloat(parts[0]);
+        const val2 = parseFloat(parts[1]);
+
+        if (isNaN(val1) || isNaN(val2)) return null;
+
+        // Basic validation for lat/lon ranges
+        // Assuming order might be lat,lon or lon,lat.
+        // If one is clearly lat and other lon, use that. Otherwise, assume order given by user.
+        // For simplicity, let's assume lat,lon for text input for now.
+        // Mapbox uses [lon, lat]
+        if (Math.abs(val1) <= 90 && Math.abs(val2) <= 180) { // val1 is lat, val2 is lon
+            return [val2, val1]; 
+        } else if (Math.abs(val2) <= 90 && Math.abs(val1) <= 180) { // val2 is lat, val1 is lon
+            return [val1, val2];
+        }
+        return null; // Invalid range
+    }
+
+
+    function clearCustomPoints() {
+        userStartPoint = null;
+        userEndPoint = null;
+        document.getElementById('start-point').value = '';
+        document.getElementById('end-point').value = '';
+        if (startMarker) startMarker.remove();
+        if (endMarker) endMarker.remove();
+        startMarker = null;
+        endMarker = null;
+        
+        // Also clear stop points
+        clearStopPoints();
+        
+        console.log("Custom points cleared.");
+        updateProcessButtonState(); // Update button state after clearing
+    }
+    
+    function clearStopPoints() {
+        // Remove all stop markers from map
+        stopMarkers.forEach(marker => {
+            if (marker) marker.remove();
+        });
+        stopMarkers = [];
+        userStopPoints = [];
+        
+        // Reset number of stops
+        document.getElementById('num-stops').value = 0;
+        
+        // Clear stop inputs container
+        document.getElementById('stops-container').innerHTML = '';
+        
+        console.log("Stop points cleared.");
+        updateProcessButtonState();
+    }
+    
+    function generateStopInputs() {
+        const numStops = parseInt(document.getElementById('num-stops').value) || 0;
+        const stopsContainer = document.getElementById('stops-container');
+        
+        // Clear existing stops container and data
+        stopsContainer.innerHTML = '';
+        
+        // Remove any existing stop markers
+        stopMarkers.forEach(marker => {
+            if (marker) marker.remove();
+        });
+        
+        // Reset arrays
+        stopMarkers = new Array(numStops).fill(null);
+        userStopPoints = [];
+        
+        // Create inputs for each stop
+        for (let i = 0; i < numStops; i++) {
+            userStopPoints.push({
+                coord: null,
+                visitAfter: 10 * (i + 1) // Default value: visit after 10, 20, 30... points
+            });
+            
+            const stopDiv = document.createElement('div');
+            stopDiv.className = 'input-group';
+            stopDiv.innerHTML = `
+                <h5>Stop #${i + 1}</h5>
+                <label for="stop-point-${i}">Coordinates (lat,lon or click map)</label>
+                <input type="text" id="stop-point-${i}" 
+                       placeholder="e.g., 40.712,-74.005" 
+                       onchange="updateStopFromInput(${i})">
+                <button onclick="setMapInteraction('stop-${i}')">Select on Map</button>
+                
+                <label for="stop-visit-${i}">Visit after # points</label>
+                <input type="number" id="stop-visit-${i}" 
+                       min="1" value="${userStopPoints[i].visitAfter}" 
+                       onchange="updateStopVisitOrder(${i})">
+            `;
+            stopsContainer.appendChild(stopDiv);
+        }
+        
+        updateProcessButtonState();
+    }
+    
+    function updateStopFromInput(index) {
+        const input = document.getElementById(`stop-point-${index}`);
+        const coords = parseCoords(input.value);
+        
+        if (coords) {
+            userStopPoints[index].coord = coords;
+            
+            // Update marker
+            if (stopMarkers[index]) stopMarkers[index].remove();
+            stopMarkers[index] = new mapboxgl.Marker({ color: 'yellow' })
+                .setLngLat(coords)
+                .addTo(map);
+                
+            console.log(`Stop ${index + 1} updated from input:`, coords);
+        } else {
+            alert("Invalid coordinate format. Please use lat,lon format.");
+            input.value = '';
+        }
+        
+        updateProcessButtonState();
+    }
+    
+    function updateStopVisitOrder(index) {
+        const visitAfter = parseInt(document.getElementById(`stop-visit-${index}`).value);
+        if (!isNaN(visitAfter) && visitAfter >= 1) {
+            userStopPoints[index].visitAfter = visitAfter;
+            console.log(`Stop ${index + 1} will be visited after ${visitAfter} points`);
+        }
+    }
+
+    async function uploadAndProcess() {
+        if (document.getElementById('process-file-button').disabled) {
+            alert("Please select a KML file and define both start and end points before processing.");
+            return;
+        }
+
+        const fileInput = document.getElementById('kml-file');
+        const fileInfoDiv = document.getElementById('file-info'); // In control panel
+        const resultsSummaryDiv = document.getElementById('results-summary'); // In results panel
+        const resultsPointsList = document.getElementById('results-points-list'); // In results panel
+
+        fileInfoDiv.textContent = 'Processing...';
+        resultsSummaryDiv.textContent = '';
+        resultsPointsList.innerHTML = '';
+
+        if (currentTravelMode === 'driving') {
+            fileInfoDiv.innerHTML = 'Processing driving routes...<br>• Clustering points to reduce API calls<br>• Getting road routes for longer segments (≥2 miles)<br>• This may take several minutes for large datasets';
+        } else {
+            fileInfoDiv.textContent = 'Processing flight routes (straight-line distances)...';
+        }
+
+        if (fileInput.files.length === 0) {
+            fileInfoDiv.textContent = 'Please select a KML or KMZ file.';
+            return;
+        }
+
+        const file = fileInput.files[0];
+        const formData = new FormData();
+        formData.append('file', file);
+
+        // Get start/end points from input fields if not set by map click
+        const startPointInput = document.getElementById('start-point').value;
+        const endPointInput = document.getElementById('end-point').value;
+
+        let currentStart = userStartPoint;
+        let currentEnd = userEndPoint;
+
+        if (!currentStart && startPointInput) {
+            currentStart = parseCoords(startPointInput);
+            if (currentStart && !startMarker) { // Add marker if valid coords from input and no map click marker
+                 startMarker = new mapboxgl.Marker({ color: 'green' }).setLngLat(currentStart).addTo(map);
+            } else if (!currentStart) {
+                alert("Invalid start coordinate format. Please use lat,lon or click map.");
+            }
+        }
+        if (!currentEnd && endPointInput) {
+            currentEnd = parseCoords(endPointInput);
+             if (currentEnd && !endMarker) { // Add marker if valid coords from input and no map click marker
+                 endMarker = new mapboxgl.Marker({ color: 'red' }).setLngLat(currentEnd).addTo(map);
+            } else if (!currentEnd) {
+                 alert("Invalid end coordinate format. Please use lat,lon or click map.");
+            }
+        }
+        
+        if (currentStart) formData.append('start_coord', JSON.stringify(currentStart)); // Send as [lon, lat]
+        if (currentEnd) formData.append('end_coord', JSON.stringify(currentEnd));
+        
+        // Add stop points if any
+        if (userStopPoints.length > 0) {
+            const validStopPoints = userStopPoints.filter(stop => stop.coord !== null);
+            if (validStopPoints.length > 0) {
+                formData.append('stop_points', JSON.stringify(validStopPoints));
+            }
+        }
+
+        // Add travel mode
+        formData.append('travel_mode', currentTravelMode);
+
+        try {
+            // Set longer timeout for driving mode
+            const timeoutMs = currentTravelMode === 'driving' ? 600000 : 180000; // 10 min for driving, 3 min for flying
+            
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+            
+            const response = await fetch('/upload', {
+                method: 'POST',
+                body: formData,
+                signal: controller.signal
+            });
+            
+            clearTimeout(timeoutId);
+
+            if (!response.ok) {
+                const errorData = await response.json();
+                throw new Error(errorData.error || `Server error: ${response.status}`);
+            }
+
+            const result = await response.json();
+            
+            // Store KML points data for potential interactions like search
+            if (result.path_data && result.path_data.coordinates) {
+                kmlPointsData = {
+                    coordinates: result.path_data.coordinates, // These are all KML points
+                    names: result.path_data.names,
+                    folder_paths: result.path_data.folder_paths
+                };
+            }
+
+            const modeIcon = currentTravelMode === 'driving' ? '🚗' : '✈️';
+            let modeDescription = currentTravelMode === 'driving' ? 
+                'Path order estimated cheaply; reported miles come from Mapbox Directions (road network)' : 
+                'Optimized using great-circle distances, visualized with straight lines';
+            
+            // Show clustering information if points were clustered
+            let clusteringInfo = '';
+            if (result.original_kml_points_count && result.original_kml_points_count > result.kml_points_count) {
+                const reductionPercent = ((result.original_kml_points_count - result.kml_points_count) / result.original_kml_points_count * 100).toFixed(0);
+                clusteringInfo = `\nClustering: ${result.original_kml_points_count} → ${result.kml_points_count} points (${reductionPercent}% reduction)`;
+            }
+            
+            // Show route visualization info for driving mode
+            let routeVisualizationInfo = '';
+            if (currentTravelMode === 'driving' && result.path_data && result.path_data.driving_route_geometries) {
+                const drivingGeometries = result.path_data.driving_route_geometries;
+                const roadSegments = drivingGeometries.filter(geom => geom && geom.length > 2).length;
+                const straightSegments = drivingGeometries.length - roadSegments;
+                if (straightSegments > 0) {
+                    routeVisualizationInfo = `\nVisualization: ${roadSegments} road routes, ${straightSegments} straight lines (short segments)`;
+                    modeDescription += '\nSolid lines = actual roads, dashed lines = short straight segments';
+                } else {
+                    routeVisualizationInfo = `\nVisualization: All segments use actual road routes`;
+                }
+            }
+
+            const distanceType = currentTravelMode === 'driving' ? 'Mapbox road distance' : 'great-circle';
+            const distanceLabel = currentTravelMode === 'driving' ? 'Driving Distance' : 'Optimized Distance';
+            const summaryText = `${modeIcon} Processed ${result.file_name} (${currentTravelMode} mode)\n\nPoints in KML: ${result.kml_points_count}${clusteringInfo}\n${distanceLabel}: ${result.total_distance.toFixed(2)} miles (${distanceType})\nTravel Miles (>100 mile segments): ${result.travel_miles.toFixed(2)} miles${routeVisualizationInfo}\n\nMode: ${modeDescription}`;
+            fileInfoDiv.innerHTML = summaryText.replace(/\n/g, '<br>'); // Show in control panel with line breaks
+            resultsSummaryDiv.innerHTML = summaryText.replace(/\n/g, '<br>'); // Show in results panel with line breaks
+            lastRouteQuote = {
+                miles: Number(result.total_distance) || 0,
+                sites: Number(result.kml_points_count) || 0,
+                mode: currentTravelMode
+            };
+            renderCost();
+            
+            resultsPointsList.innerHTML = ''; // Clear previous list
+            if (result.path_data && result.path_data.ordered_names_on_path) {
+                const namesOnPath = result.path_data.ordered_names_on_path;
+                const fidsOnPath = result.path_data.ordered_fids_on_path || [];
+                const stopIndices = result.path_data.stop_indices || []; // Indices where stops occur
+
+                namesOnPath.forEach((name, index) => {
+                    const li = document.createElement('li');
+                    const fid = fidsOnPath[index] || 'N/A';
+                    
+                    let displayName = name;
+                    let isStopPoint = fid.startsWith('USER_STOP_') || stopIndices.includes(index);
+                    
+                    if (fid === 'USER_START' || name === 'Custom User Start') {
+                        displayName = 'START';
+                        li.style.fontWeight = 'bold';
+                        li.style.color = 'green';
+                    } else if (fid === 'USER_END' || name === 'Custom User End') {
+                        displayName = 'END';
+                        li.style.fontWeight = 'bold';
+                        li.style.color = 'red';
+                    } else if (fid === 'USER_START_END' || name === 'Custom User Start/End') {
+                        displayName = 'START/END';
+                        li.style.fontWeight = 'bold';
+                        li.style.color = 'purple';
+                    } else if (isStopPoint) {
+                        // Format stop points distinctively
+                        li.style.fontWeight = 'bold';
+                        li.style.color = '#CC9900'; // Dark yellow for stops
+                    }
+
+                    if (displayName === 'START' || displayName === 'END' || displayName === 'START/END') {
+                        li.textContent = displayName;
+                    } else if (isStopPoint) {
+                        // Show stop points clearly
+                        li.textContent = `STOP: (${fid} - ${displayName})`;
+                    } else {
+                        li.textContent = `(${fid} - ${displayName})`;
+                    }
+                    resultsPointsList.appendChild(li);
+                });
+            }
+            
+            displayPathOnMap(result.path_data); // Pass only path_data
+
+            // When displaying results, ensure the results panel is visible
+            toggleResultsPanel(true);
+
+        } catch (error) {
+            console.error('Error:', error);
+            let errorMsg;
+            if (error.name === 'AbortError') {
+                if (currentTravelMode === 'driving') {
+                    errorMsg = `Request timed out after 10 minutes. For driving mode with large datasets:\n• Try reducing the number of points in your KML file\n• Use flying mode for faster processing\n• The system prioritizes longer segments (≥2 miles) for driving routes`;
+                } else {
+                    errorMsg = `Request timed out after 3 minutes. Try reducing the dataset size or using more aggressive clustering.`;
+                }
+            } else {
+                errorMsg = `Error: ${error.message}`;
+            }
+            fileInfoDiv.textContent = errorMsg;
+            resultsSummaryDiv.textContent = errorMsg;
+        }
+    }
+
+    function displayPathOnMap(pathData) {
+        // Clear existing path and points if they exist
+        if (currentPathSourceId && map.getSource(currentPathSourceId)) {
+            map.removeLayer(currentPathSourceId + '-layer');
+            map.removeSource(currentPathSourceId);
+        }
+        if (currentPointsSourceId && map.getSource(currentPointsSourceId)) {
+            map.removeLayer(currentPointsSourceId + '-points-layer');
+            // map.removeLayer(currentPointsSourceId + '-labels-layer'); // Removed this as it was for KML points not path order
+            map.removeSource(currentPointsSourceId);
+        }
+        if (orderedPathPointsSourceId && map.getSource(orderedPathPointsSourceId)) {
+            map.removeLayer(orderedPathPointsSourceId + '-order-labels');
+            map.removeLayer(orderedPathPointsSourceId + '-path-start-marker');
+            map.removeLayer(orderedPathPointsSourceId + '-path-end-marker');
+            map.removeLayer(orderedPathPointsSourceId + '-path-waypoint-markers');
+            map.removeSource(orderedPathPointsSourceId);
+        }
+        if (map.getSource(previewPointsSourceId)) {
+            map.removeLayer(previewPointsSourceId + '-layer');
+            map.removeSource(previewPointsSourceId);
+        }
+        
+        currentPathSourceId = 'route-' + Date.now();
+        currentPointsSourceId = 'points-' + Date.now(); // For all KML points
+        orderedPathPointsSourceId = 'ordered-path-points-' + Date.now(); // For path waypoints
+
+        // The user-defined start/end markers are handled by startMarker and endMarker (mapboxgl.Marker)
+        // So we don't need to draw them again from pathData if they are the same as KML points.
+        // The path_data.path_coordinates already includes user-defined start/end if they were provided.
+
+        if (pathData && pathData.path_coordinates && pathData.path_coordinates.length > 0) {
+            const pathCoordinates = pathData.path_coordinates; // This is the final ordered path
+            
+            const pathGeoJson = { type: 'FeatureCollection', features: [] };
+
+            // Create path segments - use driving route geometries if available, otherwise straight lines
+            const drivingGeometries = pathData.driving_route_geometries || [];
+            const isUsingDrivingRoutes = currentTravelMode === 'driving' && drivingGeometries.length > 0;
+            
+            console.log(`Creating path with ${isUsingDrivingRoutes ? 'driving routes' : 'straight lines'}`);
+
+            for (let i = 0; i < pathCoordinates.length - 1; i++) {
+                const startPoint = pathCoordinates[i];
+                const endPoint = pathCoordinates[i+1];
+                const segmentDistance = pathData.segment_distances[i];
+
+                let routeCoordinates;
+                if (isUsingDrivingRoutes && drivingGeometries[i]) {
+                    // Use actual driving route geometry
+                    routeCoordinates = drivingGeometries[i];
+                } else {
+                    // Use straight line (flying mode or fallback)
+                    routeCoordinates = [startPoint, endPoint];
+                }
+
+                // Determine if this segment uses actual road geometry or straight line
+                const usesRoadGeometry = isUsingDrivingRoutes && 
+                                       drivingGeometries[i] && 
+                                       drivingGeometries[i].length > 2; // More than 2 points indicates road geometry
+                
+                pathGeoJson.features.push({
+                    type: 'Feature',
+                    properties: {
+                        distance: segmentDistance,
+                        segment_type: segmentDistance >= 100 ? 'travel' : 'normal',
+                        travel_mode: currentTravelMode,
+                        uses_road_geometry: usesRoadGeometry,
+                        is_straight_line: !usesRoadGeometry
+                    },
+                    geometry: { type: 'LineString', coordinates: routeCoordinates }
+                });
+            }
+            
+            map.addSource(currentPathSourceId, { type: 'geojson', data: pathGeoJson });
+
+            map.addLayer({
+                id: currentPathSourceId + '-layer',
+                type: 'line',
+                source: currentPathSourceId,
+                layout: { 'line-join': 'round', 'line-cap': 'round' },
+                paint: {
+                    'line-color': [
+                        'case',
+                        ['==', ['get', 'travel_mode'], 'driving'],
+                        [
+                            'case',
+                            ['get', 'is_straight_line'],
+                            ['match', ['get', 'segment_type'], 'travel', '#ff6666', 'normal', '#66b3ff', '#66b3ff'], // Lighter colors for straight lines in driving mode
+                            ['match', ['get', 'segment_type'], 'travel', '#ff0000', 'normal', '#0066cc', '#0066cc']  // Darker colors for actual road routes
+                        ],
+                        ['match', ['get', 'segment_type'], 'travel', '#ff0000', 'normal', '#0000ff', '#0000ff']  // Flying: same as before
+                    ],
+                    'line-width': [
+                        'case',
+                        ['==', ['get', 'travel_mode'], 'driving'],
+                        [
+                            'case',
+                            ['get', 'is_straight_line'],
+                            ['match', ['get', 'segment_type'], 'travel', 3, 'normal', 2, 2], // Thinner lines for straight line segments
+                            ['match', ['get', 'segment_type'], 'travel', 5, 'normal', 4, 4]  // Thicker lines for actual road routes
+                        ],
+                        ['match', ['get', 'segment_type'], 'travel', 4, 'normal', 3, 3]  // Flying: same as before
+                    ],
+                    'line-opacity': [
+                        'case',
+                        ['==', ['get', 'travel_mode'], 'driving'],
+                        [
+                            'case',
+                            ['get', 'is_straight_line'], 0.6,  // More transparent for straight line segments
+                            0.9  // Less transparent for actual road routes
+                        ],
+                        1.0  // Flying: fully opaque
+                    ],
+                    'line-dasharray': [
+                        'case',
+                        ['all', ['==', ['get', 'travel_mode'], 'driving'], ['get', 'is_straight_line']],
+                        ['literal', [2, 2]], // Dashed lines for straight line segments in driving mode
+                        ['literal', [1, 0]]   // Solid lines for everything else
+                    ]
+                }
+            });
+            
+            // GeoJSON for KML points (excluding user-defined start/end if they are new points)
+            // The path_indices now refer to indices within the combined list (KML + user start/end)
+            // We need to display all *original* KML points.
+            // And then the path itself will connect KML points and user-defined start/end.
+            
+            const kmlDisplayPointsGeoJson = {
+                type: 'FeatureCollection',
+                features: (kmlPointsData.coordinates || []).map((coord, index) => ({
+                    type: 'Feature',
+                    properties: {
+                        name: kmlPointsData.names[index],
+                        original_path: kmlPointsData.folder_paths[index],
+                        is_kml_point: true,
+                         // Check if this KML point is the user-defined start or end
+                        is_user_start: userStartPoint && coord[0] === userStartPoint[0] && coord[1] === userStartPoint[1],
+                        is_user_end: userEndPoint && coord[0] === userEndPoint[0] && coord[1] === userEndPoint[1]
+                    },
+                    geometry: { type: 'Point', coordinates: coord }
+                }))
+            };
+
+            map.addSource(currentPointsSourceId, { type: 'geojson', data: kmlDisplayPointsGeoJson });
+
+            // Layer for KML waypoints (not designated as user start/end)
+            map.addLayer({
+                id: currentPointsSourceId + '-points-layer',
+                type: 'circle',
+                source: currentPointsSourceId,
+                 filter: ['all', ['==', ['get', 'is_kml_point'], true], ['!=', ['get', 'is_user_start'], true], ['!=', ['get', 'is_user_end'], true]],
+                paint: {
+                    'circle-radius': 6, // Slightly larger for better visibility
+                    'circle-color': '#FFA500', // Orange, to distinguish from path/markers
+                    'circle-stroke-width': 1,
+                    'circle-stroke-color': '#000000',
+                    'circle-opacity': 0.8
+                }
+            });
+            // No labels for these intermediate KML points for now to avoid clutter, can be added if needed.
+
+            // ---- Add ordered points and labels for the calculated path ----
+            const orderedPathGeoJson = {
+                type: 'FeatureCollection',
+                features: pathData.path_coordinates.map((coord, index) => {
+                    let pointType = 'path_waypoint';
+                    if (index === 0) pointType = 'path_start';
+                    else if (index === pathData.path_coordinates.length - 1) pointType = 'path_end';
+                    else if (pathData.stop_indices && pathData.stop_indices.includes(index)) {
+                        pointType = 'path_stop';
+                    }
+                    
+                    return {
+                        type: 'Feature',
+                        properties: {
+                            order: index + 1,
+                            name: pathData.ordered_names_on_path[index],
+                            point_type: pointType
+                        },
+                        geometry: {
+                            type: 'Point',
+                            coordinates: coord
+                        }
+                    };
+                })
+            };
+
+            map.addSource(orderedPathPointsSourceId, {
+                type: 'geojson',
+                data: orderedPathGeoJson
+            });
+
+            // Style for path waypoints (not start/end of path)
+            map.addLayer({
+                id: orderedPathPointsSourceId + '-path-waypoint-markers',
+                type: 'circle',
+                source: orderedPathPointsSourceId,
+                filter: ['==', ['get', 'point_type'], 'path_waypoint'],
+                paint: {
+                    'circle-radius': 4,
+                    'circle-color': '#0000FF', // Blue for path waypoints
+                    'circle-stroke-width': 1,
+                    'circle-stroke-color': '#FFFFFF'
+                }
+            });
+
+            // Style for path start point marker (if not overridden by userStartPoint marker)
+            map.addLayer({
+                id: orderedPathPointsSourceId + '-path-start-marker',
+                type: 'circle',
+                source: orderedPathPointsSourceId,
+                filter: ['==', ['get', 'point_type'], 'path_start'],
+                paint: {
+                    'circle-radius': 7, // Larger
+                    'circle-color': '#00FF00', // Green
+                    'circle-stroke-width': 2,
+                    'circle-stroke-color': '#FFFFFF'
+                }
+            });
+             // Style for path end point marker (if not overridden by userEndPoint marker)
+            map.addLayer({
+                id: orderedPathPointsSourceId + '-path-end-marker',
+                type: 'circle',
+                source: orderedPathPointsSourceId,
+                filter: ['==', ['get', 'point_type'], 'path_end'],
+                paint: {
+                    'circle-radius': 7, // Larger
+                    'circle-color': '#FF0000', // Red
+                    'circle-stroke-width': 2,
+                    'circle-stroke-color': '#FFFFFF'
+                }
+            });
+
+            // Add a new layer for stop points on the path
+            map.addLayer({
+                id: orderedPathPointsSourceId + '-path-stop-markers',
+                type: 'circle',
+                source: orderedPathPointsSourceId,
+                filter: ['==', ['get', 'point_type'], 'path_stop'],
+                paint: {
+                    'circle-radius': 7, // Larger
+                    'circle-color': '#FFCC00', // Yellow color
+                    'circle-stroke-width': 2,
+                    'circle-stroke-color': '#000000' // Black border
+                }
+            });
+
+            // Order labels for all points on the path
+            map.addLayer({
+                id: orderedPathPointsSourceId + '-order-labels',
+                type: 'symbol',
+                source: orderedPathPointsSourceId,
+                layout: {
+                    'text-field': ['concat', ['get', 'order']],// ['get', 'order'], // Use 'concat' if you want prefix like #
+                    'text-font': ['Open Sans Semibold', 'Arial Unicode MS Bold'],
+                    'text-size': 10,
+                    'text-offset': [0, -1.5], // Offset label above the point slightly
+                    'text-allow-overlap': false, // Might hide some labels if too dense
+                    'icon-allow-overlap': false
+                },
+                paint: {
+                    'text-color': '#000000',
+                    'text-halo-color': '#FFFFFF',
+                    'text-halo-width': 1
+                }
+            });
+            // ---- End of ordered points and labels for the calculated path ----
+
+            // Add popups to KML points
+            map.on('click', currentPointsSourceId + '-points-layer', (e) => {
+                if (mapInteractionMode) return; // Don't trigger popup if setting start/end
+                const coordinates = e.features[0].geometry.coordinates.slice();
+                const props = e.features[0].properties;
+                const description = `<b>${props.name}</b><br>KML Path: ${props.original_path}`;
+                
+                new mapboxgl.Popup().setLngLat(coordinates).setHTML(description).addTo(map);
+            });
+            map.on('mouseenter', currentPointsSourceId + '-points-layer', () => { if(!mapInteractionMode) map.getCanvas().style.cursor = 'pointer'; });
+            map.on('mouseleave', currentPointsSourceId + '-points-layer', () => { if(!mapInteractionMode) map.getCanvas().style.cursor = ''; });
+
+            // Fit map to the path bounds
+            const bounds = new mapboxgl.LngLatBounds();
+            pathCoordinates.forEach(coord => bounds.extend(coord));
+            
+            // Also include all original KML points in bounds calculation for initial view
+            if (kmlPointsData && kmlPointsData.coordinates) {
+                kmlPointsData.coordinates.forEach(coord => bounds.extend(coord));
+            }
+
+            // Also include user-defined start/end markers if they exist
+            if (startMarker) bounds.extend(startMarker.getLngLat());
+            if (endMarker) bounds.extend(endMarker.getLngLat());
+            
+            map.fitBounds(bounds, { padding: {top: 50, bottom:50, left: 420, right: 350} }); // Padding for the side panels
+
+        } else {
+            console.log("No path data to display or path is empty.");
+        }
+    }
+
+
+
+    const COST_FIELDS = [
+        { id: 'cost-speed', key: 'speed', fly: 60, drive: 45 },
+        { id: 'cost-hours', key: 'hoursPerDay', fly: 7, drive: 10 },
+        { id: 'cost-hourly', key: 'hourly', fly: 700, drive: 0 },
+        { id: 'cost-perdiem', key: 'perDiem', fly: 50, drive: 50 },
+        { id: 'cost-crew', key: 'crew', fly: 2, drive: 2 },
+        { id: 'cost-burns', key: 'fuelBurns', fly: 2, drive: 0 },
+        { id: 'cost-miles-site', key: 'milesPerSite', fly: 1.5, drive: 0 },
+        { id: 'cost-fuel-mile', key: 'fuelPerMile', fly: 0.7, drive: 0.36 },
+        { id: 'cost-tech', key: 'techHourly', fly: 60, drive: 60 },
+        { id: 'cost-minutes', key: 'minutesPerSite', fly: 0.5, drive: 45 },
+        { id: 'cost-leak', key: 'leakRate', fly: 0.3, drive: 0 },
+        { id: 'cost-leak-cost', key: 'costPerLeak', fly: 15, drive: 0 },
+        { id: 'cost-room', key: 'roomRate', fly: 0, drive: 0 },
+        { id: 'cost-inefficiency', key: 'inefficiency', fly: 0.8, drive: 0 },
+        { id: 'cost-weather', key: 'badWeather', fly: 1500, drive: 0 },
+        { id: 'cost-hangar', key: 'hangar', fly: 60, drive: 0 }
+    ];
+    const COST_STORAGE_KEY = 'flightpath-cost-assumptions-v2';
+    let lastRouteQuote = null;
+
+    function costMoney(value) {
+        if (!isFinite(value)) return '—';
+        return value.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
+    }
+    function costNum(value, digits) {
+        if (!isFinite(value)) return '—';
+        return value.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+    }
+    function roundUp(value) {
+        if (!(value > 0)) return 0;
+        return Math.ceil(Math.round(value * 1e6) / 1e6);
+    }
+    function costMode() {
+        return currentTravelMode === 'driving' ? 'driving' : 'flying';
+    }
+    function costDefault(field, mode) {
+        return mode === 'driving' ? field.drive : field.fly;
+    }
+    function readCostAssumptions() {
+        const mode = costMode();
+        const values = {};
+        COST_FIELDS.forEach(function (field) {
+            const raw = parseFloat(document.getElementById(field.id).value);
+            values[field.key] = isFinite(raw) && raw >= 0 ? raw : costDefault(field, mode);
+        });
+        return values;
+    }
+    function readStoredCosts() {
+        try {
+            const saved = JSON.parse(localStorage.getItem(COST_STORAGE_KEY) || '{}');
+            return saved && typeof saved === 'object' ? saved : {};
+        } catch (err) {
+            return {};
+        }
+    }
+    function saveCostAssumptions(values, mode) {
+        const stored = readStoredCosts();
+        stored[mode || costMode()] = values;
+        try { localStorage.setItem(COST_STORAGE_KEY, JSON.stringify(stored)); } catch (err) { /* private mode */ }
+    }
+    function loadCostAssumptions(mode) {
+        const values = {};
+        COST_FIELDS.forEach(function (field) { values[field.key] = costDefault(field, mode); });
+        const saved = readStoredCosts()[mode];
+        if (!saved || typeof saved !== 'object') return values;
+        COST_FIELDS.forEach(function (field) {
+            const next = parseFloat(saved[field.key]);
+            if (isFinite(next) && next >= 0) values[field.key] = next;
+        });
+        return values;
+    }
+    function fillCostAssumptions(values) {
+        COST_FIELDS.forEach(function (field) {
+            document.getElementById(field.id).value = values[field.key];
+        });
+    }
+    function applyCostMode(previousMode) {
+        if (previousMode) saveCostAssumptions(readCostAssumptionsFor(previousMode), previousMode);
+        fillCostAssumptions(loadCostAssumptions(costMode()));
+        renderCost();
+    }
+    function readCostAssumptionsFor(mode) {
+        const values = {};
+        COST_FIELDS.forEach(function (field) {
+            const raw = parseFloat(document.getElementById(field.id).value);
+            values[field.key] = isFinite(raw) && raw >= 0 ? raw : costDefault(field, mode);
+        });
+        return values;
+    }
+    function priceRoute(mode, miles, sites, assumptions) {
+        const adjusted = miles * (1 + assumptions.inefficiency);
+        const milesPerDay = assumptions.speed * assumptions.hoursPerDay;
+        if (mode === 'flying') {
+            const surveyMiles = adjusted + assumptions.milesPerSite * sites;
+            const days = milesPerDay > 0 ? roundUp(surveyMiles / milesPerDay) : 0;
+            const hours = assumptions.speed > 0 ? surveyMiles / assumptions.speed : 0;
+            const burnHoursPerDay = 0.5 * assumptions.fuelBurns;
+            const helicopter = assumptions.hourly * (hours + burnHoursPerDay * days);
+            const reporting = assumptions.costPerLeak * sites * assumptions.leakRate;
+            const rooms = days * assumptions.roomRate * assumptions.crew;
+            const allowance = assumptions.perDiem * days * assumptions.crew;
+            const total = helicopter + reporting + assumptions.hangar + rooms + allowance + assumptions.badWeather;
+            return { mode, miles, sites, adjusted, surveyMiles, milesPerDay, days, hours, burnHoursPerDay, helicopter, reporting, rooms, allowance, hangar: assumptions.hangar, badWeather: assumptions.badWeather, total };
+        }
+        const driveHours = assumptions.speed > 0 ? adjusted / assumptions.speed : 0;
+        const onSiteHours = sites * assumptions.minutesPerSite / 60;
+        const totalHours = driveHours + onSiteHours;
+        const days = assumptions.hoursPerDay > 0 ? roundUp(totalHours / assumptions.hoursPerDay) : 0;
+        const nights = Math.max(0, days - 1);
+        const labor = totalHours * assumptions.crew * assumptions.techHourly;
+        const fuel = adjusted * assumptions.fuelPerMile;
+        const perDiemCost = days * assumptions.crew * assumptions.perDiem;
+        const rooms = nights * assumptions.crew * assumptions.roomRate;
+        return { mode, miles, sites, adjusted, milesPerDay, driveHours, onSiteHours, totalHours, days, nights, labor, fuel, perDiemCost, rooms, total };
+    }
+    function costRows(pairs) {
+        return pairs.map(function (pair) {
+            const strong = pair[2] ? ' class="total"' : '';
+            return '<tr' + strong + '><td>' + pair[0] + '</td><td>' + pair[1] + '</td></tr>';
+        }).join('');
+    }
+    function renderCost() {
+        const live = document.getElementById('cost-live');
+        const box = document.getElementById('cost-breakdown');
+        if (!live || !box) return;
+        const assumptions = readCostAssumptions();
+        saveCostAssumptions(assumptions);
+        if (!lastRouteQuote) {
+            live.textContent = 'Process a route to calculate the cost. Miles per day at these assumptions: ' + costNum(assumptions.speed * assumptions.hoursPerDay, 0) + '.';
+            return;
+        }
+        const quote = priceRoute(lastRouteQuote.mode, lastRouteQuote.miles, lastRouteQuote.sites, assumptions);
+        const modeLabel = quote.mode === 'driving' ? 'Driving' : 'Flying';
+        live.textContent = modeLabel + ' total for the last route: ' + costMoney(quote.total) + '.';
+        let rows;
+        let note;
+        if (quote.mode === 'flying') {
+            rows = [
+                ['Route miles', costNum(quote.miles, 1)],
+                ['Adjusted miles', costNum(quote.adjusted, 1)],
+                ['Miles over sites', costNum(quote.surveyMiles - quote.adjusted, 1)],
+                ['Survey miles', costNum(quote.surveyMiles, 1)],
+                ['Miles per day', costNum(quote.milesPerDay, 0)],
+                ['Days', String(quote.days)],
+                ['Flight hours', costNum(quote.hours, 1)],
+                ['Fuel-burn hours', costNum(quote.burnHoursPerDay * quote.days, 1)],
+                ['Helicopter', costMoney(quote.helicopter)],
+                ['Leak reporting', costMoney(quote.reporting)],
+                ['Hangar', costMoney(quote.hangar)],
+                ['Per diem', costMoney(quote.allowance)],
+                ['Rooms', costMoney(quote.rooms)],
+                ['Bad weather', costMoney(quote.badWeather)],
+                ['Total', costMoney(quote.total), true]
+            ];
+            note = 'Flight total follows the AOGI model. Survey miles are the route plus mileage inefficiency, plus miles to complete each site. Helicopter cost is the hourly rate times flight hours and fuel-burn time. Days round up from survey miles divided by miles per day. Rooms and per diem use that day count.';
+        } else {
+            rows = [
+                ['Route miles', costNum(quote.miles, 1)],
+                ['Adjusted miles', costNum(quote.adjusted, 1)],
+                ['Miles per day', costNum(quote.milesPerDay, 0)],
+                ['Drive hours', costNum(quote.driveHours, 1)],
+                ['On-site hours', costNum(quote.onSiteHours, 1)],
+                ['Total hours', costNum(quote.totalHours, 1)],
+                ['Days', String(quote.days)],
+                ['Nights', String(quote.nights)],
+                ['Crew labor', costMoney(quote.labor)],
+                ['Fuel', costMoney(quote.fuel)],
+                ['Per diem', costMoney(quote.perDiemCost)],
+                ['Rooms', costMoney(quote.rooms)],
+                ['Total', costMoney(quote.total), true]
+            ];
+            note = 'Drive total uses the Mapbox road miles. Hours are drive time plus time per site, for one crew. Labor uses the tech hourly cost. Fuel is adjusted miles times fuel cost per mile. Days round up from total hours. Nights are one less than the days, and rooms use nights.';
+        }
+        if (currentTravelMode !== lastRouteQuote.mode) {
+            note += ' This estimate is for the last ' + modeLabel.toLowerCase() + ' route. Process again after switching mode to price the other path.';
+        }
+        box.innerHTML = '<h4>' + modeLabel + ' cost</h4><div class="cost-breakdown"><table><tbody>' + costRows(rows) + '</tbody></table><p class="cost-note">' + note + '</p></div>';
+    }
+    (function setupCostAssumptions() {
+        fillCostAssumptions(loadCostAssumptions(costMode()));
+        COST_FIELDS.forEach(function (field) {
+            document.getElementById(field.id).addEventListener('input', renderCost);
+        });
+        document.getElementById('cost-reset').addEventListener('click', function () {
+            const stored = readStoredCosts();
+            delete stored[costMode()];
+            try { localStorage.setItem(COST_STORAGE_KEY, JSON.stringify(stored)); } catch (err) { /* private mode */ }
+            fillCostAssumptions(loadCostAssumptions(costMode()));
+            renderCost();
+        });
+        renderCost();
+    })();
+
+    // Add event listeners to inputs to update button state
+    document.getElementById('kml-file').addEventListener('change', updateProcessButtonState);
+    document.getElementById('start-point').addEventListener('input', updateProcessButtonState);
+    document.getElementById('end-point').addEventListener('input', updateProcessButtonState);
+
+</script>
+
+</body>
+</html>
