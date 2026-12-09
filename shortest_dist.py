@@ -1742,7 +1742,7 @@ def process_kml_file_for_web(kml_file, output_folder_for_kml_path, user_start_co
                 
                 # Proper delay for rate limiting (Mapbox allows ~600 requests/minute)
                 if idx > 0:
-                    time.sleep(0.2)  # 200ms delay = max 300 requests/minute (well under limit)
+                    time.sleep(0.2 if os.getenv('MAPBOX_ACCESS_TOKEN') else 1.0)  # the free server asks for at most 1 request per second
                 
                 route_geometry = get_driving_route_geometry_robust(start_coord, end_coord)
                 
@@ -1937,6 +1937,15 @@ def plan_path_with_stops(distances, num_points, start_idx=None, end_idx=None, st
     
     return path
 
+def directions_url(coords_string, mapbox_token):
+    """Road routing uses Mapbox when a token is set. Without a token it uses the free
+    OpenStreetMap routing server (OSRM), which answers in the same format. requests
+    leaves out the access_token parameter when it is None."""
+    if mapbox_token:
+        return f"https://api.mapbox.com/directions/v5/mapbox/driving/{coords_string}"
+    return f"https://router.project-osrm.org/route/v1/driving/{coords_string}"
+
+
 def get_mapbox_driving_leg_distances(path_coords, mapbox_token=None, max_waypoints_per_request=25):
     """
     Get real driving distances (miles) for each consecutive leg of a path using
@@ -1961,10 +1970,6 @@ def get_mapbox_driving_leg_distances(path_coords, mapbox_token=None, max_waypoin
     if num_legs <= 0:
         return []
 
-    if not mapbox_token:
-        print("WARNING: No Mapbox token — cannot fetch Directions distances")
-        return [None] * num_legs
-
     # Overlap chunks by 1 waypoint so legs are contiguous across batches.
     # 25 waypoints => 24 legs per request.
     max_legs_per_request = max_waypoints_per_request - 1
@@ -1981,7 +1986,7 @@ def get_mapbox_driving_leg_distances(path_coords, mapbox_token=None, max_waypoin
         chunk_coords = path_coords[start_leg:end_leg + 1]
         coords_string = ';'.join(f"{c[0]},{c[1]}" for c in chunk_coords)
 
-        url = f"https://api.mapbox.com/directions/v5/mapbox/driving/{coords_string}"
+        url = directions_url(coords_string, mapbox_token)
         # overview=false: we only need leg distances here (cheaper/faster response).
         # Geometry for the map is fetched separately where needed.
         params = {
@@ -1991,7 +1996,7 @@ def get_mapbox_driving_leg_distances(path_coords, mapbox_token=None, max_waypoin
         }
 
         if chunk_idx > 0:
-            time.sleep(0.25)  # stay well under rate limits
+            time.sleep(0.25 if mapbox_token else 1.0)  # stay well under rate limits
 
         success = False
         for attempt in range(3):
@@ -2065,13 +2070,9 @@ def get_driving_route_geometry_robust(start_coord, end_coord, mapbox_token=None)
     if mapbox_token is None:
         mapbox_token = os.getenv('MAPBOX_ACCESS_TOKEN')
     
-    if not mapbox_token:
-        print("      WARNING: No Mapbox token found")
-        return None
-    
     coords_string = f"{start_coord[0]},{start_coord[1]};{end_coord[0]},{end_coord[1]}"
     
-    url = f"https://api.mapbox.com/directions/v5/mapbox/driving/{coords_string}"
+    url = directions_url(coords_string, mapbox_token)
     params = {
         'access_token': mapbox_token,
         'geometries': 'geojson',
@@ -2135,12 +2136,9 @@ def get_driving_route_geometry_fast(start_coord, end_coord, mapbox_token=None):
     if mapbox_token is None:
         mapbox_token = os.getenv('MAPBOX_ACCESS_TOKEN')
     
-    if not mapbox_token:
-        return None
-    
     coords_string = f"{start_coord[0]},{start_coord[1]};{end_coord[0]},{end_coord[1]}"
     
-    url = f"https://api.mapbox.com/directions/v5/mapbox/driving/{coords_string}"
+    url = directions_url(coords_string, mapbox_token)
     params = {
         'access_token': mapbox_token,
         'geometries': 'geojson',
@@ -2183,13 +2181,9 @@ def get_driving_route_geometry(start_coord, end_coord, mapbox_token=None):
     if mapbox_token is None:
         mapbox_token = os.getenv('MAPBOX_ACCESS_TOKEN')
     
-    if not mapbox_token:
-        print("WARNING: No Mapbox token found, cannot get driving route geometry")
-        return None
-    
     coords_string = f"{start_coord[0]},{start_coord[1]};{end_coord[0]},{end_coord[1]}"
     
-    url = f"https://api.mapbox.com/directions/v5/mapbox/driving/{coords_string}"
+    url = directions_url(coords_string, mapbox_token)
     params = {
         'access_token': mapbox_token,
         'geometries': 'geojson',

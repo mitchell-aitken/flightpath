@@ -223,11 +223,8 @@ def main():
     url = f'http://127.0.0.1:{port}'
     print(f'Flight Path is running at {url}')
     print('Keep this window open. Close it when you are finished.')
-    if getattr(sys, 'frozen', False):
-        threading.Timer(1.0, lambda: webbrowser.open(url)).start()
-        app.run(host='127.0.0.1', port=port, debug=False, use_reloader=False)
-    else:
-        app.run(debug=True)
+    threading.Timer(1.0, lambda: webbrowser.open(url)).start()
+    app.run(host='127.0.0.1', port=port, debug=False, use_reloader=False)
 
 if __name__ == '__main__':
     main() 

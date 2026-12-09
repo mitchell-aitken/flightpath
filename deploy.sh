@@ -9,12 +9,8 @@ echo "=========================================="
 
 # Check if .env file exists
 if [ ! -f .env ]; then
-    echo "❌ Error: .env file not found!"
-    echo "Please create a .env file with your MAPBOX_ACCESS_TOKEN"
-    echo "You can copy from .env.example:"
-    echo "cp .env.example .env"
-    echo "Then edit .env and add your Mapbox token"
-    exit 1
+    echo "No .env file. Driving miles will use the free OpenStreetMap router."
+    echo "For Mapbox road miles: cp .env.example .env and add your Mapbox token."
 fi
 
 # Check if Docker is running

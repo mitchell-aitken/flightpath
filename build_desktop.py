@@ -1,7 +1,7 @@
 """Build a desktop folder that can be zipped and sent to someone else.
 
-The Mapbox token is not included. Each person pastes their own token the
-first time they open the program, and it is saved beside the program.
+No Mapbox token is needed. Anyone who wants Mapbox road miles can put their
+own token in mapbox_token.txt beside the program; it is never included.
 """
 import os
 import shutil
@@ -23,8 +23,7 @@ README = """Flight Path
 2. Open the Flight Path folder.
 3. Double-click "Flight Path.exe".
 4. Leave the black window open while you use the app. Closing it quits the app.
-5. Your browser opens the app. The first time, paste your own Mapbox access token.
-   That token stays on your computer in mapbox_token.txt. Do not send that file to anyone.
+5. Your browser opens the app. No account or token is needed.
 
 The program needs an internet connection so the map and driving routes can load.
 """

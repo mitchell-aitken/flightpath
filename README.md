@@ -8,25 +8,39 @@ A web application for optimizing flight paths through KML/KMZ waypoints using TS
 - Choose between flying (straight-line) and driving (road-based) route optimization
 - Set custom start and end points
 - Add optional stop points along the route
-- Interactive map visualization with Mapbox
+- Interactive satellite map (MapLibre with free Esri imagery, no account needed)
 - Download optimized route as KML file
 
-## Run with Docker (easiest — works on any machine)
+## Run it (no account or token needed)
 
-This is the recommended way for teammates to get up and running. The only
-prerequisite is [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+You need Python 3.10 or newer and an internet connection.
 
 ```bash
-# 1. Clone the repo and enter it
-git clone <repo-url>
-cd flight-path
+git clone https://github.com/MahmoudAli7/flightpath
+cd flightpath
+pip install -r requirements.txt
+python app.py
+```
 
-# 2. Create your environment file and add your Mapbox token
-cp .env.example .env
-# Open .env and set MAPBOX_ACCESS_TOKEN=...  (get one at
-# https://account.mapbox.com/access-tokens/)
+Your browser opens the app. If port 5000 is busy (on a Mac, AirPlay uses it),
+the app picks the next free port and prints the address. On a Mac, use `pip3`
+and `python3` if `pip` or `python` is not found.
 
-# 3. Build and start the app
+### Optional: Mapbox token
+
+Without a token, driving-mode road miles come from the free OpenStreetMap
+routing server (OSRM). With a token, they come from Mapbox, as before. The two
+can differ slightly. Flying mode and the route order are the same either way.
+To use Mapbox, copy `.env.example` to `.env` and set `MAPBOX_ACCESS_TOKEN`
+(get one at https://account.mapbox.com/access-tokens/).
+
+## Run with Docker
+
+The only prerequisite is [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+
+```bash
+git clone https://github.com/MahmoudAli7/flightpath
+cd flightpath
 docker compose up -d --build
 ```
 
@@ -45,43 +59,13 @@ docker compose up -d --build  # rebuild after pulling changes
 > `5001` on your machine. Uploaded files and generated KMLs are persisted to the
 > `./uploads` and `./generated_kml` folders via Docker volumes.
 
-## Run Locally Without Docker
-
-### 1. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 2. Configure Environment Variables
-
-Copy the example environment file:
-```bash
-cp .env.example .env
-```
-
-Edit `.env` and add your Mapbox access token:
-```
-MAPBOX_ACCESS_TOKEN=your_actual_mapbox_token_here
-```
-
-Get your Mapbox token from: https://account.mapbox.com/access-tokens/
-
-### 3. Run the Application
-
-```bash
-python app.py
-```
-
-The application will be available at http://localhost:5000
-
 ## Deployment
 
 ### Environment Variables
 
 For production deployment, ensure these environment variables are set:
 
-- `MAPBOX_ACCESS_TOKEN`: Your Mapbox API token
+- `MAPBOX_ACCESS_TOKEN` (optional): Your Mapbox API token, for Mapbox road miles
 - `FLASK_ENV`: Set to `production`
 - `FLASK_DEBUG`: Set to `False`
 
@@ -116,11 +100,7 @@ newgrp docker
 
 #### Quick Start
 ```bash
-# 1. Ensure your .env file is configured
-cp .env.example .env
-# Edit .env and add your MAPBOX_ACCESS_TOKEN
-
-# 2. Deploy with the automated script
+# Deploy with the automated script
 ./deploy.sh                 # Development mode (app only)
 ./deploy.sh production      # Production mode (with nginx)
 ```

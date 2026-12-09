@@ -4,10 +4,10 @@
     <meta charset='utf-8' />
     <title>KML Shortest Path Viewer</title>
     <meta name='viewport' content='initial-scale=1,maximum-scale=1,user-scalable=no' />
-    <script src='https://api.mapbox.com/mapbox-gl-js/v2.9.1/mapbox-gl.js'></script>
+    <script src='https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js'></script>
     <script src='https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js'></script>
     <script src='https://unpkg.com/@mapbox/togeojson@0.16.0/togeojson.js'></script>
-    <link href='https://api.mapbox.com/mapbox-gl-js/v2.9.1/mapbox-gl.css' rel='stylesheet' />
+    <link href='https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css' rel='stylesheet' />
     <style>
         body { 
             margin: 0; 
@@ -342,45 +342,6 @@
             cursor: pointer;
         }
 
-        #setup-token {
-            display: none;
-            position: fixed;
-            inset: 0;
-            z-index: 40;
-            background: rgba(245, 245, 245, 0.97);
-            align-items: center;
-            justify-content: center;
-            padding: 24px;
-        }
-        #setup-token.visible { display: flex; }
-        #setup-token form {
-            width: min(460px, 100%);
-            background: white;
-            border: 1px solid #e0e0e0;
-            border-radius: 10px;
-            padding: 22px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-        }
-        #setup-token input {
-            width: 100%;
-            box-sizing: border-box;
-            font: inherit;
-            padding: 8px 10px;
-            border: 1px solid #d6d3d1;
-            border-radius: 6px;
-        }
-        #setup-token button {
-            margin-top: 12px;
-            background: #1c1917;
-            color: white;
-            border: 0;
-            border-radius: 6px;
-            padding: 8px 12px;
-            font: inherit;
-            cursor: pointer;
-        }
-        #setup-token-error { color: #9f1239; min-height: 1.2em; }
-
         .mode-slider:hover {
             box-shadow: 0 0 5px rgba(0,0,0,0.3);
         }
@@ -388,15 +349,6 @@
 </head>
 <body>
 
-<div id="setup-token">
-    <form id="setup-token-form">
-        <h3>Mapbox token</h3>
-        <p class="cost-note">Paste an access token to use the map. It is saved on this computer only, next to the program, and is not included when you send the app to someone else.</p>
-        <input id="setup-token-input" type="text" spellcheck="false" autocomplete="off" placeholder="pk.ey..." />
-        <button type="submit">Save token</button>
-        <p id="setup-token-error" class="cost-note"></p>
-    </form>
-</div>
 
 <div id="control-panel" class="panel">
     <h3>Flight Path Optimizer</h3>
@@ -519,25 +471,29 @@
     // Initialize the application
     async function initializeApp() {
         try {
-            // Fetch configuration from backend
-            const configResponse = await fetch('/api/config');
-            if (!configResponse.ok) {
-                throw new Error('Failed to load configuration');
-            }
-            const config = await configResponse.json();
-            if (!config.mapboxToken) {
-                document.getElementById('setup-token').classList.add('visible');
-                return;
-            }
-            document.getElementById('setup-token').classList.remove('visible');
-            
-            // Set Mapbox access token
-            mapboxgl.accessToken = config.mapboxToken;
-            
-            // Initialize map
-            map = new mapboxgl.Map({
+            // Free satellite imagery, roads and place names from Esri. No access token is needed.
+            const esriTiles = function (name) {
+                return {
+                    type: 'raster',
+                    tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/' + name + '/MapServer/tile/{z}/{y}/{x}'],
+                    tileSize: 256,
+                    attribution: 'Powered by Esri | Esri, Maxar, Earthstar Geographics, and the GIS User Community'
+                };
+            };
+            map = new maplibregl.Map({
                 container: 'map',
-                style: 'mapbox://styles/mapbox/satellite-streets-v11',
+                style: {
+                    version: 8,
+                    glyphs: 'https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf',
+                    sources: {
+                        imagery: esriTiles('World_Imagery'),
+                        roads: esriTiles('Reference/World_Transportation'),
+                        places: esriTiles('Reference/World_Boundaries_and_Places')
+                    },
+                    layers: ['imagery', 'roads', 'places'].map(function (id) {
+                        return { id: id, type: 'raster', source: id };
+                    })
+                },
                 center: [-100, 31],
                 zoom: 5
             });
@@ -560,13 +516,13 @@
                     userStartPoint = coords;
                     document.getElementById('start-point').value = `${coords[1].toFixed(5)},${coords[0].toFixed(5)}`;
                     if (startMarker) startMarker.remove();
-                    startMarker = new mapboxgl.Marker({ color: 'green' }).setLngLat(coords).addTo(map);
+                    startMarker = new maplibregl.Marker({ color: 'green' }).setLngLat(coords).addTo(map);
                     console.log("User start point set:", userStartPoint);
                 } else if (mapInteractionMode === 'end') {
                     userEndPoint = coords;
                     document.getElementById('end-point').value = `${coords[1].toFixed(5)},${coords[0].toFixed(5)}`;
                     if (endMarker) endMarker.remove();
-                    endMarker = new mapboxgl.Marker({ color: 'red' }).setLngLat(coords).addTo(map);
+                    endMarker = new maplibregl.Marker({ color: 'red' }).setLngLat(coords).addTo(map);
                     console.log("User end point set:", userEndPoint);
                 } else if (mapInteractionMode.startsWith('stop-')) {
                     // Extract stop index from mode (e.g., 'stop-0' -> 0)
@@ -582,7 +538,7 @@
                         
                         // Update or create marker
                         if (stopMarkers[stopIndex]) stopMarkers[stopIndex].remove();
-                        stopMarkers[stopIndex] = new mapboxgl.Marker({ color: 'yellow' })
+                        stopMarkers[stopIndex] = new maplibregl.Marker({ color: 'yellow' })
                             .setLngLat(coords)
                             .addTo(map);
                         
@@ -598,23 +554,6 @@
     
     // Initialize app when page loads
     document.addEventListener('DOMContentLoaded', initializeApp);
-    document.getElementById('setup-token-form').addEventListener('submit', async function (event) {
-        event.preventDefault();
-        const token = document.getElementById('setup-token-input').value.trim();
-        const error = document.getElementById('setup-token-error');
-        const response = await fetch('/api/token', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ token: token })
-        });
-        const body = await response.json().catch(function () { return {}; });
-        if (!response.ok) {
-            error.textContent = body.error || 'Could not save that token.';
-            return;
-        }
-        error.textContent = '';
-        initializeApp();
-    });
 
     let currentPathSourceId = null;
     let currentPointsSourceId = null;
@@ -639,7 +578,7 @@
         
         if (travelModeToggle.checked) {
             currentTravelMode = 'driving';
-            modeDescription.textContent = 'Driving mode: Path order uses estimates; reported miles come from Mapbox Directions (road network)';
+            modeDescription.textContent = 'Driving mode: Path order uses estimates; reported miles come from road routing (road network)';
         } else {
             currentTravelMode = 'flying';
             modeDescription.textContent = 'Flying mode: Optimized using great-circle distances, shown as straight lines';
@@ -803,7 +742,7 @@
                     }
                 });
 
-                const bounds = new mapboxgl.LngLatBounds();
+                const bounds = new maplibregl.LngLatBounds();
                 geojson.features.forEach(feature => {
                     if (feature.geometry && feature.geometry.type === 'Point') {
                         bounds.extend(feature.geometry.coordinates);
@@ -952,7 +891,7 @@
             
             // Update marker
             if (stopMarkers[index]) stopMarkers[index].remove();
-            stopMarkers[index] = new mapboxgl.Marker({ color: 'yellow' })
+            stopMarkers[index] = new maplibregl.Marker({ color: 'yellow' })
                 .setLngLat(coords)
                 .addTo(map);
                 
@@ -1013,7 +952,7 @@
         if (!currentStart && startPointInput) {
             currentStart = parseCoords(startPointInput);
             if (currentStart && !startMarker) { // Add marker if valid coords from input and no map click marker
-                 startMarker = new mapboxgl.Marker({ color: 'green' }).setLngLat(currentStart).addTo(map);
+                 startMarker = new maplibregl.Marker({ color: 'green' }).setLngLat(currentStart).addTo(map);
             } else if (!currentStart) {
                 alert("Invalid start coordinate format. Please use lat,lon or click map.");
             }
@@ -1021,7 +960,7 @@
         if (!currentEnd && endPointInput) {
             currentEnd = parseCoords(endPointInput);
              if (currentEnd && !endMarker) { // Add marker if valid coords from input and no map click marker
-                 endMarker = new mapboxgl.Marker({ color: 'red' }).setLngLat(currentEnd).addTo(map);
+                 endMarker = new maplibregl.Marker({ color: 'red' }).setLngLat(currentEnd).addTo(map);
             } else if (!currentEnd) {
                  alert("Invalid end coordinate format. Please use lat,lon or click map.");
             }
@@ -1074,7 +1013,7 @@
 
             const modeIcon = currentTravelMode === 'driving' ? '🚗' : '✈️';
             let modeDescription = currentTravelMode === 'driving' ? 
-                'Path order estimated cheaply; reported miles come from Mapbox Directions (road network)' : 
+                'Path order estimated cheaply; reported miles come from road routing (road network)' : 
                 'Optimized using great-circle distances, visualized with straight lines';
             
             // Show clustering information if points were clustered
@@ -1098,7 +1037,7 @@
                 }
             }
 
-            const distanceType = currentTravelMode === 'driving' ? 'Mapbox road distance' : 'great-circle';
+            const distanceType = currentTravelMode === 'driving' ? 'road distance' : 'great-circle';
             const distanceLabel = currentTravelMode === 'driving' ? 'Driving Distance' : 'Optimized Distance';
             const summaryText = `${modeIcon} Processed ${result.file_name} (${currentTravelMode} mode)\n\nPoints in KML: ${result.kml_points_count}${clusteringInfo}\n${distanceLabel}: ${result.total_distance.toFixed(2)} miles (${distanceType})\nTravel Miles (>100 mile segments): ${result.travel_miles.toFixed(2)} miles${routeVisualizationInfo}\n\nMode: ${modeDescription}`;
             fileInfoDiv.innerHTML = summaryText.replace(/\n/g, '<br>'); // Show in control panel with line breaks
@@ -1202,7 +1141,7 @@
         currentPointsSourceId = 'points-' + Date.now(); // For all KML points
         orderedPathPointsSourceId = 'ordered-path-points-' + Date.now(); // For path waypoints
 
-        // The user-defined start/end markers are handled by startMarker and endMarker (mapboxgl.Marker)
+        // The user-defined start/end markers are handled by startMarker and endMarker (maplibregl.Marker)
         // So we don't need to draw them again from pathData if they are the same as KML points.
         // The path_data.path_coordinates already includes user-defined start/end if they were provided.
 
@@ -1430,7 +1369,7 @@
                 source: orderedPathPointsSourceId,
                 layout: {
                     'text-field': ['concat', ['get', 'order']],// ['get', 'order'], // Use 'concat' if you want prefix like #
-                    'text-font': ['Open Sans Semibold', 'Arial Unicode MS Bold'],
+                    'text-font': ['Open Sans Semibold'],
                     'text-size': 10,
                     'text-offset': [0, -1.5], // Offset label above the point slightly
                     'text-allow-overlap': false, // Might hide some labels if too dense
@@ -1451,13 +1390,13 @@
                 const props = e.features[0].properties;
                 const description = `<b>${props.name}</b><br>KML Path: ${props.original_path}`;
                 
-                new mapboxgl.Popup().setLngLat(coordinates).setHTML(description).addTo(map);
+                new maplibregl.Popup().setLngLat(coordinates).setHTML(description).addTo(map);
             });
             map.on('mouseenter', currentPointsSourceId + '-points-layer', () => { if(!mapInteractionMode) map.getCanvas().style.cursor = 'pointer'; });
             map.on('mouseleave', currentPointsSourceId + '-points-layer', () => { if(!mapInteractionMode) map.getCanvas().style.cursor = ''; });
 
             // Fit map to the path bounds
-            const bounds = new mapboxgl.LngLatBounds();
+            const bounds = new maplibregl.LngLatBounds();
             pathCoordinates.forEach(coord => bounds.extend(coord));
             
             // Also include all original KML points in bounds calculation for initial view
@@ -1592,6 +1531,7 @@
         const fuel = adjusted * assumptions.fuelPerMile;
         const perDiemCost = days * assumptions.crew * assumptions.perDiem;
         const rooms = nights * assumptions.crew * assumptions.roomRate;
+        const total = labor + fuel + perDiemCost + rooms;
         return { mode, miles, sites, adjusted, milesPerDay, driveHours, onSiteHours, totalHours, days, nights, labor, fuel, perDiemCost, rooms, total };
     }
     function costRows(pairs) {
@@ -1650,7 +1590,7 @@
                 ['Rooms', costMoney(quote.rooms)],
                 ['Total', costMoney(quote.total), true]
             ];
-            note = 'Drive total uses the Mapbox road miles. Hours are drive time plus time per site, for one crew. Labor uses the tech hourly cost. Fuel is adjusted miles times fuel cost per mile. Days round up from total hours. Nights are one less than the days, and rooms use nights.';
+            note = 'Drive total uses the road miles. Hours are drive time plus time per site, for one crew. Labor uses the tech hourly cost. Fuel is adjusted miles times fuel cost per mile. Days round up from total hours. Nights are one less than the days, and rooms use nights.';
         }
         if (currentTravelMode !== lastRouteQuote.mode) {
             note += ' This estimate is for the last ' + modeLabel.toLowerCase() + ' route. Process again after switching mode to price the other path.';

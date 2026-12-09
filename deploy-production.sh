@@ -12,11 +12,8 @@ fi
 
 # Check if .env exists
 if [ ! -f ".env" ]; then
-    echo "❌ .env file not found. Creating from template..."
+    echo "No .env file. Creating one from the template (Mapbox token is optional)..."
     cp .env.example .env
-    echo "⚠️  Please edit .env and add your MAPBOX_ACCESS_TOKEN"
-    echo "   You can get one at: https://account.mapbox.com/access-tokens/"
-    exit 1
 fi
 
 # Check if MAPBOX_ACCESS_TOKEN is set
