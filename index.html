@@ -466,6 +466,30 @@
 <button id="show-results-btn" class="panel-toggle-btn" onclick="toggleResultsPanel(true)">Results</button>
 
 <script>
+    // On a static host such as GitHub Pages there is no Python server, so
+    // pyodide-worker.js runs the same Python code in the browser instead.
+    (function () {
+        const serverFetch = window.fetch.bind(window);
+        const serverless = serverFetch('api/config').then(function (r) { return !r.ok; }, function () { return true; });
+        let worker = null;
+        serverless.then(function (yes) { if (yes) worker = new Worker('pyodide-worker.js'); });
+        window.fetch = async function (url, options) {
+            if (url !== '/upload' || !(await serverless)) return serverFetch(url, options);
+            const fields = {};
+            let file = null;
+            for (const [key, value] of options.body.entries()) {
+                if (value instanceof File) file = value; else fields[key] = value;
+            }
+            const bytes = new Uint8Array(await file.arrayBuffer());
+            return new Promise(function (resolve) {
+                worker.onmessage = function (event) {
+                    resolve(new Response(event.data.body, { status: event.data.status, headers: { 'Content-Type': 'application/json' } }));
+                };
+                worker.postMessage({ fields: fields, name: file.name, bytes: bytes });
+            });
+        };
+    })();
+
     let map; // Declare map variable globally
     
     // Initialize the application

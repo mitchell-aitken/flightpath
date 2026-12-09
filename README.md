@@ -34,6 +34,18 @@ can differ slightly. Flying mode and the route order are the same either way.
 To use Mapbox, copy `.env.example` to `.env` and set `MAPBOX_ACCESS_TOKEN`
 (get one at https://account.mapbox.com/access-tokens/).
 
+## Host it on GitHub Pages (no server)
+
+In the repo on GitHub, open Settings → Pages, choose "Deploy from a branch",
+pick `main` and `/ (root)`, and save. After a minute the app is live at
+`https://<your-user>.github.io/flightpath/`.
+
+On a static host, `pyodide-worker.js` runs the same `app.py` and
+`shortest_dist.py` in the browser with Pyodide, so routes come out the same as
+with `python app.py`. The first route takes a little longer while the browser
+downloads Python (about 15 MB, cached afterwards). Driving mode always uses the
+free OpenStreetMap router there, since a token would be public.
+
 ## Run with Docker
 
 The only prerequisite is [Docker Desktop](https://www.docker.com/products/docker-desktop/).
